@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "status": "compiler-file-observed",
+  "method": "Frida observer; no native calls or argument replacement",
+  "declaredCPU": "CJ1M CPU21",
+  "cpuDeclarationVerified": false,
+  "project": "E:\\cx-proger\\research\\cj1-oracle\\cj1m-experiments\\input-bit\\project.cxp",
+  "sourceSHA256": "becb4b4c39cad9f8a336ecc61a91957923e69ee46c990effca9125b9eb49badf",
+  "sourceUnchanged": true,
+  "sourceIdentityInCompilerVerified": false,
+  "compilerSHA256": "a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141",
+  "observerSHA256": "01f6f692061b1793d7b698f54dcc79253f92141dc09a0152bf88956086bfd6d7",
+  "eventsSHA256": "cfb018bd8ee5ba45edf4100661ba68f46ea224bd74ebc243d499451e8f253d7d",
+  "eventCount": 1125,
+  "instructionCount": 562,
+  "programCount": 2,
+  "checkCount": 286,
+  "serializedInstructionCount": 263,
+  "errors": [],
+  "profiles": [
+    "{\"descriptor\":\"0x122c6670\",\"selector\":4,\"familyMaskLow\":0,\"familyMaskHigh\":16}",
+    "{\"descriptor\":\"0x122c7dc8\",\"selector\":8,\"familyMaskLow\":1024,\"familyMaskHigh\":0}"
+  ],
+  "compilerFiles": [
+    {
+      "file": "compiler-output-875.bin",
+      "byteLength": 4592,
+      "sha256": "52d783d09159eb2be3a76aa56dcf899bfd7d313da727107bcabe0a416b28eeb5",
+      "observedPath": "C:\\Users\\Greg\\AppData\\Local\\Temp\\BIN8661.tmp"
+    }
+  ],
+  "compilerBinaryCaptured": true,
+  "executableUMCaptured": false,
+  "hardwareQualified": false,
+  "limitations": [
+    "CPU and source identity require matching manual compile evidence.",
+    "Container bytes are x86 memory order; PLC wire serialization is unverified.",
+    "Program buffers alone do not establish a complete serialized UM image."
+  ]
+}

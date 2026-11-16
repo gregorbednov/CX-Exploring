@@ -1,0 +1,10 @@
+CJ1_INSTRUCTION {"schemaVersion":1,"kind":"begin","sequence":0,"compilerSHA256":"a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141","requestSHA256":"465c15ffd0f0b1fb369a7fc21af801ad33b22437d1f7af2d6515935910dde4fb","fridaVersion":"17.26.3","architecture":"ia32","programType":0,"unitVersion":null,"timerCounterMode":"bcd","fullProgramCompiled":false,"probe":"program-object-v1"}
+CJ1_INSTRUCTION {"schemaVersion":1,"kind":"profile","sequence":1,"device":"CJ1M","cpu":"CPU21","selector":8,"familyMaskLow":1024,"familyMaskHigh":0,"timerModeBcd":1,"timerModeBinary":0}
+CJ1_INSTRUCTION {"schemaVersion":1,"kind":"stage","sequence":2,"id":"default","device":"CJ1M","cpu":"CPU21","stage":"owner-bound"}
+CJ1_INSTRUCTION {"schemaVersion":1,"kind":"stage","sequence":3,"id":"default","device":"CJ1M","cpu":"CPU21","stage":"before-compile"}
+CJ1_INSTRUCTION {"schemaVersion":1,"kind":"stage","sequence":4,"id":"default","device":"CJ1M","cpu":"CPU21","stage":"after-compile"}
+CJ1_INSTRUCTION {"schemaVersion":1,"kind":"child","sequence":5,"mnemonic":"LD","operands":["PF0.0"],"snapshot":{"words":[],"flags":269025344}}
+CJ1_INSTRUCTION {"schemaVersion":1,"kind":"child","sequence":6,"mnemonic":"OUT","operands":["PF0.1"],"snapshot":{"words":[],"flags":269025344}}
+CJ1_INSTRUCTION {"schemaVersion":1,"kind":"child","sequence":7,"mnemonic":"END","operands":[],"snapshot":{"words":[2608857089],"flags":269025472}}
+CJ1_INSTRUCTION {"schemaVersion":1,"kind":"definition-state","sequence":8,"compiled":0,"count":5,"errors":0,"warnings":2}
+CJ1_INSTRUCTION {"schemaVersion":1,"kind":"error","sequence":9,"message":"Error: definition compile","stack":"Error: definition compile\n    at <anonymous> (/oracle.js:192:311)\n    at apply (native)\n    at <anonymous> (/frida/runtime/core.js:55:19)"}

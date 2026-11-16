@@ -1,0 +1,3 @@
+package main
+import("fmt";"os";"encoding/binary";"github.com/joyautomation/nautilus/omron/um";"github.com/joyautomation/nautilus/omron/codec")
+func main(){b,e:=os.ReadFile("omron/um/testdata/cj1h-baseline.n1");if e!=nil{panic(e)};im,e:=um.ParseN1(b);if e!=nil{panic(e)};fmt.Println("PREFIX");for i:=330;i<int(im.DirectoryOffsetWords);i++{fmt.Printf("%04d %08x\n",i,binary.BigEndian.Uint32(b[i*4:]))};fmt.Println("TASK0");p:=codec.Profile{Model:codec.CJ1HCPU65,TimerCounterMode:codec.TimerModeBCD};w:=im.Tasks[0].Code;for i:=0;i<len(w);{inst,n,e:=codec.DecodeInstruction(p,w[i:]);if e!=nil{fmt.Printf("%03d UNKNOWN %08x\n",i,w[i]);i++;continue};fmt.Printf("%03d %s %v %x\n",i,inst.Mnemonic,inst.Operands,w[i:i+n]);i+=n}}

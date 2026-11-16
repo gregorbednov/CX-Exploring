@@ -1,0 +1,274 @@
+[
+  {
+    "id": "program-0",
+    "instructions": [
+      {
+        "operands": [
+          "T3072",
+          "BR0"
+        ],
+        "mnemonic": "~MOVRW(561)"
+      },
+      {
+        "operands": [
+          "C3072",
+          "BR1"
+        ],
+        "mnemonic": "~MOVRW(561)"
+      },
+      {
+        "operands": [
+          "#9FFF",
+          "BR2"
+        ],
+        "mnemonic": "~MOVL(498)"
+      },
+      {
+        "operands": [
+          "H512",
+          "BR3"
+        ],
+        "mnemonic": "~MOVR(560)"
+      },
+      {
+        "operands": [
+          "H1408",
+          "BR4"
+        ],
+        "mnemonic": "~MOVR(560)"
+      },
+      {
+        "operands": [
+          "FI0"
+        ],
+        "mnemonic": "LD"
+      },
+      {
+        "operands": [
+          "FI0"
+        ],
+        "mnemonic": "RSET"
+      },
+      {
+        "operands": [
+          "1,BR3"
+        ],
+        "mnemonic": "#SET"
+      },
+      {
+        "operands": [
+          ",-IR62",
+          "2,BR3"
+        ],
+        "mnemonic": "~BMOV(559)"
+      },
+      {
+        "operands": [
+          ",-IR63",
+          "2,BR3"
+        ],
+        "mnemonic": "~MOV(021)"
+      },
+      {
+        "operands": [
+          ",-IR63",
+          "1,BR3"
+        ],
+        "mnemonic": "~MOV(021)"
+      },
+      {
+        "operands": [
+          ",-IR62",
+          ",BR3"
+        ],
+        "mnemonic": "~BMOV(559)"
+      },
+      {
+        "operands": [
+          "&1024"
+        ],
+        "mnemonic": "FBBCALL"
+      },
+      {
+        "operands": [
+          "1,BR3",
+          ",IR62+"
+        ],
+        "mnemonic": "~BMOV(559)"
+      },
+      {
+        "operands": [
+          "3,BR3",
+          ",IR62+"
+        ],
+        "mnemonic": "~BMOV(559)"
+      },
+      {
+        "operands": [],
+        "mnemonic": "FBIRET"
+      }
+    ],
+    "instanceNumber": 0,
+    "bases": [
+      {
+        "address": "T3072",
+        "size": 2
+      },
+      {
+        "address": "C3072",
+        "size": 0
+      },
+      {
+        "address": "#00009FFF",
+        "size": 0
+      },
+      {
+        "address": "H512",
+        "size": 3
+      },
+      {
+        "address": "H1408",
+        "size": 0
+      }
+    ],
+    "operands": [],
+    "bodyNumber": 1024,
+    "mnemonic": "BLINK"
+  },
+  {
+    "id": "program-1",
+    "instructions": [
+      {
+        "operands": [
+          "T3074",
+          "BR0"
+        ],
+        "mnemonic": "~MOVRW(561)"
+      },
+      {
+        "operands": [
+          "C3072",
+          "BR1"
+        ],
+        "mnemonic": "~MOVRW(561)"
+      },
+      {
+        "operands": [
+          "#9FFF",
+          "BR2"
+        ],
+        "mnemonic": "~MOVL(498)"
+      },
+      {
+        "operands": [
+          "H515",
+          "BR3"
+        ],
+        "mnemonic": "~MOVR(560)"
+      },
+      {
+        "operands": [
+          "H1408",
+          "BR4"
+        ],
+        "mnemonic": "~MOVR(560)"
+      },
+      {
+        "operands": [
+          "FI3"
+        ],
+        "mnemonic": "LD"
+      },
+      {
+        "operands": [
+          "FI3"
+        ],
+        "mnemonic": "RSET"
+      },
+      {
+        "operands": [
+          "1,BR3"
+        ],
+        "mnemonic": "#SET"
+      },
+      {
+        "operands": [
+          ",-IR62",
+          "2,BR3"
+        ],
+        "mnemonic": "~BMOV(559)"
+      },
+      {
+        "operands": [
+          ",-IR63",
+          "2,BR3"
+        ],
+        "mnemonic": "~MOV(021)"
+      },
+      {
+        "operands": [
+          ",-IR63",
+          "1,BR3"
+        ],
+        "mnemonic": "~MOV(021)"
+      },
+      {
+        "operands": [
+          ",-IR62",
+          ",BR3"
+        ],
+        "mnemonic": "~BMOV(559)"
+      },
+      {
+        "operands": [
+          "&1024"
+        ],
+        "mnemonic": "FBBCALL"
+      },
+      {
+        "operands": [
+          "1,BR3",
+          ",IR62+"
+        ],
+        "mnemonic": "~BMOV(559)"
+      },
+      {
+        "operands": [
+          "3,BR3",
+          ",IR62+"
+        ],
+        "mnemonic": "~BMOV(559)"
+      },
+      {
+        "operands": [],
+        "mnemonic": "FBIRET"
+      }
+    ],
+    "instanceNumber": 3,
+    "bases": [
+      {
+        "address": "T3074",
+        "size": 2
+      },
+      {
+        "address": "C3072",
+        "size": 0
+      },
+      {
+        "address": "#00009FFF",
+        "size": 0
+      },
+      {
+        "address": "H515",
+        "size": 3
+      },
+      {
+        "address": "H1408",
+        "size": 0
+      }
+    ],
+    "operands": [],
+    "bodyNumber": 1024,
+    "mnemonic": "BLINK"
+  }
+]

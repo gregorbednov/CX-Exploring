@@ -1,0 +1,4 @@
+2026-11-16 07:38:11 INFO  ExportCJ1Functions.java> Exported ?ProgramCheck_FBBody@PLC_Program@@QAEXPAVFuncCheckStruct@@@Z at 121f11aa  
+2026-11-16 07:38:11 INFO  ExportCJ1Functions.java> Exported ?FixFBBodyPFsave@PLC_Program@@QAEXXZ at 121de871  
+2026-11-16 07:38:27 INFO  ExportCJ1Functions.java> Exported ?CreateTemporariesAndDoAsicFix@PLC_Program@@QAEXXZ at 121dea55  
+2026-11-16 07:38:27 INFO  ExportCJ1Functions.java> Exported FUN_121eab99 at 121eab99  

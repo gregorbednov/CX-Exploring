@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "engine": "ghidra",
+  "engineVersion": "12.1.4",
+  "sourceSHA256": "a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141",
+  "language": "x86:LE:32:default",
+  "imageBase": "12000000",
+  "status": "research-only; CPU encoding unverified",
+  "analysisMode": "selected-functions; no whole-program auto-analysis",
+  "limitations": "Types and calling conventions may be incomplete; compare assembly before assigning semantics.",
+  "functions": [
+    {
+      "requestedAddress": "121d68cf",
+      "entry": "121d68cf",
+      "name": "?GetProgramBinary@PLC_Program@@QAEPAHPAH@Z",
+      "signature": "undefined ?GetProgramBinary@PLC_Program@@QAEPAHPAH@Z(void)",
+      "instructions": [
+        {
+          "address": "121d68cf",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "121d68d0",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "121d68d2",
+          "text": "SUB ESP,0x14"
+        },
+        {
+          "address": "121d68d5",
+          "text": "MOV dword ptr [EBP + -0x14],ECX"
+        },
+        {
+          "address": "121d68d8",
+          "text": "MOV dword ptr [EBP + -0x4],0x0"
+        },
+        {
+          "address": "121d68df",
+          "text": "MOV EAX,dword ptr [EBP + -0x14]"
+        },
+        {
+          "address": "121d68e2",
+          "text": "MOV ECX,dword ptr [EAX + 0x214]"
+        },
+        {
+          "address": "121d68e8",
+          "text": "MOV dword ptr [EBP + -0xc],ECX"
+        },
+        {
+          "address": "121d68eb",
+          "text": "MOV EDX,dword ptr [EBP + -0xc]"
+        },
+        {
+          "address": "121d68ee",
+          "text": "MOV dword ptr [EBP + -0x8],EDX"
+        },
+        {
+          "address": "121d68f1",
+          "text": "CMP dword ptr [EBP + -0x8],0x0"
+        },
+        {
+          "address": "121d68f5",
+          "text": "JZ 0x121d691f"
+        },
+        {
+          "address": "121d68f7",
+          "text": "MOV EAX,dword ptr [EBP + -0x8]"
+        },
+        {
+          "address": "121d68fa",
+          "text": "MOV dword ptr [EBP + -0x10],EAX"
+        },
+        {
+          "address": "121d68fd",
+          "text": "MOV ECX,dword ptr [EBP + -0x10]"
+        },
+        {
+          "address": "121d6900",
+          "text": "MOV EDX,dword ptr [ECX]"
+        },
+        {
+          "address": "121d6902",
+          "text": "MOV dword ptr [EBP + -0x8],EDX"
+        },
+        {
+          "address": "121d6905",
+          "text": "MOV EAX,dword ptr [EBP + -0x10]"
+        },
+        {
+          "address": "121d6908",
+          "text": "MOV ECX,dword ptr [EAX + 0x8]"
+        },
+        {
+          "address": "121d690b",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "121d690e",
+          "text": "MOV EDX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "121d6911",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "121d6912",
+          "text": "MOV ECX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "121d6915",
+          "text": "CALL 0x1216f468"
+        },
+        {
+          "address": "121d691a",
+          "text": "MOV dword ptr [EBP + 0x8],EAX"
+        },
+        {
+          "address": "121d691d",
+          "text": "JMP 0x121d68f1"
+        },
+        {
+          "address": "121d691f",
+          "text": "MOV EAX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "121d6922",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "121d6924",
+          "text": "POP EBP"
+        },
+        {
+          "address": "121d6925",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [
+        {
+          "site": "121d6915",
+          "target": "1216f468"
+        }
+      ],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nundefined4 __thiscall _GetProgramBinary_PLC_Program__QAEPAHPAH_Z(int param_1,undefined4 param_2)\r\n\r\n{\r\n  undefined4 uStack_c;\r\n  \r\n                    /* 0x1d68cf  293  ?GetProgramBinary@PLC_Program@@QAEPAHPAH@Z */\r\n  uStack_c \u003d *(undefined4 **)(param_1 + 0x214);\r\n  while (uStack_c !\u003d (undefined4 *)0x0) {\r\n    uStack_c \u003d (undefined4 *)*uStack_c;\r\n    param_2 \u003d func_0x1216f468(param_2);\r\n  }\r\n  return param_2;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "12012660",
+      "entry": "12012660",
+      "name": "?IsProgramCopyProhibited@PLC_KBase@@QAEHXZ",
+      "signature": "undefined ?IsProgramCopyProhibited@PLC_KBase@@QAEHXZ(void)",
+      "instructions": [
+        {
+          "address": "12012660",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "12012661",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "12012663",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12012664",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "12012667",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "1201266a",
+          "text": "MOV EAX,dword ptr [EAX + 0x2ac]"
+        },
+        {
+          "address": "12012670",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "12012672",
+          "text": "POP EBP"
+        },
+        {
+          "address": "12012673",
+          "text": "RET"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nundefined4 __fastcall _IsProgramCopyProhibited_PLC_KBase__QAEHXZ(int param_1)\r\n\r\n{\r\n                    /* 0x12660  455  ?IsProgramCopyProhibited@PLC_KBase@@QAEHXZ */\r\n  return *(undefined4 *)(param_1 + 0x2ac);\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "12012680",
+      "entry": "12012680",
+      "name": "?IsProgramOverwriteProhibited@PLC_KBase@@QAEHXZ",
+      "signature": "undefined ?IsProgramOverwriteProhibited@PLC_KBase@@QAEHXZ(void)",
+      "instructions": [
+        {
+          "address": "12012680",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "12012681",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "12012683",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12012684",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "12012687",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "1201268a",
+          "text": "MOV EAX,dword ptr [EAX + 0x2b0]"
+        },
+        {
+          "address": "12012690",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "12012692",
+          "text": "POP EBP"
+        },
+        {
+          "address": "12012693",
+          "text": "RET"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nundefined4 __fastcall _IsProgramOverwriteProhibited_PLC_KBase__QAEHXZ(int param_1)\r\n\r\n{\r\n                    /* 0x12680  457  ?IsProgramOverwriteProhibited@PLC_KBase@@QAEHXZ */\r\n  return *(undefined4 *)(param_1 + 0x2b0);\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "120126c0",
+      "entry": "120126c0",
+      "name": "?IsExtendedProtect@PLC_KBase@@QAEHXZ",
+      "signature": "undefined ?IsExtendedProtect@PLC_KBase@@QAEHXZ(void)",
+      "instructions": [
+        {
+          "address": "120126c0",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "120126c1",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "120126c3",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "120126c4",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "120126c7",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "120126ca",
+          "text": "MOV EAX,dword ptr [EAX + 0x2bc]"
+        },
+        {
+          "address": "120126d0",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "120126d2",
+          "text": "POP EBP"
+        },
+        {
+          "address": "120126d3",
+          "text": "RET"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nundefined4 __fastcall _IsExtendedProtect_PLC_KBase__QAEHXZ(int param_1)\r\n\r\n{\r\n                    /* 0x126c0  419  ?IsExtendedProtect@PLC_KBase@@QAEHXZ */\r\n  return *(undefined4 *)(param_1 + 700);\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "12012960",
+      "entry": "12012960",
+      "name": "?SetUMProtectPassword@PLC_KBase@@QAEXVCString@@@Z",
+      "signature": "undefined ?SetUMProtectPassword@PLC_KBase@@QAEXVCString@@@Z(void)",
+      "instructions": [
+        {
+          "address": "12012960",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "12012961",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "12012963",
+          "text": "PUSH -0x1"
+        },
+        {
+          "address": "12012965",
+          "text": "PUSH 0x1224f5f9"
+        },
+        {
+          "address": "1201296a",
+          "text": "MOV EAX,FS:[0x0]"
+        },
+        {
+          "address": "12012970",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12012971",
+          "text": "MOV dword ptr FS:[0x0],ESP"
+        },
+        {
+          "address": "12012978",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12012979",
+          "text": "MOV dword ptr [EBP + -0x10],ECX"
+        },
+        {
+          "address": "1201297c",
+          "text": "MOV dword ptr [EBP + -0x4],0x0"
+        },
+        {
+          "address": "12012983",
+          "text": "LEA EAX,[EBP + 0x8]"
+        },
+        {
+          "address": "12012986",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12012987",
+          "text": "MOV ECX,dword ptr [EBP + -0x10]"
+        },
+        {
+          "address": "1201298a",
+          "text": "ADD ECX,0x2b4"
+        },
+        {
+          "address": "12012990",
+          "text": "CALL 0x1224e2b4"
+        },
+        {
+          "address": "12012995",
+          "text": "MOV dword ptr [EBP + -0x4],0xffffffff"
+        },
+        {
+          "address": "1201299c",
+          "text": "LEA ECX,[EBP + 0x8]"
+        },
+        {
+          "address": "1201299f",
+          "text": "CALL 0x1224e2a2"
+        },
+        {
+          "address": "120129a4",
+          "text": "MOV ECX,dword ptr [EBP + -0xc]"
+        },
+        {
+          "address": "120129a7",
+          "text": "MOV dword ptr FS:[0x0],ECX"
+        },
+        {
+          "address": "120129ae",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "120129b0",
+          "text": "POP EBP"
+        },
+        {
+          "address": "120129b1",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [
+        {
+          "site": "12012990",
+          "target": "1224e2b4"
+        },
+        {
+          "site": "1201299f",
+          "target": "1224e2a2"
+        }
+      ],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __fastcall _SetUMProtectPassword_PLC_KBase__QAEXVCString___Z(undefined4 param_1)\r\n\r\n{\r\n  undefined4 *unaff_FS_OFFSET;\r\n  undefined4 uStack_10;\r\n  undefined *puStack_c;\r\n  undefined4 uStack_8;\r\n  \r\n                    /* 0x12960  608  ?SetUMProtectPassword@PLC_KBase@@QAEXVCString@@@Z */\r\n  puStack_c \u003d \u0026UNK_1224f5f9;\r\n  uStack_10 \u003d *unaff_FS_OFFSET;\r\n  *unaff_FS_OFFSET \u003d \u0026uStack_10;\r\n  uStack_8 \u003d 0;\r\n  func_0x1224e2b4(\u0026stack0x00000004,param_1);\r\n  uStack_8 \u003d 0xffffffff;\r\n  func_0x1224e2a2();\r\n  *unaff_FS_OFFSET \u003d uStack_10;\r\n  return;\r\n}\r\n\r\n"
+    }
+  ]
+}

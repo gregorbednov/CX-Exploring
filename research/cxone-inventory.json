@@ -1,0 +1,92 @@
+{
+  "source": "dfc613c3-390d-420a-b834-28345c197920",
+  "sha256": "f8f41809c4d7c661ddad7b3d54c2d5a0bc170c4ef2eff8856dc693bf68938af1",
+  "zipEntries": 4597,
+  "relevant": [
+    {
+      "path": "CXONE v4.40/utility/Flow(Japanese)/CPS (FW)/CPS_CJ1M-CPU21_Ver3_1.xml",
+      "bytes": 66616,
+      "sha256": "f7172da33b6d58fd3f6ec0fc1c3e9ad052a4313e4005550cf9bde101fcae69a6"
+    },
+    {
+      "path": "CXONE v4.40/utility/Flow(Japanese)/CPS (FW)/CPS_CJ1M-CPU11_Ver3_1.xml",
+      "bytes": 66616,
+      "sha256": "8e1e40748f0868b3aeaabb83f83db77b4471a0d3d1f645fd3c09973bcab0f464"
+    },
+    {
+      "path": "CXONE v4.40/utility/Flow(Japanese)/CPS (FW)/CPS_CJ1H-CPU67H_Ver3_1.xml",
+      "bytes": 63122,
+      "sha256": "963bdbd739b2ecc6eab01be444f929b71f36f8d83f15508202aecf8c4a9afd26"
+    },
+    {
+      "path": "CXONE v4.40/utility/Flow(Japanese)/CPS (FW)/CPS_CJ1H-CPU66H_Ver3_1.xml",
+      "bytes": 63121,
+      "sha256": "fd84e938f44873671bd8458bf52bc1c8a4a31ef5a52e7be0a41e82bfeceb1537"
+    },
+    {
+      "path": "CXONE v4.40/CXServer.cab",
+      "bytes": 182066,
+      "sha256": "4e65b319098dfa349c675e346f4e0d4b3eecb5b2ad044fd23543007b6f2a8178"
+    },
+    {
+      "path": "CXONE v4.40/CXSHelp.cab",
+      "bytes": 9350625,
+      "sha256": "c23f396e4d029cc845d2bd1eb4840c2b95f2e9487fdec9d772f7b89a3c0be4f8"
+    },
+    {
+      "path": "CXONE v4.40/CXSFinsM.cab",
+      "bytes": 528,
+      "sha256": "a7af5def0298ad085b9e0feb773758fbad5e69fc056f7b976be222145159a61d"
+    },
+    {
+      "path": "CXONE v4.40/CXSFins.cab",
+      "bytes": 392228,
+      "sha256": "d9e14711080f18e3abb9cd485cc1b4dbdd8ea9d597a32de594e6c89382d6ba53"
+    },
+    {
+      "path": "CXONE v4.40/CXSCoreR.cab",
+      "bytes": 8560677,
+      "sha256": "e93a8947d794bb4cd38fc2719aaa2a5e63a0cf8feb4afa97d4578e3881735f51"
+    },
+    {
+      "path": "CXONE v4.40/CXSCore.cab",
+      "bytes": 1351910,
+      "sha256": "31ea6ba59d90f8d50cabe918d43763b4828f78199d3a1b84257ea13c6572c669"
+    },
+    {
+      "path": "CXONE v4.40/CXProc.cab",
+      "bytes": 46504179,
+      "sha256": "5dcd0583be2212877e887beb5f19edeb4e8c0e04a2dec669ea9be22aeb92cdb7"
+    },
+    {
+      "path": "CXONE v4.40/CXPosR.cab",
+      "bytes": 8800782,
+      "sha256": "965d79adb9d5a9d73f42da409cd68d5bba92afeed2876c212553446c443ef757"
+    },
+    {
+      "path": "CXONE v4.40/CXPos.cab",
+      "bytes": 547067,
+      "sha256": "dce2c2cc0e8615dc6ae4596ac08ac9c48a6fa7cf7d822746443d5d24df831532"
+    },
+    {
+      "path": "CXONE v4.40/CXPHelp.cab",
+      "bytes": 60520828,
+      "sha256": "4176b58d6b14d85168d8ff773f972a6067b24165a8cf83de1564a6d54705b76f"
+    },
+    {
+      "path": "CXONE v4.40/CXPFBL.cab",
+      "bytes": 133928,
+      "sha256": "b5046e8a5c80c92b8cd20e9e986836d8d2df4357a01df2e9234d77841be0d18e"
+    },
+    {
+      "path": "CXONE v4.40/CXPCoreR.cab",
+      "bytes": 110510174,
+      "sha256": "0e88ceb28fe93d0f18e7433c223af3c0dba7e8e89710530d12fd7495b6654d94"
+    },
+    {
+      "path": "CXONE v4.40/CXPCore.cab",
+      "bytes": 7188966,
+      "sha256": "8b33820751c4708c40bd272cbcdfb70052851ec26f38cfb75557a89268a9669f"
+    }
+  ]
+}

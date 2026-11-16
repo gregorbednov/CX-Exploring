@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "status": "compiler-file-observed",
+  "method": "Frida observer; no native calls or argument replacement",
+  "replayedFrom": "E:\\cx-proger\\research\\cj1-oracle\\cj1m-baseline-runtime-6048",
+  "declaredCPU": "CJ1M CPU21",
+  "cpuDeclarationVerified": false,
+  "project": "E:\\cx-proger\\research\\cj1-oracle\\cj1m-experiments\\baseline\\project.cxp",
+  "sourceSHA256": "07b842a8a2a9830f4778ee1ef4ed07111b5b508328adb1fec9055c388903a7c7",
+  "sourceUnchanged": true,
+  "sourceIdentityInCompilerVerified": false,
+  "compilerSHA256": "a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141",
+  "observerSHA256": "01f6f692061b1793d7b698f54dcc79253f92141dc09a0152bf88956086bfd6d7",
+  "captureVerified": true,
+  "auditorSHA256": "12df598fb24639e0ac9fc324e0301501167bae922b77afed866f30f627bc37bf",
+  "eventsSHA256": "cb702ba6bf3e8098033cc5ec5673bc4ffe2eadf37880bb1c72a798fa9c0a5422",
+  "eventCount": 1125,
+  "instructionCount": 562,
+  "programCount": 2,
+  "checkCount": 286,
+  "serializedInstructionCount": 263,
+  "errors": [],
+  "profiles": [
+    "{\"descriptor\":\"0x122c6670\",\"selector\":4,\"familyMaskLow\":0,\"familyMaskHigh\":16}",
+    "{\"descriptor\":\"0x122c7dc8\",\"selector\":8,\"familyMaskLow\":1024,\"familyMaskHigh\":0}"
+  ],
+  "compileProfiles": [
+    "{\"descriptor\":\"0x122c7dc8\",\"selector\":8,\"familyMaskLow\":1024,\"familyMaskHigh\":0}"
+  ],
+  "compilerFiles": [
+    {
+      "file": "compiler-output-875.bin",
+      "byteLength": 4592,
+      "sha256": "8a88c6e726542537787cea1419ccc42a1d203a37efb2304218c2a4e1687ce4f3",
+      "observedPath": "C:\\Users\\Greg\\AppData\\Local\\Temp\\BINC54D.tmp"
+    }
+  ],
+  "compilerBinaryCaptured": true,
+  "executableUMCaptured": false,
+  "hardwareQualified": false,
+  "limitations": [
+    "CPU and source identity require matching manual compile evidence.",
+    "Container bytes are x86 memory order; PLC wire serialization is unverified.",
+    "Program buffers alone do not establish a complete serialized UM image."
+  ]
+}

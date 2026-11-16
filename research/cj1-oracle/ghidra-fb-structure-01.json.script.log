@@ -1,0 +1,5 @@
+2026-11-15 05:56:02 INFO  ExportCJ1Functions.java> Exported ?InsertFBListWithSorting@PLC_KBase@@AAEXPAV?$CTypedPtrList@VCPtrList@@PAVPLC_Program@@@@PAVPLC_Program@@@Z at 121d330e  
+2026-11-15 05:56:02 INFO  ExportCJ1Functions.java> Exported ?FixFBBodyPFsave@PLC_Program@@QAEXXZ at 121de871  
+2026-11-15 05:56:02 INFO  ExportCJ1Functions.java> Exported ?InsertFBIN@PLC_Program@@QAEXXZ at 121e3d2f  
+2026-11-15 05:56:02 INFO  ExportCJ1Functions.java> Exported ?SetFBBaseBodyNum@PLC_Program@@QAEXH@Z at 1221eb8f  
+2026-11-15 05:56:02 INFO  ExportCJ1Functions.java> Exported ?StringToDataType@InstructionInst@@SA?AW4nDATA_TYPE@OMRONCXPKBASECOMPLib@@AAVCString@@@Z at 12175f7c  

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "method": "oleaut32-LoadTypeLibEx-REGKIND_NONE",
+  "sourceSHA256": "a8d1d9585de516b2b9ea859c32282a66efb1a15bebdf9413617978cf0db4ea78",
+  "sourceName": "POUTypeContainer.dll",
+  "pointerBytes": 8,
+  "vendorObjectCreated": false,
+  "typeNames": [
+    "_ICXP_POUTypeEvents2:TKIND_DISPATCH",
+    "CXP_POUType2:TKIND_COCLASS",
+    "ICXP_POUType2:TKIND_DISPATCH"
+  ],
+  "enums": []
+}

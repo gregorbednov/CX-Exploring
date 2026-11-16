@@ -1,0 +1,5 @@
+2026-11-16 02:07:16 INFO  ExportCJ1Functions.java> Exported ?GetProgramBinary@PLC_Program@@QAEPAHPAH@Z at 121d68cf  
+2026-11-16 02:07:16 INFO  ExportCJ1Functions.java> Exported ?IsProgramCopyProhibited@PLC_KBase@@QAEHXZ at 12012660  
+2026-11-16 02:07:16 INFO  ExportCJ1Functions.java> Exported ?IsProgramOverwriteProhibited@PLC_KBase@@QAEHXZ at 12012680  
+2026-11-16 02:07:16 INFO  ExportCJ1Functions.java> Exported ?IsExtendedProtect@PLC_KBase@@QAEHXZ at 120126c0  
+2026-11-16 02:07:16 INFO  ExportCJ1Functions.java> Exported ?SetUMProtectPassword@PLC_KBase@@QAEXVCString@@@Z at 12012960  

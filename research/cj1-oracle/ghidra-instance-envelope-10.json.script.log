@@ -1,0 +1,3 @@
+2026-11-15 18:09:19 INFO  ExportCJ1Functions.java> Exported ?InsertFBIN@PLC_Program@@QAEXXZ at 121e3d2f  
+2026-11-15 18:09:19 INFO  ExportCJ1Functions.java> Exported ?SetBaseRegisterSize@PLC_Program@@QAEHHH@Z at 121d6276  
+2026-11-15 18:09:19 INFO  ExportCJ1Functions.java> Exported ?SetFBBaseBodyNum@PLC_Program@@QAEXH@Z at 1221eb8f  

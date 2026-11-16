@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "engine": "ghidra",
+  "engineVersion": "12.1.4",
+  "sourceSHA256": "a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141",
+  "limitations": "Literal bytes in executable blocks only; receiver type and instruction boundaries require verification.",
+  "matches": [
+    {
+      "displacement": "2d7c",
+      "matchAddress": "121b9ace",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "2d7c",
+      "matchAddress": "121c5b07",
+      "instructionAddress": "121c5b06",
+      "instruction": "ADD EAX,0x2d7c",
+      "functionEntry": "121c28ef",
+      "function": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2d7c",
+      "matchAddress": "121cf706",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    }
+  ]
+}

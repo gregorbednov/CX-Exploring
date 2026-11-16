@@ -1,0 +1,70 @@
+2026-11-15 19:27:26 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Users/Greg/AppData/Roaming/craft-anything/engines/ghidra/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-15 19:27:26 INFO  (LoggingInitialization) Using log file: E:\cx-proger\research\cj1-oracle\ghidra-section-fields-11.json.log  
+2026-11-15 19:27:26 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-15 19:27:26 INFO  (Preferences) Loading user preferences: C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences  
+2026-11-15 19:27:26 INFO  (ClassSearcher) Searching for classes...  
+2026-11-15 19:27:27 INFO  (ClassSearcher) Class search complete (1388 ms)  
+2026-11-15 19:27:28 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-15 19:27:28 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-15 19:27:28 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-15 19:27:28 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-15 19:27:29 INFO  (AnalyzeHeadless) Headless startup complete (8034 ms)  
+2026-11-15 19:27:29 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-15 19:27:30 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    E:\cx-proger\nautilus\tools\omron-research\ghidra
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts  
+2026-11-15 19:27:30 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-15 19:27:30 INFO  (HeadlessAnalyzer) Opening existing project: E:\cx-proger\research\ghidra-tool\cj1-a32ada50d87bc396  
+2026-11-15 19:27:30 INFO  (HeadlessProject) Opening project: E:\cx-proger\research\ghidra-tool\cj1-a32ada50d87bc396  
+2026-11-15 19:27:35 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141.dll  
+2026-11-15 19:27:37 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportCJ1FieldReferences.java 'E:\cx-proger\research\cj1-oracle\ghidra-section-fields-11.json' '2d7c' '2d80' '2d84' '2d88' '2d8c' '2d90' '2d94'   
+2026-11-15 19:27:41 ERROR (HeadlessAnalyzer) ExportCJ1FieldReferences.java:38: error: cannot find symbol
+     Function previous=currentProgram.getFunctionManager().getFunctionBefore(hit);
+                                                          ^
+  symbol:   method getFunctionBefore(ghidra.program.model.address.Address)
+  location: interface ghidra.program.model.listing.FunctionManager
+skipping E:\cx-proger\nautilus\tools\omron-research\ghidra\ExportCJ1FieldReferences.java
+  
+2026-11-15 19:27:41 ERROR (HeadlessAnalyzer) REPORT SCRIPT ERROR: ExportCJ1FieldReferences.java : The class could not be found. It must be the public class of the .java file: ExportCJ1FieldReferences not found by f6ebac [1] ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: ExportCJ1FieldReferences not found by f6ebac [1]
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:917)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1093)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileNoImport(HeadlessAnalyzer.java:1191)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFolderNoImport(HeadlessAnalyzer.java:1363)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processNoImport(HeadlessAnalyzer.java:1392)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:449)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:199)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:81)
+	at ghidra.Ghidra.main(Ghidra.java:54)
+Caused by: java.lang.ClassNotFoundException: ExportCJ1FieldReferences not found by f6ebac [1]
+	at org.apache.felix.framework.BundleWiringImpl.findClassOrResourceByDelegation(BundleWiringImpl.java:1591)
+	at org.apache.felix.framework.BundleWiringImpl.access$300(BundleWiringImpl.java:79)
+	at org.apache.felix.framework.BundleWiringImpl$BundleClassLoader.loadClass(BundleWiringImpl.java:1976)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at org.apache.felix.framework.Felix.loadBundleClass(Felix.java:2116)
+	at org.apache.felix.framework.BundleImpl.loadClass(BundleImpl.java:986)
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:166)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 9 more
+ 

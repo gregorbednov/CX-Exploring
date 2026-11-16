@@ -1,0 +1,51 @@
+CREATED
+COUNT=0
+USED 0 bits=8942276 words=0
+USED 1 bits=8942276 words=0
+USED 2 bits=8942276 words=117963933
+USED 3 bits=1 words=0
+USED 4 bits=0 words=0
+EARLYSIZE 0=0
+EARLYSIZE 1=0
+EARLYSIZE 2=0
+EARLYSIZE 3=2
+EARLYSIZE 4=0
+BEFORE EN result=1 name=EN offset=0,BR3
+BEFORE ENO result=1 name=ENO offset=1,BR3
+ADDED TIMER_1
+ADDED TIMER_2
+ADDED ON
+ADDED PV
+ADDED PN
+ADDED IN
+ADDED OUT
+COUNT=7
+USED 0 bits=8942276 words=2
+USED 1 bits=8942276 words=0
+USED 2 bits=8942276 words=117963933
+USED 3 bits=1 words=2
+USED 4 bits=0 words=0
+EARLYSIZE 0=32
+EARLYSIZE 1=0
+EARLYSIZE 2=0
+EARLYSIZE 3=37
+EARLYSIZE 4=0
+API 56 RVA=6ac0
+API 60 RVA=73e0
+API 388 RVA=eb60
+AFTER EN result=1 name=EN offset=0,BR3
+AFTER ENO result=1 name=ENO offset=1,BR3
+AFTER TIMER_1 result=1 name=TIMER_1 offset=0,BR0
+AFTER TIMER_2 result=1 name=TIMER_2 offset=1,BR0
+AFTER ON result=1 name=ON offset=4,BR3
+AFTER PV result=1 name=PV offset=1,BR3
+AFTER PN result=1 name=PN offset=2,BR3
+AFTER IN result=1 name=IN offset=2,BR3
+AFTER OUT result=1 name=OUT offset=3,BR3
+SIZE 0=32
+SIZE 1=0
+SIZE 2=0
+SIZE 3=37
+SIZE 4=0
+DONE
+EVENTBASES=3,3,3,3,3,3,3,3,3

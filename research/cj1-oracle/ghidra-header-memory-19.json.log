@@ -1,0 +1,49 @@
+2026-11-16 03:52:33 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Users/Greg/AppData/Roaming/craft-anything/engines/ghidra/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-16 03:52:33 INFO  (LoggingInitialization) Using log file: E:\cx-proger\research\cj1-oracle\ghidra-header-memory-19.json.log  
+2026-11-16 03:52:34 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-16 03:52:34 INFO  (Preferences) Loading user preferences: C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences  
+2026-11-16 03:52:34 INFO  (ClassSearcher) Searching for classes...  
+2026-11-16 03:52:35 INFO  (ClassSearcher) Class search complete (1290 ms)  
+2026-11-16 03:52:35 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-16 03:52:36 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-16 03:52:36 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-16 03:52:36 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-16 03:52:37 INFO  (AnalyzeHeadless) Headless startup complete (5618 ms)  
+2026-11-16 03:52:37 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-16 03:52:37 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    E:\cx-proger\nautilus\tools\omron-research\ghidra
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts  
+2026-11-16 03:52:37 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-16 03:52:37 INFO  (HeadlessAnalyzer) Opening existing project: E:\cx-proger\research\ghidra-tool\cj1-a32ada50d87bc396  
+2026-11-16 03:52:37 INFO  (HeadlessProject) Opening project: E:\cx-proger\research\ghidra-tool\cj1-a32ada50d87bc396  
+2026-11-16 03:52:41 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141.dll  
+2026-11-16 03:52:42 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportCJ1Functions.java 'E:\cx-proger\research\cj1-oracle\ghidra-header-memory-19.json' '121ce5b2' '121ce6f1' '121ce6a1' '121d0137' '12012b20' '12012b40'   
+2026-11-16 03:52:42 INFO  (HeadlessAnalyzer) SCRIPT: E:\cx-proger\nautilus\tools\omron-research\ghidra\ExportCJ1Functions.java  
+2026-11-16 03:52:42 INFO  (GhidraScript) ExportCJ1Functions.java> Exported ?SetBaseRegister@PLC_KBase@@QAEHHPAVCString@@H@Z at 121ce5b2  
+2026-11-16 03:52:43 INFO  (GhidraScript) ExportCJ1Functions.java> Exported ?SetStackRegister@PLC_KBase@@QAEHPAVCString@@HH@Z at 121ce6f1  
+2026-11-16 03:52:43 INFO  (GhidraScript) ExportCJ1Functions.java> Exported ?GetBaseRegister@PLC_KBase@@QAEHHPAVCString@@PAH@Z at 121ce6a1  
+2026-11-16 03:52:43 INFO  (GhidraScript) ExportCJ1Functions.java> Exported ?GetBaseRegisterAddressAndSize@PLC_KBase@@QAEHHAAH0@Z at 121d0137  
+2026-11-16 03:52:43 INFO  (GhidraScript) ExportCJ1Functions.java> Exported ?IsAutoAllocationMemoryEnabled@PLC_KBase@@QBEHXZ at 12012b20  
+2026-11-16 03:52:43 INFO  (GhidraScript) ExportCJ1Functions.java> Exported ?SetAutoAllocationMemoryEnabled@PLC_KBase@@QAEXH@Z at 12012b40  
+2026-11-16 03:52:43 INFO  (HeadlessAnalyzer) REPORT: Discarding changes to the following read-only file: /a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141.dll  

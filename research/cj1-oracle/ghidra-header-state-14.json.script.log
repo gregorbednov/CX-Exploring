@@ -1,0 +1,6 @@
+2026-11-15 22:30:27 INFO  ExportCJ1Functions.java> Exported ?SetStartUpFlag@PLC_Program@@QAEHPAVPLC_KBase@@H@Z at 12215fb8  
+2026-11-15 22:30:27 INFO  ExportCJ1Functions.java> Exported ?GetStartUpFlag@PLC_Program@@QAEHXZ at 12012cc0  
+2026-11-15 22:30:27 INFO  ExportCJ1Functions.java> Exported ?MakeTaskConfigurationTable@PLC_KBase@@QAEXPAVPLC_Program@@@Z at 121cbaed  
+2026-11-15 22:30:27 INFO  ExportCJ1Functions.java> Exported ?GetTaskConfigurationTable@PLC_KBase@@QAEJH@Z at 121cbecf  
+2026-11-15 22:30:27 INFO  ExportCJ1Functions.java> Exported ?GetStackRegister@PLC_KBase@@QAEXPAVCString@@PAH1@Z at 121ce752  
+2026-11-15 22:30:27 INFO  ExportCJ1Functions.java> Exported ?CreateStackAddress@PLC_KBase@@AAEHPAUStackRegisterStruct@@PAUDefaultStackRegisterStruct@@@Z at 121ceb6d  

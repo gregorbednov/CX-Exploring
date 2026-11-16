@@ -1,0 +1,11 @@
+2026-11-16 02:29:06 INFO  ExportCJ1Functions.java> Exported ?SetDR_IR_NotDependantFlag@PLC_KBase@@QAEXH@Z at 120128c0  
+2026-11-16 02:29:06 INFO  ExportCJ1Functions.java> Exported ?GetDR_IR_NotDependantFlag@PLC_KBase@@QAEHXZ at 120128e0  
+2026-11-16 02:29:06 INFO  ExportCJ1Functions.java> Exported ?SetUseExtendedTIMHoldStatusArea@PLC_KBase@@QAEXH@Z at 121cf715  
+2026-11-16 02:29:07 INFO  ExportCJ1Functions.java> Exported ?GetUseExtendedTIMHoldStatusArea@PLC_KBase@@QAEHXZ at 121cf72e  
+2026-11-16 02:29:07 INFO  ExportCJ1Functions.java> Exported ?SetTimerCounterModeBcd@PLC_KBase@@QAEXXZ at 121cf6b3  
+2026-11-16 02:29:07 INFO  ExportCJ1Functions.java> Exported ?SetTimerCounterModeHex@PLC_KBase@@QAEXXZ at 121cf6cb  
+2026-11-16 02:29:07 INFO  ExportCJ1Functions.java> Exported ?IsTaskProptectPropertyChecked@PLC_KBase@@QAE_NXZ at 12012aa0  
+2026-11-16 02:29:07 INFO  ExportCJ1Functions.java> Exported ?SetTaskProptectPropertyChecked@PLC_KBase@@QAEX_N@Z at 12012ac0  
+2026-11-16 02:29:07 INFO  ExportCJ1Functions.java> Exported ?SetNestedFBIncluded@PLC_KBase@@QAEX_N@Z at 12012760  
+2026-11-16 02:29:07 INFO  ExportCJ1Functions.java> Exported ?SetUsingStringOrVarInOut@PLC_KBase@@QAEXH@Z at 120127a0  
+2026-11-16 02:29:07 INFO  ExportCJ1Functions.java> Exported ?SetFBProgramUploaded@PLC_KBase@@QAEX_N@Z at 12012720  

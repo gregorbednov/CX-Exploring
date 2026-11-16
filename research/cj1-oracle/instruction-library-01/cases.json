@@ -1,0 +1,466 @@
+[
+  {
+    "id": "case-000",
+    "mnemonic": "LD",
+    "operands": [
+      "W0.00"
+    ]
+  },
+  {
+    "id": "case-001",
+    "mnemonic": "LD",
+    "operands": [
+      "W0.15"
+    ]
+  },
+  {
+    "id": "case-002",
+    "mnemonic": "LD",
+    "operands": [
+      "W1.00"
+    ]
+  },
+  {
+    "id": "case-003",
+    "mnemonic": "LD",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-004",
+    "mnemonic": "LD",
+    "operands": [
+      "W511.15"
+    ]
+  },
+  {
+    "id": "case-005",
+    "mnemonic": "LD",
+    "operands": [
+      "W512.00"
+    ]
+  },
+  {
+    "id": "case-006",
+    "mnemonic": "LD",
+    "operands": [
+      "W0.16"
+    ]
+  },
+  {
+    "id": "case-007",
+    "mnemonic": "LD",
+    "operands": [
+      "W-1.00"
+    ]
+  },
+  {
+    "id": "case-008",
+    "mnemonic": "LD",
+    "operands": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "case-009",
+    "mnemonic": "LD",
+    "operands": [
+      "0.15"
+    ]
+  },
+  {
+    "id": "case-010",
+    "mnemonic": "LD",
+    "operands": [
+      "1.00"
+    ]
+  },
+  {
+    "id": "case-011",
+    "mnemonic": "LD",
+    "operands": [
+      "6143.15"
+    ]
+  },
+  {
+    "id": "case-012",
+    "mnemonic": "LD",
+    "operands": [
+      "6144.00"
+    ]
+  },
+  {
+    "id": "case-013",
+    "mnemonic": "LD",
+    "operands": [
+      "CIO0.00"
+    ]
+  },
+  {
+    "id": "case-014",
+    "mnemonic": "LD",
+    "operands": [
+      "H0.00"
+    ]
+  },
+  {
+    "id": "case-015",
+    "mnemonic": "LD",
+    "operands": [
+      "H1.15"
+    ]
+  },
+  {
+    "id": "case-016",
+    "mnemonic": "LD",
+    "operands": [
+      "H511.15"
+    ]
+  },
+  {
+    "id": "case-017",
+    "mnemonic": "LD",
+    "operands": [
+      "H512.00"
+    ]
+  },
+  {
+    "id": "case-018",
+    "mnemonic": "LD",
+    "operands": [
+      "H1535.15"
+    ]
+  },
+  {
+    "id": "case-019",
+    "mnemonic": "LD",
+    "operands": [
+      "A0.00"
+    ]
+  },
+  {
+    "id": "case-020",
+    "mnemonic": "LD",
+    "operands": [
+      "A447.15"
+    ]
+  },
+  {
+    "id": "case-021",
+    "mnemonic": "LD",
+    "operands": [
+      "A448.00"
+    ]
+  },
+  {
+    "id": "case-022",
+    "mnemonic": "LD",
+    "operands": [
+      "A959.15"
+    ]
+  },
+  {
+    "id": "case-023",
+    "mnemonic": "LD",
+    "operands": [
+      "A960.00"
+    ]
+  },
+  {
+    "id": "case-024",
+    "mnemonic": "LD",
+    "operands": [
+      "D0.00"
+    ]
+  },
+  {
+    "id": "case-025",
+    "mnemonic": "LD",
+    "operands": [
+      "T0"
+    ]
+  },
+  {
+    "id": "case-026",
+    "mnemonic": "LD",
+    "operands": [
+      "T4095"
+    ]
+  },
+  {
+    "id": "case-027",
+    "mnemonic": "LD",
+    "operands": [
+      "T4096"
+    ]
+  },
+  {
+    "id": "case-028",
+    "mnemonic": "LD",
+    "operands": [
+      "C0"
+    ]
+  },
+  {
+    "id": "case-029",
+    "mnemonic": "LD",
+    "operands": [
+      "C4095"
+    ]
+  },
+  {
+    "id": "case-030",
+    "mnemonic": "LD",
+    "operands": [
+      "INVALID"
+    ]
+  },
+  {
+    "id": "case-031",
+    "mnemonic": "LD",
+    "operands": [
+      "w1.15"
+    ]
+  },
+  {
+    "id": "case-032",
+    "mnemonic": "LDNOT",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-033",
+    "mnemonic": "AND",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-034",
+    "mnemonic": "ANDNOT",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-035",
+    "mnemonic": "OR",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-036",
+    "mnemonic": "ORNOT",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-037",
+    "mnemonic": "OUT",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-038",
+    "mnemonic": "OUTNOT",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-039",
+    "mnemonic": "SET",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-040",
+    "mnemonic": "RSET",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-041",
+    "mnemonic": "@LD",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-042",
+    "mnemonic": "%LD",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-043",
+    "mnemonic": "@OUT",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-044",
+    "mnemonic": "%OUT",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-045",
+    "mnemonic": "@SET",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-046",
+    "mnemonic": "%SET",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-047",
+    "mnemonic": "LD(000)",
+    "operands": [
+      "W1.15"
+    ]
+  },
+  {
+    "id": "case-048",
+    "mnemonic": "OUT",
+    "operands": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "case-049",
+    "mnemonic": "OUT",
+    "operands": [
+      "H511.15"
+    ]
+  },
+  {
+    "id": "case-050",
+    "mnemonic": "OUT",
+    "operands": [
+      "H512.00"
+    ]
+  },
+  {
+    "id": "case-051",
+    "mnemonic": "OUT",
+    "operands": [
+      "A0.00"
+    ]
+  },
+  {
+    "id": "case-052",
+    "mnemonic": "OUT",
+    "operands": [
+      "A448.00"
+    ]
+  },
+  {
+    "id": "case-053",
+    "mnemonic": "OUT",
+    "operands": [
+      "D0.00"
+    ]
+  },
+  {
+    "id": "case-054",
+    "mnemonic": "OUT",
+    "operands": [
+      "T0"
+    ]
+  },
+  {
+    "id": "case-055",
+    "mnemonic": "OUT",
+    "operands": [
+      "C0"
+    ]
+  },
+  {
+    "id": "case-056",
+    "mnemonic": "END",
+    "operands": []
+  },
+  {
+    "id": "case-057",
+    "mnemonic": "END(001)",
+    "operands": []
+  },
+  {
+    "id": "case-058",
+    "mnemonic": "END(1)",
+    "operands": []
+  },
+  {
+    "id": "case-059",
+    "mnemonic": "NOP",
+    "operands": []
+  },
+  {
+    "id": "case-060",
+    "mnemonic": "NOP(000)",
+    "operands": []
+  },
+  {
+    "id": "case-061",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#0001",
+      "D0"
+    ]
+  },
+  {
+    "id": "case-062",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "&1",
+      "D0"
+    ]
+  },
+  {
+    "id": "case-063",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "&-1",
+      "D0"
+    ]
+  },
+  {
+    "id": "case-064",
+    "mnemonic": "TIM",
+    "operands": [
+      "0",
+      "#0010"
+    ]
+  },
+  {
+    "id": "case-065",
+    "mnemonic": "TIMH(015)",
+    "operands": [
+      "0",
+      "#0010"
+    ]
+  },
+  {
+    "id": "case-066",
+    "mnemonic": "INVALID",
+    "operands": [
+      "W0.00"
+    ]
+  }
+]

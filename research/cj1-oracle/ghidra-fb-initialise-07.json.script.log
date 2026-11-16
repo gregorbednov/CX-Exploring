@@ -1,0 +1,4 @@
+2026-11-15 15:40:58 INFO  ExportCJ1Functions.java> Exported ?Initialise@InstructionInst@@QAEHPAVPLC_KBase@@ABVCString@@H@Z at 1216a9e0  
+2026-11-15 15:40:58 INFO  ExportCJ1Functions.java> Exported ?GetLadderInstructionForFB@PLC_KBase@@QAEPAVCInstruction@@PBVCString@@@Z at 121ba80e  
+2026-11-15 15:40:58 INFO  ExportCJ1Functions.java> Exported ?GetStackSizeBool@PLC_Program@@QBEHXZ at 12012c60  
+2026-11-15 15:40:58 INFO  ExportCJ1Functions.java> Exported ?SetCheckBaseDups@PLC_KBase@@QAEXH@Z at 12012580  

@@ -1,0 +1,4 @@
+2026-11-14 16:11:44 INFO  ExportCJ1Functions.java> Exported ??0PLC_KBase@@QAE@XZ at 121b96e5  
+2026-11-14 16:11:44 INFO  ExportCJ1Functions.java> Exported ?InitialiseKbaseLanguageDLL@@YAXXZ at 121ba0e1  
+2026-11-14 16:11:44 INFO  ExportCJ1Functions.java> Exported ?Initialise@InstructionInst@@QAEHPAVPLC_KBase@@ABVCString@@H@Z at 1216a9e0  
+2026-11-14 16:11:44 INFO  ExportCJ1Functions.java> Exported ??0CString@@QAE@PBD@Z at 1224e2de  

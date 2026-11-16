@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "baselineCJ1H": "cj1h-baseline-runtime-01/compiler-output.bin",
+  "baselineCJ1M": "cj1m-baseline-runtime-6048/compiler-output-875.bin",
+  "baselineSHA256": "8a88c6e726542537787cea1419ccc42a1d203a37efb2304218c2a4e1687ce4f3",
+  "baselinesIdentical": true,
+  "variant": "cj1m-input-bit-runtime-01/compiler-output-875.bin",
+  "variantSHA256": "52d783d09159eb2be3a76aa56dcf899bfd7d313da727107bcabe0a416b28eeb5",
+  "sourceChange": "first task, first rung: LD W0.00 -> LD W0.15",
+  "differentBytes": 1,
+  "difference": {
+    "after": 15,
+    "before": 0,
+    "offset": 3283
+  },
+  "baselineContainer": "e205e000",
+  "variantContainer": "e205e00f",
+  "hardwareQualified": false
+}

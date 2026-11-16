@@ -1,0 +1,5 @@
+2026-11-15 06:33:34 INFO  ExportCJ1Functions.java> Exported ?SetCIIFlag@InstructionInst@@QAEXPAVPLC_KBase@@_N@Z at 12175eb3  
+2026-11-15 06:33:34 INFO  ExportCJ1Functions.java> Exported ?ResetCIIflag@InstructionInst@@QAEXXZ at 12175e8a  
+2026-11-15 06:33:34 INFO  ExportCJ1Functions.java> Exported ?SetCCFlags@InstructionInst@@QAEXXZ at 12175e61  
+2026-11-15 06:33:34 INFO  ExportCJ1Functions.java> Exported ?GenerateInvocationCode@InstructionInst@@QAEHPAVPLC_KBase@@AAVCObList@@_N@Z at 12171499  
+2026-11-15 06:33:34 INFO  ExportCJ1Functions.java> Exported ?GenerateEndOfInvocationCode@InstructionInst@@QAEHPAVPLC_KBase@@@Z at 1217166f  

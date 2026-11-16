@@ -1,0 +1,4 @@
+2026-11-15 14:23:45 INFO  ExportCJ1Functions.java> Exported ?AddToProgram@PLC_Program@@QAEXPAVInstructionInst@@@Z at 121d62a8  
+2026-11-15 14:23:45 INFO  ExportCJ1Functions.java> Exported ?GetText@InstructionInst@@QAEXAAVCString@@H@Z at 1216c2ae  
+2026-11-15 14:23:45 INFO  ExportCJ1Functions.java> Exported ?GetRuntimeClass@PLC_Program@@UBEPAUCRuntimeClass@@XZ at 121d544a  
+2026-11-15 14:23:45 INFO  ExportCJ1Functions.java> Exported ??0CDisAssemble@@QAE@PAVPLC_KBase@@@Z at 12013d74  

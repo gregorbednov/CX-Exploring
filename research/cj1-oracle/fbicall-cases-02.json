@@ -1,0 +1,306 @@
+[
+  {
+    "operands": [
+      "&0",
+      "&0"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-0"
+  },
+  {
+    "operands": [
+      "&0",
+      "&1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-1"
+  },
+  {
+    "operands": [
+      "&0",
+      "&65535"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-2"
+  },
+  {
+    "operands": [
+      "&1",
+      "&0"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-3"
+  },
+  {
+    "operands": [
+      "&1",
+      "&1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-4"
+  },
+  {
+    "operands": [
+      "&1",
+      "&65535"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-5"
+  },
+  {
+    "operands": [
+      "&3",
+      "&0"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-6"
+  },
+  {
+    "operands": [
+      "&3",
+      "&1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-7"
+  },
+  {
+    "operands": [
+      "&3",
+      "&65535"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-8"
+  },
+  {
+    "operands": [
+      "&255",
+      "&0"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-9"
+  },
+  {
+    "operands": [
+      "&255",
+      "&1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-10"
+  },
+  {
+    "operands": [
+      "&255",
+      "&65535"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-11"
+  },
+  {
+    "operands": [
+      "&256",
+      "&0"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-12"
+  },
+  {
+    "operands": [
+      "&256",
+      "&1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-13"
+  },
+  {
+    "operands": [
+      "&256",
+      "&65535"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-14"
+  },
+  {
+    "operands": [
+      "&1023",
+      "&0"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-15"
+  },
+  {
+    "operands": [
+      "&1023",
+      "&1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-16"
+  },
+  {
+    "operands": [
+      "&1023",
+      "&65535"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-17"
+  },
+  {
+    "operands": [
+      "&1024",
+      "&0"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-18"
+  },
+  {
+    "operands": [
+      "&1024",
+      "&1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-19"
+  },
+  {
+    "operands": [
+      "&1024",
+      "&65535"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-20"
+  },
+  {
+    "operands": [
+      "&32767",
+      "&0"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-21"
+  },
+  {
+    "operands": [
+      "&32767",
+      "&1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-22"
+  },
+  {
+    "operands": [
+      "&32767",
+      "&65535"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-23"
+  },
+  {
+    "operands": [
+      "&32768",
+      "&0"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-24"
+  },
+  {
+    "operands": [
+      "&32768",
+      "&1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-25"
+  },
+  {
+    "operands": [
+      "&32768",
+      "&65535"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-26"
+  },
+  {
+    "operands": [
+      "&65535",
+      "&0"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-27"
+  },
+  {
+    "operands": [
+      "&65535",
+      "&1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-28"
+  },
+  {
+    "operands": [
+      "&65535",
+      "&65535"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-29"
+  },
+  {
+    "operands": [
+      "&65536",
+      "&1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-30"
+  },
+  {
+    "operands": [
+      "&0",
+      "&65536"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-31"
+  },
+  {
+    "operands": [
+      "&-1",
+      "&1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-32"
+  },
+  {
+    "operands": [
+      "&0",
+      "&-1"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-33"
+  },
+  {
+    "operands": [
+      "#0003",
+      "&1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-34"
+  },
+  {
+    "operands": [
+      "&0",
+      "#0400"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-35"
+  },
+  {
+    "operands": [
+      "3",
+      "&1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-36"
+  },
+  {
+    "operands": [
+      "&0",
+      "1024"
+    ],
+    "mnemonic": "FBICALL",
+    "id": "fbicall-37"
+  }
+]

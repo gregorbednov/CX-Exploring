@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "method": "native-library-calls-in-disposable-worker",
+  "compilerSHA256": "a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141",
+  "requestSHA256": "cfd918e0a12e119ee41daefb086b9e539783880411cfc047581b747b6a97683f",
+  "programType": 0,
+  "unitVersion": null,
+  "timerCounterMode": "bcd",
+  "fullProgramCompiled": false,
+  "hardwareQualified": false,
+  "files": [
+    {
+      "name": "cases.json",
+      "bytes": 1185,
+      "sha256": "cfd918e0a12e119ee41daefb086b9e539783880411cfc047581b747b6a97683f"
+    },
+    {
+      "name": "events.log",
+      "bytes": 7206,
+      "sha256": "23ce7b0344226c5fb1cdb7d17fe8bb36f08e422eb23fdf0c406d5587d74c388a"
+    },
+    {
+      "name": "injector.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "oracle-source.js",
+      "bytes": 9635,
+      "sha256": "b5cec12800c584f0b05a5be7d54c6e31d8f40972dade5a4fb7950ebea6d4ec83"
+    },
+    {
+      "name": "oracle.js",
+      "bytes": 10728,
+      "sha256": "2c8e88e96c4a95439a936064cb6ebd25db474582bed5e525a7c7ac6d8e18531d"
+    },
+    {
+      "name": "worker.ps1",
+      "bytes": 584,
+      "sha256": "4b9c7a04565047b6a7941cfd4b642db11fa03919cf1e958619f2457c11a53344"
+    },
+    {
+      "name": "worker.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "probe": "parameter-transfer-v1"
+}

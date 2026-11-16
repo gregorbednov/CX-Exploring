@@ -1,0 +1,4881 @@
+[
+  {
+    "id": "blink-original",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "TIMER_1",
+        "initial": ""
+      },
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "TIMER_2",
+        "initial": ""
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "ON",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "PV",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "PN",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "IN",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "OUT",
+        "initial": "FALSE"
+      }
+    ]
+  },
+  {
+    "id": "blink-reversed",
+    "variables": [
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "OUT",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "IN",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "PN",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "PV",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "ON",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "TIMER_2",
+        "initial": ""
+      },
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "TIMER_1",
+        "initial": ""
+      }
+    ]
+  },
+  {
+    "id": "blink-renamed",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "Renamed99",
+        "initial": ""
+      },
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "Renamed98",
+        "initial": ""
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Renamed97",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "Renamed96",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "Renamed95",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Renamed94",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Renamed93",
+        "initial": "FALSE"
+      }
+    ]
+  },
+  {
+    "id": "bits-0-0",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-0-1",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-0-13",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-0-14",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-0-15",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-0-16",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-0-17",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-0-30",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit17",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit18",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit19",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit20",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit21",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit22",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit23",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit24",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit25",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit26",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit27",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit28",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit29",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-0-31",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit17",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit18",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit19",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit20",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit21",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit22",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit23",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit24",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit25",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit26",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit27",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit28",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit29",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit30",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-0-32",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit17",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit18",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit19",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit20",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit21",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit22",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit23",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit24",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit25",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit26",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit27",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit28",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit29",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit30",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit31",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-0-33",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit17",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit18",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit19",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit20",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit21",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit22",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit23",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit24",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit25",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit26",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit27",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit28",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit29",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit30",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit31",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Bit32",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-1-0",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-1-1",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-1-13",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-1-14",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-1-15",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-1-16",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-1-17",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-1-30",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit17",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit18",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit19",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit20",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit21",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit22",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit23",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit24",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit25",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit26",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit27",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit28",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit29",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-1-31",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit17",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit18",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit19",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit20",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit21",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit22",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit23",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit24",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit25",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit26",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit27",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit28",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit29",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit30",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-1-32",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit17",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit18",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit19",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit20",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit21",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit22",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit23",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit24",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit25",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit26",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit27",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit28",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit29",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit30",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit31",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-1-33",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit17",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit18",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit19",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit20",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit21",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit22",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit23",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit24",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit25",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit26",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit27",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit28",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit29",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit30",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit31",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Bit32",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-2-0",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-2-1",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-2-13",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-2-14",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-2-15",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-2-16",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-2-17",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-2-30",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit17",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit18",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit19",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit20",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit21",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit22",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit23",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit24",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit25",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit26",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit27",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit28",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit29",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-2-31",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit17",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit18",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit19",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit20",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit21",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit22",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit23",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit24",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit25",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit26",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit27",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit28",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit29",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit30",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-2-32",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit17",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit18",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit19",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit20",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit21",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit22",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit23",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit24",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit25",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit26",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit27",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit28",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit29",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit30",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit31",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "bits-2-33",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "LocalWord",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit0",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit1",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit2",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit3",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit4",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit5",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit6",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit7",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit8",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit9",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit10",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit11",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit12",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit13",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit14",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit15",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit16",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit17",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit18",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit19",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit20",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit21",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit22",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit23",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit24",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit25",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit26",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit27",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit28",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit29",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit30",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit31",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Bit32",
+        "initial": "FALSE"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "InputInt",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "OutputUint",
+        "initial": "0"
+      }
+    ]
+  },
+  {
+    "id": "mixed-012",
+    "variables": [
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "Value0",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Value1",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 2,
+        "name": "Value2",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 1,
+        "name": "Value3",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Value4",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 7,
+        "name": "Value5",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Value6",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 2,
+        "name": "Value7",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "Value8",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Value9",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 7,
+        "name": "Value10",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Value11",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "Value12",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 1,
+        "name": "Value13",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Value14",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "Timer0",
+        "initial": ""
+      },
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "Timer1",
+        "initial": ""
+      },
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "Timer2",
+        "initial": ""
+      }
+    ]
+  },
+  {
+    "id": "mixed-210",
+    "variables": [
+      {
+        "usage": 2,
+        "typeCode": 7,
+        "name": "Value0",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Value1",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "Value2",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 1,
+        "name": "Value3",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Value4",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 7,
+        "name": "Value5",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Value6",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 2,
+        "name": "Value7",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "Value8",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Value9",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "Value10",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Value11",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 2,
+        "name": "Value12",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 1,
+        "name": "Value13",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Value14",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "Timer0",
+        "initial": ""
+      },
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "Timer1",
+        "initial": ""
+      },
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "Timer2",
+        "initial": ""
+      }
+    ]
+  },
+  {
+    "id": "mixed-102",
+    "variables": [
+      {
+        "usage": 1,
+        "typeCode": 7,
+        "name": "Value0",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Value1",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 2,
+        "name": "Value2",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 1,
+        "name": "Value3",
+        "initial": "0"
+      },
+      {
+        "usage": 1,
+        "typeCode": 0,
+        "name": "Value4",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 7,
+        "name": "Value5",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Value6",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 2,
+        "name": "Value7",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 1,
+        "name": "Value8",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 0,
+        "name": "Value9",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 7,
+        "name": "Value10",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Value11",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 2,
+        "name": "Value12",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 1,
+        "name": "Value13",
+        "initial": "0"
+      },
+      {
+        "usage": 2,
+        "typeCode": 0,
+        "name": "Value14",
+        "initial": "0"
+      },
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "Timer0",
+        "initial": ""
+      },
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "Timer1",
+        "initial": ""
+      },
+      {
+        "usage": 0,
+        "typeCode": 13,
+        "name": "Timer2",
+        "initial": ""
+      }
+    ]
+  },
+  {
+    "id": "empty",
+    "variables": []
+  }
+]

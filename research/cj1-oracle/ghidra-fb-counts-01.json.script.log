@@ -1,0 +1,4 @@
+2026-11-15 06:08:56 INFO  ExportCJ1Functions.java> Exported ?SetNumberOfFBinputs@PLC_Program@@QAEHH@Z at 1221b323  
+2026-11-15 06:08:56 INFO  ExportCJ1Functions.java> Exported ?SetNumberOfFBoutputs@PLC_Program@@QAEHH@Z at 1221b34b  
+2026-11-15 06:08:56 INFO  ExportCJ1Functions.java> Exported ?GetBinaryCode@InstructionInst@@QAEPAHPAH@Z at 1216f468  
+2026-11-15 06:08:57 INFO  ExportCJ1Functions.java> Exported FUN_120447be at 120447be  

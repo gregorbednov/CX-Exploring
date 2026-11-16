@@ -1,0 +1,2 @@
+2026-11-15 13:33:22 INFO  ExportCJ1Functions.java> Exported ?GetBaseAddressMnemonic@PLC_KBase@@AAEXPAVCString@@H@Z at 121cf39d  
+2026-11-15 13:33:22 INFO  ExportCJ1Functions.java> Exported ?CreateBaseAddress@PLC_KBase@@AAEHPAUBaseRegisterStruct@@@Z at 121cec67  

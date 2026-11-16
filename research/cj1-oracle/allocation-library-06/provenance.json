@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "method": "com-pou-header-offline-allocation",
+  "pheadSHA256": "463eb4402bb6fa00453a5d7a745d77ced6be454d77aa2a683eb67de7e38ba71c",
+  "requestSHA256": "f29d2a9c315f3dd1937f576a46ed95cbc127063ddf967aab701ed5060597f8ae",
+  "eventIID": "d9e8bf87-d3ce-4964-aa4a-71aeb47a2d18",
+  "onlineBoolReserve": 0,
+  "onlineOtherReserve": 0,
+  "cpuSpecific": false,
+  "fullProgramCompiled": false,
+  "hardwareQualified": false,
+  "files": [
+    {
+      "bytes": 94022,
+      "name": "cases.json",
+      "sha256": "f29d2a9c315f3dd1937f576a46ed95cbc127063ddf967aab701ed5060597f8ae"
+    },
+    {
+      "bytes": 103536,
+      "name": "events.log",
+      "sha256": "f4db9b48fbf5b53ff7a7ebb83d12c6dc99d3b197749e12e3bdc4c07ff1947fb3"
+    },
+    {
+      "bytes": 5641,
+      "name": "worker.ps1",
+      "sha256": "55117bf38feff9054decb389afa5224ae50e857cc8855f7c652765c024e0e79b"
+    },
+    {
+      "bytes": 0,
+      "name": "worker.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

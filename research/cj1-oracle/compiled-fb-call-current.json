@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "format": "cj1-fb-call-body-containers",
+  "sourceSHA256": "b819ef1bbc3e7179dccb021b382410b807e164d4fd5c1c07ac14e356ff4dcef0",
+  "program": "Resource[0].Programs.Program[0]",
+  "model": "CJ1M CPU21",
+  "timerCounterMode": "",
+  "body": {
+    "words": [
+      3792035856,
+      2956986381,
+      1698955274,
+      3264368648,
+      2457796935,
+      1661468672,
+      1461182473,
+      2457796928,
+      1631584512,
+      1427632137,
+      2457796928,
+      1631584512,
+      1427632137,
+      2457796935,
+      1644953678,
+      1461182473,
+      2457798662,
+      1631846400,
+      1698956288,
+      2147483648,
+      2457796935,
+      1662509057,
+      1443749905,
+      2457796935,
+      1662509057,
+      1460142080,
+      2415921166
+    ],
+    "spans": [
+      {
+        "rung": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[4]",
+        "line": 788,
+        "offsetWords": 0,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[4]",
+        "line": 798,
+        "offsetWords": 7,
+        "lengthWords": 3
+      },
+      {
+        "rung": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[4]",
+        "line": 794,
+        "offsetWords": 10,
+        "lengthWords": 3
+      },
+      {
+        "rung": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[4]",
+        "line": 792,
+        "offsetWords": 13,
+        "lengthWords": 3
+      },
+      {
+        "rung": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[4]",
+        "line": 790,
+        "offsetWords": 16,
+        "lengthWords": 4
+      },
+      {
+        "rung": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[4]",
+        "line": 796,
+        "offsetWords": 20,
+        "lengthWords": 3
+      }
+    ],
+    "warnings": null,
+    "maxLogicDepth": 1,
+    "hasEnd": false,
+    "bindings": [
+      {
+        "rung": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[4]",
+        "line": 788,
+        "operand": 0,
+        "name": "ON",
+        "address": "W1.00",
+        "dataType": "BOOL",
+        "scope": "Resource[0]",
+        "declarationLine": 471
+      },
+      {
+        "rung": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[4]",
+        "line": 792,
+        "operand": 0,
+        "name": "L1_out_powerON",
+        "address": "4.14",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[0]",
+        "declarationLine": 680
+      },
+      {
+        "rung": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[4]",
+        "line": 796,
+        "operand": 1,
+        "name": "BLINK_1_OUT",
+        "address": "W1.01",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[0]",
+        "declarationLine": 667
+      }
+    ],
+    "generated": [
+      {
+        "kind": "fb-invocation-header",
+        "section": "Resource[0].Programs.Program[0].Sections.Sec[0]",
+        "offsetWords": 1,
+        "lengthWords": 2
+      },
+      {
+        "kind": "fb-invocation-prologue",
+        "section": "Resource[0].Programs.Program[0].Sections.Sec[0]",
+        "offsetWords": 3,
+        "lengthWords": 4
+      },
+      {
+        "kind": "fb-invocation-epilogue",
+        "section": "Resource[0].Programs.Program[0].Sections.Sec[0]",
+        "offsetWords": 23,
+        "lengthWords": 4
+      }
+    ]
+  },
+  "codeHex": "e205e010b040080d6544000ac2925008927f0147630800005717e009927f0140614001005517f009927f0140614001005517f009927f0147620c004e5717e009927f0806614400006544040080000000927f01476317e001560de011927f01476317e001570800009000080e",
+  "fullProjectCompiled": false,
+  "nativeTaskCompiled": false,
+  "hardwareQualified": false
+}

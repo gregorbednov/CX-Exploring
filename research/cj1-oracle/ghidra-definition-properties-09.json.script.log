@@ -1,0 +1,5 @@
+2026-11-15 16:44:56 INFO  ExportCJ1Functions.java> Exported ?SetFBNum@PLC_Program@@QAEXH@Z at 12012e60  
+2026-11-15 16:44:56 INFO  ExportCJ1Functions.java> Exported ?SetFBBaseBodyNum@PLC_Program@@QAEXH@Z at 1221eb8f  
+2026-11-15 16:44:56 INFO  ExportCJ1Functions.java> Exported ?SetNumberOfFBinputs@PLC_Program@@QAEHH@Z at 1221b323  
+2026-11-15 16:44:56 INFO  ExportCJ1Functions.java> Exported ?SetNumberOfFBoutputs@PLC_Program@@QAEHH@Z at 1221b34b  
+2026-11-15 16:44:56 INFO  ExportCJ1Functions.java> Exported ?SetProgramName@PLC_Program@@QAEXABVCString@@@Z at 12012d80  

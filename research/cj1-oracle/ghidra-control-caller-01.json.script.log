@@ -1,0 +1,3 @@
+2026-11-15 06:36:45 INFO  ExportCJ1Functions.java> Exported ?DoPrePostAmble@PLC_Program@@QAEPAVInstructionInst@@HHH@Z at 121dd444  
+2026-11-15 06:36:45 INFO  ExportCJ1Functions.java> Exported ?AddtoInvoke_Postamble@InstructionInst@@QAEPAV1@PAVPLC_KBase@@HAAVCObList@@PBDPAVCStringArray@@H@Z at 1217170b  
+2026-11-15 06:36:45 INFO  ExportCJ1Functions.java> Exported ?GetObjectCodeSize@InstructionInst@@QAEHPAH@Z at 1216f826  

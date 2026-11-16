@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "engine": "ghidra",
+  "engineVersion": "12.1.4",
+  "sourceSHA256": "a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141",
+  "language": "x86:LE:32:default",
+  "imageBase": "12000000",
+  "status": "research-only; CPU encoding unverified",
+  "analysisMode": "selected-functions; no whole-program auto-analysis",
+  "limitations": "Types and calling conventions may be incomplete; compare assembly before assigning semantics.",
+  "functions": [
+    {
+      "requestedAddress": "12215f70",
+      "entry": "12215f70",
+      "name": "?SetTaskID@PLC_Program@@QAEHPAVPLC_KBase@@H@Z",
+      "signature": "undefined ?SetTaskID@PLC_Program@@QAEHPAVPLC_KBase@@H@Z(void)",
+      "instructions": [
+        {
+          "address": "12215f70",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "12215f71",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "12215f73",
+          "text": "SUB ESP,0x8"
+        },
+        {
+          "address": "12215f76",
+          "text": "MOV dword ptr [EBP + -0x8],ECX"
+        },
+        {
+          "address": "12215f79",
+          "text": "CMP dword ptr [EBP + 0xc],-0x1"
+        },
+        {
+          "address": "12215f7d",
+          "text": "JGE 0x12215f83"
+        },
+        {
+          "address": "12215f7f",
+          "text": "XOR EAX,EAX"
+        },
+        {
+          "address": "12215f81",
+          "text": "JMP 0x12215fb2"
+        },
+        {
+          "address": "12215f83",
+          "text": "MOV EAX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "12215f86",
+          "text": "MOV ECX,dword ptr [EAX + 0x2d50]"
+        },
+        {
+          "address": "12215f8c",
+          "text": "MOV EDX,dword ptr [ECX + 0x58]"
+        },
+        {
+          "address": "12215f8f",
+          "text": "MOV dword ptr [EBP + -0x4],EDX"
+        },
+        {
+          "address": "12215f92",
+          "text": "MOV EAX,dword ptr [EBP + 0xc]"
+        },
+        {
+          "address": "12215f95",
+          "text": "SUB EAX,0x1"
+        },
+        {
+          "address": "12215f98",
+          "text": "CMP EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "12215f9b",
+          "text": "JLE 0x12215fa1"
+        },
+        {
+          "address": "12215f9d",
+          "text": "XOR EAX,EAX"
+        },
+        {
+          "address": "12215f9f",
+          "text": "JMP 0x12215fb2"
+        },
+        {
+          "address": "12215fa1",
+          "text": "MOV ECX,dword ptr [EBP + -0x8]"
+        },
+        {
+          "address": "12215fa4",
+          "text": "MOV EDX,dword ptr [EBP + 0xc]"
+        },
+        {
+          "address": "12215fa7",
+          "text": "MOV dword ptr [ECX + 0x204],EDX"
+        },
+        {
+          "address": "12215fad",
+          "text": "MOV EAX,0x1"
+        },
+        {
+          "address": "12215fb2",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "12215fb4",
+          "text": "POP EBP"
+        },
+        {
+          "address": "12215fb5",
+          "text": "RET 0x8"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nundefined4 __thiscall\r\n_SetTaskID_PLC_Program__QAEHPAVPLC_KBase__H_Z(int param_1,int param_2,int param_3)\r\n\r\n{\r\n  undefined4 uVar1;\r\n  \r\n                    /* 0x215f70  600  ?SetTaskID@PLC_Program@@QAEHPAVPLC_KBase@@H@Z */\r\n  if (param_3 \u003c -1) {\r\n    uVar1 \u003d 0;\r\n  }\r\n  else if (*(int *)(*(int *)(param_2 + 0x2d50) + 0x58) \u003c param_3 + -1) {\r\n    uVar1 \u003d 0;\r\n  }\r\n  else {\r\n    *(int *)(param_1 + 0x204) \u003d param_3;\r\n    uVar1 \u003d 1;\r\n  }\r\n  return uVar1;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "1221602c",
+      "entry": "1221602c",
+      "name": "?SetTaskProtectProperty@PLC_Program@@QAEHPAVPLC_KBase@@H@Z",
+      "signature": "undefined ?SetTaskProtectProperty@PLC_Program@@QAEHPAVPLC_KBase@@H@Z(void)",
+      "instructions": [
+        {
+          "address": "1221602c",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "1221602d",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "1221602f",
+          "text": "SUB ESP,0x8"
+        },
+        {
+          "address": "12216032",
+          "text": "MOV dword ptr [EBP + -0x8],ECX"
+        },
+        {
+          "address": "12216035",
+          "text": "MOV EAX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "12216038",
+          "text": "MOV ECX,dword ptr [EAX + 0x2d50]"
+        },
+        {
+          "address": "1221603e",
+          "text": "MOV EDX,dword ptr [ECX + 0x44]"
+        },
+        {
+          "address": "12216041",
+          "text": "AND EDX,0x3c"
+        },
+        {
+          "address": "12216044",
+          "text": "TEST EDX,EDX"
+        },
+        {
+          "address": "12216046",
+          "text": "JZ 0x12216051"
+        },
+        {
+          "address": "12216048",
+          "text": "MOV dword ptr [EBP + -0x4],0x1"
+        },
+        {
+          "address": "1221604f",
+          "text": "JMP 0x12216058"
+        },
+        {
+          "address": "12216051",
+          "text": "MOV dword ptr [EBP + -0x4],0x0"
+        },
+        {
+          "address": "12216058",
+          "text": "CMP dword ptr [EBP + -0x4],0x0"
+        },
+        {
+          "address": "1221605c",
+          "text": "JNZ 0x12216062"
+        },
+        {
+          "address": "1221605e",
+          "text": "XOR EAX,EAX"
+        },
+        {
+          "address": "12216060",
+          "text": "JMP 0x12216097"
+        },
+        {
+          "address": "12216062",
+          "text": "MOV EAX,dword ptr [EBP + -0x8]"
+        },
+        {
+          "address": "12216065",
+          "text": "CMP dword ptr [EAX + 0x204],0x0"
+        },
+        {
+          "address": "1221606c",
+          "text": "JL 0x12216095"
+        },
+        {
+          "address": "1221606e",
+          "text": "MOV ECX,dword ptr [EBP + 0xc]"
+        },
+        {
+          "address": "12216071",
+          "text": "AND ECX,0x1"
+        },
+        {
+          "address": "12216074",
+          "text": "SHL ECX,0xe"
+        },
+        {
+          "address": "12216077",
+          "text": "MOV EDX,dword ptr [EBP + -0x8]"
+        },
+        {
+          "address": "1221607a",
+          "text": "MOV EAX,dword ptr [EDX + 0x8c]"
+        },
+        {
+          "address": "12216080",
+          "text": "AND AH,0xbf"
+        },
+        {
+          "address": "12216083",
+          "text": "OR EAX,ECX"
+        },
+        {
+          "address": "12216085",
+          "text": "MOV ECX,dword ptr [EBP + -0x8]"
+        },
+        {
+          "address": "12216088",
+          "text": "MOV dword ptr [ECX + 0x8c],EAX"
+        },
+        {
+          "address": "1221608e",
+          "text": "MOV EAX,0x1"
+        },
+        {
+          "address": "12216093",
+          "text": "JMP 0x12216097"
+        },
+        {
+          "address": "12216095",
+          "text": "XOR EAX,EAX"
+        },
+        {
+          "address": "12216097",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "12216099",
+          "text": "POP EBP"
+        },
+        {
+          "address": "1221609a",
+          "text": "RET 0x8"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nundefined4 __thiscall\r\n_SetTaskProtectProperty_PLC_Program__QAEHPAVPLC_KBase__H_Z(int param_1,int param_2,uint param_3)\r\n\r\n{\r\n  undefined4 uVar1;\r\n  \r\n                    /* 0x21602c  603  ?SetTaskProtectProperty@PLC_Program@@QAEHPAVPLC_KBase@@H@Z */\r\n  if ((*(uint *)(*(int *)(param_2 + 0x2d50) + 0x44) \u0026 0x3c) \u003d\u003d 0) {\r\n    uVar1 \u003d 0;\r\n  }\r\n  else if (*(int *)(param_1 + 0x204) \u003c 0) {\r\n    uVar1 \u003d 0;\r\n  }\r\n  else {\r\n    *(uint *)(param_1 + 0x8c) \u003d *(uint *)(param_1 + 0x8c) \u0026 0xffffbfff | (param_3 \u0026 1) \u003c\u003c 0xe;\r\n    uVar1 \u003d 1;\r\n  }\r\n  return uVar1;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "12012ce0",
+      "entry": "12012ce0",
+      "name": "?GetTaskID@PLC_Program@@QAEHXZ",
+      "signature": "undefined ?GetTaskID@PLC_Program@@QAEHXZ(void)",
+      "instructions": [
+        {
+          "address": "12012ce0",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "12012ce1",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "12012ce3",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12012ce4",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "12012ce7",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "12012cea",
+          "text": "MOV EAX,dword ptr [EAX + 0x204]"
+        },
+        {
+          "address": "12012cf0",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "12012cf2",
+          "text": "POP EBP"
+        },
+        {
+          "address": "12012cf3",
+          "text": "RET"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nundefined4 __fastcall _GetTaskID_PLC_Program__QAEHXZ(int param_1)\r\n\r\n{\r\n                    /* 0x12ce0  329  ?GetTaskID@PLC_Program@@QAEHXZ */\r\n  return *(undefined4 *)(param_1 + 0x204);\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "12012ca0",
+      "entry": "12012ca0",
+      "name": "?GetTaskProtectProperty@PLC_Program@@QAEHXZ",
+      "signature": "undefined ?GetTaskProtectProperty@PLC_Program@@QAEHXZ(void)",
+      "instructions": [
+        {
+          "address": "12012ca0",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "12012ca1",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "12012ca3",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12012ca4",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "12012ca7",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "12012caa",
+          "text": "MOV EAX,dword ptr [EAX + 0x8c]"
+        },
+        {
+          "address": "12012cb0",
+          "text": "SHR EAX,0xe"
+        },
+        {
+          "address": "12012cb3",
+          "text": "AND EAX,0x1"
+        },
+        {
+          "address": "12012cb6",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "12012cb8",
+          "text": "POP EBP"
+        },
+        {
+          "address": "12012cb9",
+          "text": "RET"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nuint __fastcall _GetTaskProtectProperty_PLC_Program__QAEHXZ(int param_1)\r\n\r\n{\r\n                    /* 0x12ca0  335  ?GetTaskProtectProperty@PLC_Program@@QAEHXZ */\r\n  return *(uint *)(param_1 + 0x8c) \u003e\u003e 0xe \u0026 1;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "121ca1ee",
+      "entry": "121ca1ee",
+      "name": "?GetTaskType@PLC_KBase@@QAEHH@Z",
+      "signature": "undefined ?GetTaskType@PLC_KBase@@QAEHH@Z(void)",
+      "instructions": [
+        {
+          "address": "121ca1ee",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "121ca1ef",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "121ca1f1",
+          "text": "SUB ESP,0x44"
+        },
+        {
+          "address": "121ca1f4",
+          "text": "MOV dword ptr [EBP + -0x20],ECX"
+        },
+        {
+          "address": "121ca1f7",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "121ca1fa",
+          "text": "MOV dword ptr [EBP + -0x24],EAX"
+        },
+        {
+          "address": "121ca1fd",
+          "text": "MOV ECX,dword ptr [EBP + -0x20]"
+        },
+        {
+          "address": "121ca200",
+          "text": "MOV EDX,dword ptr [ECX + 0x2d50]"
+        },
+        {
+          "address": "121ca206",
+          "text": "MOV EAX,dword ptr [EDX + 0x44]"
+        },
+        {
+          "address": "121ca209",
+          "text": "MOV dword ptr [EBP + -0x24],EAX"
+        },
+        {
+          "address": "121ca20c",
+          "text": "MOV ECX,dword ptr [EBP + -0x24]"
+        },
+        {
+          "address": "121ca20f",
+          "text": "SUB ECX,0x1"
+        },
+        {
+          "address": "121ca212",
+          "text": "MOV dword ptr [EBP + -0x24],ECX"
+        },
+        {
+          "address": "121ca215",
+          "text": "CMP dword ptr [EBP + -0x24],0x1f"
+        },
+        {
+          "address": "121ca219",
+          "text": "JA 0x121ca56f"
+        },
+        {
+          "address": "121ca21f",
+          "text": "MOV EAX,dword ptr [EBP + -0x24]"
+        },
+        {
+          "address": "121ca222",
+          "text": "XOR EDX,EDX"
+        },
+        {
+          "address": "121ca224",
+          "text": "MOV DL,byte ptr [EAX + 0x121ca58b]"
+        },
+        {
+          "address": "121ca22a",
+          "text": "JMP dword ptr [EDX*0x4 + 0x121ca577]"
+        },
+        {
+          "address": "121ca56f",
+          "text": "XOR EAX,EAX"
+        },
+        {
+          "address": "121ca571",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "121ca573",
+          "text": "POP EBP"
+        },
+        {
+          "address": "121ca574",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nundefined4 __thiscall _GetTaskType_PLC_KBase__QAEHH_Z(int param_1,int param_2)\r\n\r\n{\r\n  bool bVar1;\r\n  int iVar2;\r\n  undefined4 uVar3;\r\n  \r\n                    /* 0x1ca1ee  336  ?GetTaskType@PLC_KBase@@QAEHH@Z */\r\n  switch(*(undefined4 *)(*(int *)(param_1 + 0x2d50) + 0x44)) {\r\n  case 1:\r\n    uVar3 \u003d 4;\r\n    break;\r\n  case 2:\r\n    if (param_2 \u003d\u003d 0) {\r\n      uVar3 \u003d 4;\r\n    }\r\n    else if (param_2 \u003c 0x21) {\r\n      uVar3 \u003d 1;\r\n    }\r\n    else if (param_2 \u003c 0x23) {\r\n      uVar3 \u003d 2;\r\n    }\r\n    else if (param_2 \u003d\u003d 0x23) {\r\n      uVar3 \u003d 5;\r\n    }\r\n    else if (param_2 \u003d\u003d 0x24) {\r\n      uVar3 \u003d 6;\r\n    }\r\n    else {\r\n      uVar3 \u003d 0;\r\n    }\r\n    break;\r\n  default:\r\n    uVar3 \u003d 0;\r\n    break;\r\n  case 4:\r\n  case 8:\r\n  case 0x10:\r\n    if ((*(uint *)(*(int *)(param_1 + 0x2d50) + 0x68) \u0026 0xf0000000) \u003d\u003d 0 \u0026\u0026\r\n        (*(uint *)(*(int *)(param_1 + 0x2d50) + 0x6c) \u0026 3) \u003d\u003d 0) {\r\n      if ((*(uint *)(*(int *)(param_1 + 0x2d50) + 0x68) \u0026 0x800) !\u003d 0) {\r\n        if (param_2 \u003d\u003d 0) {\r\n          return 1;\r\n        }\r\n        if (param_2 \u003d\u003d 1) {\r\n          return 2;\r\n        }\r\n        if (param_2 \u003c 0x10) {\r\n          return 1;\r\n        }\r\n        if (param_2 \u003c 0x100) {\r\n          return 7;\r\n        }\r\n        if (param_2 \u003d\u003d 0x100) {\r\n          return 4;\r\n        }\r\n        return 0;\r\n      }\r\n      if ((((*(uint *)(*(int *)(param_1 + 0x2d50) + 0x68) \u0026 0x1000) \u003d\u003d 0) \u0026\u0026\r\n          ((*(uint *)(*(int *)(param_1 + 0x2d50) + 0x68) \u0026 0x800) \u003d\u003d 0)) \u0026\u0026\r\n         (iVar2 \u003d func_0x121b1bc6(), iVar2 \u003d\u003d 0)) {\r\n        bVar1 \u003d false;\r\n      }\r\n      else {\r\n        bVar1 \u003d true;\r\n      }\r\n      if (bVar1) {\r\n        if (((param_2 \u003d\u003d 1) || (param_2 \u003d\u003d 3)) || ((99 \u003c param_2 \u0026\u0026 (param_2 \u003c 0x84)))) {\r\n          return 1;\r\n        }\r\n      }\r\n      else {\r\n        iVar2 \u003d func_0x121cf7ae();\r\n        if ((iVar2 \u003d\u003d 0) \u0026\u0026 (param_2 \u003d\u003d 3)) {\r\n          return 1;\r\n        }\r\n      }\r\n    }\r\n    else {\r\n      if (param_2 \u003c 0x32) {\r\n        return 1;\r\n      }\r\n      if (param_2 \u003c 0x100) {\r\n        return 7;\r\n      }\r\n      if (param_2 \u003d\u003d 0x100) {\r\n        return 4;\r\n      }\r\n      if (param_2 \u003c 0x120) {\r\n        return 7;\r\n      }\r\n    }\r\n    if (param_2 \u003d\u003d 0) {\r\n      uVar3 \u003d 1;\r\n    }\r\n    else if (param_2 \u003d\u003d 1) {\r\n      uVar3 \u003d 5;\r\n    }\r\n    else if (param_2 \u003c 4) {\r\n      uVar3 \u003d 2;\r\n    }\r\n    else if (param_2 \u003c 100) {\r\n      uVar3 \u003d 1;\r\n    }\r\n    else if (param_2 \u003c 0x84) {\r\n      uVar3 \u003d 3;\r\n    }\r\n    else if (param_2 \u003c 0x100) {\r\n      uVar3 \u003d 1;\r\n    }\r\n    else if (param_2 \u003c 0x120) {\r\n      uVar3 \u003d 4;\r\n    }\r\n    else {\r\n      uVar3 \u003d 0;\r\n    }\r\n    break;\r\n  case 0x20:\r\n    if (param_2 \u003d\u003d 0) {\r\n      uVar3 \u003d 1;\r\n    }\r\n    else if (param_2 \u003d\u003d 1) {\r\n      uVar3 \u003d 5;\r\n    }\r\n    else if (param_2 \u003c 4) {\r\n      uVar3 \u003d 2;\r\n    }\r\n    else if (param_2 \u003c 100) {\r\n      uVar3 \u003d 1;\r\n    }\r\n    else if (param_2 \u003c 0x84) {\r\n      uVar3 \u003d 3;\r\n    }\r\n    else if (param_2 \u003c 0x100) {\r\n      uVar3 \u003d 1;\r\n    }\r\n    else if (param_2 \u003c *(int *)(*(int *)(param_1 + 0x2d50) + 0x58)) {\r\n      uVar3 \u003d 4;\r\n    }\r\n    else {\r\n      uVar3 \u003d 0;\r\n    }\r\n  }\r\n  return uVar3;\r\n}\r\n\r\n"
+    }
+  ]
+}

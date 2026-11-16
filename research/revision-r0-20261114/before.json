@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "timestampUTC": "2026-11-14T12:32:51.0786750Z",
+  "baseCommit": "2db093e1e2e967a3a1b6b09a32fb575a84791748",
+  "go": "go version go1.26.10 windows/amd64",
+  "git": "git version 2.56.0.windows.4",
+  "status": [
+    " M cmd/naut/main.go",
+    "?? cmd/naut/omron.go",
+    "?? cmd/naut/omron_image.go",
+    "?? cmd/naut/omron_image_test.go",
+    "?? cmd/naut/omron_test.go",
+    "?? cmd/naut/omronserve.go",
+    "?? docs/design/omron-cj1.md",
+    "?? docs/design/omron-native-encoding.md",
+    "?? docs/design/omron-revision-and-delivery-plan.md",
+    "?? docs/design/omron-windows-handoff.md",
+    "?? omron/",
+    "?? tools/omron-research/"
+  ],
+  "files": [
+    {
+      "path": "cmd/naut/omron_image_test.go",
+      "bytes": 1026,
+      "sha256": "d1c753c95de2dc615354eeca10f3a0f61ce652c428c77eebe1fd2e44f13b68c1"
+    },
+    {
+      "path": "cmd/naut/omron_image.go",
+      "bytes": 844,
+      "sha256": "7b2d19b699a60fde6e434b46a5bf94f5824a37b4de2f68f72ec267cd609d3dd3"
+    },
+    {
+      "path": "cmd/naut/omron_test.go",
+      "bytes": 2732,
+      "sha256": "c82fd270399efd83d44d3f4594c69057bc6401c61723e694f28b2d9138ef0444"
+    },
+    {
+      "path": "cmd/naut/omron.go",
+      "bytes": 10290,
+      "sha256": "70d024e290b9aee2be775867f75784546cc94ad3282cdc611c29e575967557f0"
+    },
+    {
+      "path": "cmd/naut/omronserve.go",
+      "bytes": 1806,
+      "sha256": "3b3cde5a0afd8dc600f1f9c885f32325ced7daa29fca306d289deb429d6fe69d"
+    },
+    {
+      "path": "go.mod",
+      "bytes": 2411,
+      "sha256": "2526029c491cd9ba9e19a2cdaea60a3668c1b052f29532fede012c195149ce29"
+    },
+    {
+      "path": "go.sum",
+      "bytes": 13807,
+      "sha256": "589a695778e986fd57a7e81ad3527f13e2dbdb9d30ff1a6a90782527abb8d12a"
+    },
+    {
+      "path": "omron/cxp/document.go",
+      "bytes": 10365,
+      "sha256": "4fd5ba9b98f1ea1c96e5738213bdd53084ca9651a3a09150476bb9d02affd4e0"
+    },
+    {
+      "path": "omron/cxp/encoding.go",
+      "bytes": 2714,
+      "sha256": "f5433b2530aaa0e221b2d22cd8bf35b031ebadec265f2d5bb1e7edadd05ebc23"
+    },
+    {
+      "path": "omron/cxp/explode_test.go",
+      "bytes": 2206,
+      "sha256": "de0d13049466934fbf4063c11b605854aa94ba74efb2ef324a1fea2aa11717e2"
+    },
+    {
+      "path": "omron/cxp/explode.go",
+      "bytes": 4077,
+      "sha256": "ebeeb4f7ae1a516e1e3d5e0adffb2c4a088656b8e95d956ae5709392cdf816fc"
+    },
+    {
+      "path": "omron/cxp/import_test.go",
+      "bytes": 2561,
+      "sha256": "6ed67c063b4d6af06886d017469e009a66089d8e4be19089c282e25871504f92"
+    },
+    {
+      "path": "omron/cxp/import.go",
+      "bytes": 1543,
+      "sha256": "01c562959703a2b9d5d7b5b00c4c0a9af3f265e49a7a5d82eb971c3b20877553"
+    },
+    {
+      "path": "omron/cxp/instruction_test.go",
+      "bytes": 1243,
+      "sha256": "75585c5a37d2210d4a049f07782de20fa8714686c68dc84f0ab67d86e60aa789"
+    },
+    {
+      "path": "omron/cxp/testdata/cj1h.cxp",
+      "bytes": 15041,
+      "sha256": "4a1c46b3b36696a0f957759d7087ff7f562d154f08ea0d33c5dbbac53fdb236c"
+    },
+    {
+      "path": "omron/cxp/testdata/cj1m.cxp",
+      "bytes": 15017,
+      "sha256": "b819ef1bbc3e7179dccb021b382410b807e164d4fd5c1c07ac14e356ff4dcef0"
+    },
+    {
+      "path": "omron/cxp/write_test.go",
+      "bytes": 3148,
+      "sha256": "dbfd8afe891eb5c6eaba56fff08124cfc8bdacc9dacc13ef55265d815cb0c55f"
+    },
+    {
+      "path": "omron/cxp/write.go",
+      "bytes": 5567,
+      "sha256": "a0bd40363f95cdfe35151fa13b4e1b1fb206cf49450eda8b3fb7c738f80033f4"
+    },
+    {
+      "path": "omron/fins/client.go",
+      "bytes": 6790,
+      "sha256": "72279b6ed40785798cec694feb2f088aa45e52b057ca878a49a22d3ee9bd273b"
+    },
+    {
+      "path": "omron/fins/fins_test.go",
+      "bytes": 9448,
+      "sha256": "54d57ad7a235758c166acf9d910da0bf6bcdb36ab43f707bf39be452f72a7add"
+    },
+    {
+      "path": "omron/fins/frame.go",
+      "bytes": 2699,
+      "sha256": "1369f9b8070bbe63a7f8b8e56fb2d5053adae35937ce2c89ef8b437497cc6bec"
+    },
+    {
+      "path": "omron/fins/hostlink.go",
+      "bytes": 3020,
+      "sha256": "a68ca2f471400ebfabc0b368d85d1f6f3282124c926f1141f232d6948abfc1ca"
+    },
+    {
+      "path": "omron/fins/memory.go",
+      "bytes": 6596,
+      "sha256": "0f524f3241e231e4de5a5ec6a4aecc41db3c099893f7ab19654ba0bf24ed448c"
+    },
+    {
+      "path": "omron/fins/network_test.go",
+      "bytes": 2346,
+      "sha256": "5498d6cf337ca8461a3173d075984002401b3100111b140fa794755541e76e47"
+    },
+    {
+      "path": "omron/fins/serial_linux_test.go",
+      "bytes": 1892,
+      "sha256": "0767958131ec36561ac17a3cb333f61800c7a031154820ec296021ce5663c573"
+    },
+    {
+      "path": "omron/fins/serial_linux.go",
+      "bytes": 2031,
+      "sha256": "45648f86429134b0d472e2e3cc3aec0128af5c35d96dca130e02b288f9431cbe"
+    },
+    {
+      "path": "omron/fins/serial_other.go",
+      "bytes": 303,
+      "sha256": "70c6d4983f00016976f3923323f6dcb550029067c95c8bac2bc11da46ebfce67"
+    },
+    {
+      "path": "omron/il/instruction_test.go",
+      "bytes": 1994,
+      "sha256": "7557cb31fc01a278e3e2fe266c13369dd520b3d517e8fc9bbb55cca750d32864"
+    },
+    {
+      "path": "omron/il/instruction.go",
+      "bytes": 3597,
+      "sha256": "040f724637a05ad80665cfe500f465b6144ba35f73ac7f28025dc0aa9e76dfc1"
+    },
+    {
+      "path": "omron/monitor/driver.go",
+      "bytes": 8575,
+      "sha256": "3ec665612686909b01e212e3f91e5e63bae466eac4c4dd48078924a6f8de35a7"
+    },
+    {
+      "path": "omron/monitor/facade.go",
+      "bytes": 2498,
+      "sha256": "e8125de8c1d562fc06f6aa9e9a9f1133bdef03804512e66f26a416fe6d10aca3"
+    },
+    {
+      "path": "omron/monitor/monitor_test.go",
+      "bytes": 5643,
+      "sha256": "22228fafb0a0992dddf01661ba869faa3a8d03c5a5303a8566b44122f750a533"
+    },
+    {
+      "path": "omron/um/n1_test.go",
+      "bytes": 5056,
+      "sha256": "c3838903da7e1ed62e7bd6f78f3e01e03879992e49f33495b420227ffbb251cc"
+    },
+    {
+      "path": "omron/um/n1.go",
+      "bytes": 7061,
+      "sha256": "1d1c7e80c40a405527f4bd737fb5e2293067b6b0c1f76bec12817f3f857abe8a"
+    },
+    {
+      "path": "omron/um/testdata/cj1h-baseline.n1",
+      "bytes": 4592,
+      "sha256": "8a88c6e726542537787cea1419ccc42a1d203a37efb2304218c2a4e1687ce4f3"
+    },
+    {
+      "path": "omron/um/testdata/cj1m-input-bit.n1",
+      "bytes": 4592,
+      "sha256": "52d783d09159eb2be3a76aa56dcf899bfd7d313da727107bcabe0a416b28eeb5"
+    },
+    {
+      "path": "tools/omron-research/capture-cj1.js",
+      "bytes": 8720,
+      "sha256": "01f6f692061b1793d7b698f54dcc79253f92141dc09a0152bf88956086bfd6d7"
+    },
+    {
+      "path": "tools/omron-research/Capture-CJ1Oracle.ps1",
+      "bytes": 6186,
+      "sha256": "21997ab4b3faf1026a416eb1a9a3cf1391ccad3ec2e40a4755c1c8cba4e9e911"
+    },
+    {
+      "path": "tools/omron-research/corpus/main_test.go",
+      "bytes": 3384,
+      "sha256": "2265424772d37e7b3088badfa941156f814781a45ef48cca59362577fe8216d4"
+    },
+    {
+      "path": "tools/omron-research/corpus/main.go",
+      "bytes": 5137,
+      "sha256": "357693ee3d2e354ae819d8deb32f4e34058420a28b8edc3a6fa87f2221f14ea8"
+    },
+    {
+      "path": "tools/omron-research/ghidra/ExportCJ1Catalog.java",
+      "bytes": 7435,
+      "sha256": "f4ab4516496412e864e1a6ffd7045ccccd5941f8cf78624c6d5d67a42fd23d0d"
+    },
+    {
+      "path": "tools/omron-research/ghidra/ExportCJ1Functions.java",
+      "bytes": 4686,
+      "sha256": "69f56b71354f4cd7fe3a0448de8ba09dbc95497e341395ebdad43e17e556f7a6"
+    },
+    {
+      "path": "tools/omron-research/Invoke-CJ1Analysis.ps1",
+      "bytes": 4472,
+      "sha256": "f8bbd86cf135a67cd03b81a0894eeec78445ea7caf7c2734a6db8521e3156355"
+    }
+  ]
+}

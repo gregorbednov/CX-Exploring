@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "format": "cj1-n1-image",
+  "sourceSHA256": "1df37113657da21d0a9b3f151c64cf9063b222f5b38f32b93b7ea860023b93b6",
+  "settingsSHA256": "89cab0772baa06b03e2f812d9a64e31dfb4f4cb97a6ea5ca88e22d7257fea9c5",
+  "model": "CJ1H-H CPU65",
+  "timerCounterMode": "bcd",
+  "resource": "Resource[0]",
+  "output": "E:\\cx-proger\\research\\n1-build-cli-01\\cj1h.n1",
+  "settings": {
+    "options": {
+      "independentIRDR": false,
+      "extendedTIMHold": false,
+      "copyProhibited": false,
+      "overwriteProhibited": false
+    },
+    "memory": {
+      "bases": [
+        {
+          "address": "T3072",
+          "size": 1024
+        },
+        {
+          "address": "C3072",
+          "size": 1024
+        },
+        {
+          "address": "DIFF8191",
+          "size": 0
+        },
+        {
+          "address": "H512",
+          "size": 896
+        },
+        {
+          "address": "H1408",
+          "size": 128
+        }
+      ],
+      "stack": {
+        "address": "AC0",
+        "firstSize": 64,
+        "totalSize": 1536
+      }
+    },
+    "definitionNumbers": {
+      "BLINK": 0
+    },
+    "nextEnable": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "globalHeaderGenerated": true,
+  "taskConfigurationGenerated": true,
+  "internalReferencesChecked": true,
+  "instanceMemoryContainmentChecked": true,
+  "linked": true,
+  "sourceSettingsVerified": false,
+  "storageInitialized": false,
+  "globalStorageAudited": false,
+  "hardwareQualified": false,
+  "image": {
+    "format": "cx-programmer-n1",
+    "sha256": "8a88c6e726542537787cea1419ccc42a1d203a37efb2304218c2a4e1687ce4f3",
+    "byteLength": 4592,
+    "flags": 0,
+    "directoryOffsetWords": 496,
+    "uninterpretedPrefixBytes": 664,
+    "tasks": [
+      {
+        "number": 256,
+        "nameASCII": "MotorDrive_LIFT_1",
+        "nameHex": "4d6f746f7244726976655f4c4946545f31",
+        "flags": 0,
+        "offsetWords": 784,
+        "lengthWords": 188,
+        "codeWords": 151,
+        "independentIRDR": false
+      },
+      {
+        "number": 257,
+        "nameASCII": "NewProgram1",
+        "nameHex": "4e657750726f6772616d31",
+        "flags": 0,
+        "offsetWords": 972,
+        "lengthWords": 176,
+        "codeWords": 139,
+        "independentIRDR": false
+      }
+    ],
+    "hardwareQualified": false
+  }
+}

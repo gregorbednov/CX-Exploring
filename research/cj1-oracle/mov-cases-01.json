@@ -1,0 +1,698 @@
+[
+  {
+    "id": "source-0",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#0",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-1",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-2",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#0001",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-3",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#FFFF",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-4",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#10000",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-5",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#-1",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-6",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#abcd",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-7",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "&0",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-8",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "&1",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-9",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "&255",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-10",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "&256",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-11",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "&32767",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-12",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "&32768",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-13",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "&65535",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-14",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "&65536",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-15",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "&-1",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-16",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "&+1",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-17",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "&00001",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-18",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "0",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-19",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "W0",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-20",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "H0",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-21",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "A0",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-22",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "D0",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-23",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "T0",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-24",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "C0",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-25",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "D32767",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-26",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "D32768",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-27",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "*D0",
+      "D0"
+    ]
+  },
+  {
+    "id": "source-28",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "@D0",
+      "D0"
+    ]
+  },
+  {
+    "id": "dest-29",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "0"
+    ]
+  },
+  {
+    "id": "dest-30",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "6143"
+    ]
+  },
+  {
+    "id": "dest-31",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "6144"
+    ]
+  },
+  {
+    "id": "dest-32",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "W0"
+    ]
+  },
+  {
+    "id": "dest-33",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "W511"
+    ]
+  },
+  {
+    "id": "dest-34",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "W512"
+    ]
+  },
+  {
+    "id": "dest-35",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "H0"
+    ]
+  },
+  {
+    "id": "dest-36",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "H511"
+    ]
+  },
+  {
+    "id": "dest-37",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "H512"
+    ]
+  },
+  {
+    "id": "dest-38",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "A0"
+    ]
+  },
+  {
+    "id": "dest-39",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "A447"
+    ]
+  },
+  {
+    "id": "dest-40",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "A448"
+    ]
+  },
+  {
+    "id": "dest-41",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "A959"
+    ]
+  },
+  {
+    "id": "dest-42",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "A960"
+    ]
+  },
+  {
+    "id": "dest-43",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "D0"
+    ]
+  },
+  {
+    "id": "dest-44",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "D255"
+    ]
+  },
+  {
+    "id": "dest-45",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "D256"
+    ]
+  },
+  {
+    "id": "dest-46",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "D32767"
+    ]
+  },
+  {
+    "id": "dest-47",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "D32768"
+    ]
+  },
+  {
+    "id": "dest-48",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "T0"
+    ]
+  },
+  {
+    "id": "dest-49",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "T4095"
+    ]
+  },
+  {
+    "id": "dest-50",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "T4096"
+    ]
+  },
+  {
+    "id": "dest-51",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "C0"
+    ]
+  },
+  {
+    "id": "dest-52",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "C4095"
+    ]
+  },
+  {
+    "id": "dest-53",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "C4096"
+    ]
+  },
+  {
+    "id": "dest-54",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "D0.00"
+    ]
+  },
+  {
+    "id": "dest-55",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "#1"
+    ]
+  },
+  {
+    "id": "dest-56",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "&1"
+    ]
+  },
+  {
+    "id": "dest-57",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "CIO0"
+    ]
+  },
+  {
+    "id": "dest-58",
+    "mnemonic": "MOV(021)",
+    "operands": [
+      "#1234",
+      "EM0"
+    ]
+  },
+  {
+    "id": "address-59",
+    "mnemonic": "MOV",
+    "operands": [
+      "0",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-60",
+    "mnemonic": "MOV",
+    "operands": [
+      "1",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-61",
+    "mnemonic": "MOV",
+    "operands": [
+      "255",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-62",
+    "mnemonic": "MOV",
+    "operands": [
+      "256",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-63",
+    "mnemonic": "MOV",
+    "operands": [
+      "6143",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-64",
+    "mnemonic": "MOV",
+    "operands": [
+      "6144",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-65",
+    "mnemonic": "MOV",
+    "operands": [
+      "W0",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-66",
+    "mnemonic": "MOV",
+    "operands": [
+      "W511",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-67",
+    "mnemonic": "MOV",
+    "operands": [
+      "W512",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-68",
+    "mnemonic": "MOV",
+    "operands": [
+      "H0",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-69",
+    "mnemonic": "MOV",
+    "operands": [
+      "H511",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-70",
+    "mnemonic": "MOV",
+    "operands": [
+      "H512",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-71",
+    "mnemonic": "MOV",
+    "operands": [
+      "A447",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-72",
+    "mnemonic": "MOV",
+    "operands": [
+      "A448",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-73",
+    "mnemonic": "MOV",
+    "operands": [
+      "A959",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-74",
+    "mnemonic": "MOV",
+    "operands": [
+      "A960",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-75",
+    "mnemonic": "MOV",
+    "operands": [
+      "D255",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-76",
+    "mnemonic": "MOV",
+    "operands": [
+      "D256",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-77",
+    "mnemonic": "MOV",
+    "operands": [
+      "D32767",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-78",
+    "mnemonic": "MOV",
+    "operands": [
+      "T4095",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-79",
+    "mnemonic": "MOV",
+    "operands": [
+      "C4095",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-80",
+    "mnemonic": "MOV",
+    "operands": [
+      "T4096",
+      "W123"
+    ]
+  },
+  {
+    "id": "address-81",
+    "mnemonic": "MOV",
+    "operands": [
+      "C4096",
+      "W123"
+    ]
+  },
+  {
+    "id": "form-82",
+    "mnemonic": "MOV",
+    "operands": [
+      "#1",
+      "D0"
+    ]
+  },
+  {
+    "id": "form-83",
+    "mnemonic": "MOV(21)",
+    "operands": [
+      "#1",
+      "D0"
+    ]
+  },
+  {
+    "id": "form-84",
+    "mnemonic": "MOV(999)",
+    "operands": [
+      "#1",
+      "D0"
+    ]
+  },
+  {
+    "id": "form-85",
+    "mnemonic": "@MOV(021)",
+    "operands": [
+      "#1",
+      "D0"
+    ]
+  },
+  {
+    "id": "form-86",
+    "mnemonic": "%MOV(021)",
+    "operands": [
+      "#1",
+      "D0"
+    ]
+  }
+]

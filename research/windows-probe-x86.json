@@ -1,0 +1,181 @@
+﻿{
+    "PointerBytes":  4,
+    "CXProgrammer":  {
+                         "Path":  "C:\\Program Files (x86)\\OMRON\\CX-One\\CX-Programmer\\CX-P.exe",
+                         "SHA256":  "e91f15b8613e56c8f326bc83ce07f5a24b177f5f70a4a445e4eadfa34b0a9eb4",
+                         "Version":  "9, 6, 1, 1"
+                     },
+    "Binaries":  [
+                     {
+                         "Path":  "C:\\Program Files (x86)\\OMRON\\CX-One\\CX-Programmer\\CX-Pdata.dll",
+                         "SHA256":  "a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141",
+                         "Version":  "9, 6, 1, 0"
+                     },
+                     {
+                         "Path":  "C:\\Program Files (x86)\\OMRON\\CX-One\\CX-Programmer\\KBaseComp.dll",
+                         "SHA256":  "8ab6abdd01a4928a3ec0a5f7d235e1b2a658a47a17e8407fe53ba538554b261f",
+                         "Version":  "9, 6, 1, 0"
+                     },
+                     {
+                         "Path":  "C:\\Program Files (x86)\\OMRON\\CX-One\\CX-Programmer\\KBaseCompRes.dll",
+                         "SHA256":  "7eaf084fe9077f9ee2bc7612440750b4d913a7eb07217f709f1e927599a0524e",
+                         "Version":  "9, 6, 0, 5"
+                     }
+                 ],
+    "Members":  [
+                    {
+                        "Name":  "CreateFBInvocationCode",
+                        "MemberType":  64,
+                        "Definition":  "string CreateFBInvocationCode (IUnknown, ePROG_TYPE)"
+                    },
+                    {
+                        "Name":  "Dummy",
+                        "MemberType":  64,
+                        "Definition":  "void Dummy (nDATA_TYPE, nDATA_TYPE)"
+                    },
+                    {
+                        "Name":  "GetCommentInstructionName",
+                        "MemberType":  64,
+                        "Definition":  "void GetCommentInstructionName (string)"
+                    },
+                    {
+                        "Name":  "GetDefaultDataType",
+                        "MemberType":  64,
+                        "Definition":  "string GetDefaultDataType (string, int)"
+                    },
+                    {
+                        "Name":  "GetEquivalentSLForCoil",
+                        "MemberType":  64,
+                        "Definition":  "int GetEquivalentSLForCoil (string, int, string, int, int, int, int, int, int, int)"
+                    },
+                    {
+                        "Name":  "GetEquivalentSLForContact",
+                        "MemberType":  64,
+                        "Definition":  "int GetEquivalentSLForContact (string, int, string, int, int, int, int, int, int, int)"
+                    },
+                    {
+                        "Name":  "GetEquivalentSLForInstruction",
+                        "MemberType":  64,
+                        "Definition":  "int GetEquivalentSLForInstruction (int, string, string, int, int, int, int, int, int, int)"
+                    },
+                    {
+                        "Name":  "GetExternalSymbols",
+                        "MemberType":  64,
+                        "Definition":  "int GetExternalSymbols (string)"
+                    },
+                    {
+                        "Name":  "GetIECInstructionList",
+                        "MemberType":  64,
+                        "Definition":  "string GetIECInstructionList ()"
+                    },
+                    {
+                        "Name":  "GetInstructionDescription",
+                        "MemberType":  64,
+                        "Definition":  "string GetInstructionDescription (string)"
+                    },
+                    {
+                        "Name":  "GetInstructionInfo",
+                        "MemberType":  64,
+                        "Definition":  "int GetInstructionInfo (int, string, int, int, int, int, int, int, int)"
+                    },
+                    {
+                        "Name":  "GetInstructionName",
+                        "MemberType":  64,
+                        "Definition":  "string GetInstructionName (int)"
+                    },
+                    {
+                        "Name":  "GetInstructionOperandInfo",
+                        "MemberType":  64,
+                        "Definition":  "void GetInstructionOperandInfo (ePROG_TYPE, string, int, string, string, string, string)"
+                    },
+                    {
+                        "Name":  "GetMemoryRange",
+                        "MemberType":  64,
+                        "Definition":  "string GetMemoryRange (int, nDATA_TYPE, int)"
+                    },
+                    {
+                        "Name":  "GetMnemonic",
+                        "MemberType":  64,
+                        "Definition":  "string GetMnemonic (PLC_INSTRUCTIONS, string, string, string)"
+                    },
+                    {
+                        "Name":  "GetNearestLadderInstruction",
+                        "MemberType":  64,
+                        "Definition":  "void GetNearestLadderInstruction (int, string, string)"
+                    },
+                    {
+                        "Name":  "GetNumberOfOperands",
+                        "MemberType":  64,
+                        "Definition":  "int GetNumberOfOperands (string)"
+                    },
+                    {
+                        "Name":  "GetNumberOfTRbits",
+                        "MemberType":  64,
+                        "Definition":  "int GetNumberOfTRbits ()"
+                    },
+                    {
+                        "Name":  "GetStackSize",
+                        "MemberType":  64,
+                        "Definition":  "int GetStackSize ()"
+                    },
+                    {
+                        "Name":  "Initialise",
+                        "MemberType":  64,
+                        "Definition":  "int Initialise (string, string)"
+                    },
+                    {
+                        "Name":  "IsInstructionOperandWrittenTo",
+                        "MemberType":  64,
+                        "Definition":  "int IsInstructionOperandWrittenTo (string, int)"
+                    },
+                    {
+                        "Name":  "SetStringVarInOutAddresses",
+                        "MemberType":  64,
+                        "Definition":  "void SetStringVarInOutAddresses (string)"
+                    },
+                    {
+                        "Name":  "SetTimerCounterModeBinary",
+                        "MemberType":  64,
+                        "Definition":  "void SetTimerCounterModeBinary (int)"
+                    },
+                    {
+                        "Name":  "ShowFindInstructionDlg",
+                        "MemberType":  64,
+                        "Definition":  "void ShowFindInstructionDlg (ePROG_TYPE, int, string)"
+                    },
+                    {
+                        "Name":  "ShowInstructionHelp",
+                        "MemberType":  64,
+                        "Definition":  "void ShowInstructionHelp (string)"
+                    },
+                    {
+                        "Name":  "ValidateInstruction",
+                        "MemberType":  64,
+                        "Definition":  "eVALID_INST ValidateInstruction (string, string)"
+                    },
+                    {
+                        "Name":  "ValidateInstructionOperand",
+                        "MemberType":  64,
+                        "Definition":  "int ValidateInstructionOperand (string, string, int, int)"
+                    },
+                    {
+                        "Name":  "ValidateInstructionOperands",
+                        "MemberType":  64,
+                        "Definition":  "void ValidateInstructionOperands (string, string, string, string)"
+                    },
+                    {
+                        "Name":  "ValidateInstructionOperandType",
+                        "MemberType":  64,
+                        "Definition":  "int ValidateInstructionOperandType (string, string, int, int, int, int, int)"
+                    },
+                    {
+                        "Name":  "Validate_AT_MemoryAddress",
+                        "MemberType":  64,
+                        "Definition":  "int Validate_AT_MemoryAddress (int, nDATA_TYPE, int, string)"
+                    }
+                ],
+    "ComError":  null,
+    "Simulator":  [
+
+                  ]
+}

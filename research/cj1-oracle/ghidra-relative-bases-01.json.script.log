@@ -1,0 +1,6 @@
+2026-11-15 13:29:12 INFO  ExportCJ1Functions.java> Exported ?InitialiseBaseRegisters@PLC_KBase@@QAEXXZ at 121ce7e9  
+2026-11-15 13:29:12 INFO  ExportCJ1Functions.java> Exported ?SetBaseRegister@PLC_KBase@@QAEHHPAVCString@@H@Z at 121ce5b2  
+2026-11-15 13:29:12 INFO  ExportCJ1Functions.java> Exported ?GetBaseRegister@PLC_KBase@@QAEHHPAVCString@@PAH@Z at 121ce6a1  
+2026-11-15 13:29:12 INFO  ExportCJ1Functions.java> Exported ?GetBaseRegisterNumberFromDupAreaIndex@PLC_KBase@@QAEHH@Z at 121ce795  
+2026-11-15 13:29:12 INFO  ExportCJ1Functions.java> Exported ?GetBaseRegisterAddressAndSize@PLC_KBase@@QAEHHAAH0@Z at 121d0137  
+2026-11-15 13:29:12 INFO  ExportCJ1Functions.java> Exported ?EncodeOperands@InstructionInst@@QAEXPAVPLC_KBase@@PAVCStringArray@@W4ePROG_TYPE@OMRONCXPKBASECOMPLib@@@Z at 1216dc87  

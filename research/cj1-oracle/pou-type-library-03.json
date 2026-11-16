@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "method": "oleaut32-LoadTypeLibEx-REGKIND_NONE",
+  "sourceSHA256": "a8d1d9585de516b2b9ea859c32282a66efb1a15bebdf9413617978cf0db4ea78",
+  "sourceName": "POUTypeContainer.dll",
+  "pointerBytes": 8,
+  "vendorObjectCreated": false,
+  "typeNames": [
+    "_ICXP_POUTypeEvents2:TKIND_DISPATCH",
+    "CXP_POUType2:TKIND_COCLASS",
+    "ICXP_POUType2:TKIND_DISPATCH"
+  ],
+  "functions": [
+    "ICXP_POUType2.QueryInterface(riid:26,ppvObj:26):24",
+    "ICXP_POUType2.AddRef():19",
+    "ICXP_POUType2.Release():19",
+    "ICXP_POUType2.GetTypeInfoCount(pctinfo:26):24",
+    "ICXP_POUType2.GetTypeInfo(itinfo:23,lcid:19,pptinfo:26):24",
+    "ICXP_POUType2.GetIDsOfNames(riid:26,rgszNames:26,cNames:23,lcid:19,rgdispid:26):24",
+    "ICXP_POUType2.Invoke(dispidMember:3,riid:26,lcid:19,wFlags:18,pdispparams:26,pvarResult:26,pexcepinfo:26,puArgErr:26):24",
+    "ICXP_POUType2.Create(bstrPOUType:8,bstrLanguage:8):3",
+    "ICXP_POUType2.GetHeader():13",
+    "ICXP_POUType2.GetBody():13",
+    "ICXP_POUType2.Id():8",
+    "ICXP_POUType2.Id(?:8):24",
+    "ICXP_POUType2.GetType():8"
+  ],
+  "enums": []
+}

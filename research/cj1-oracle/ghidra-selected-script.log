@@ -1,0 +1,3 @@
+2026-11-14 10:27:54 INFO  ExportCJ1Functions.java> Exported ?Compile@InstructionInst@@QAEHPAVCStringArray@@@Z at 1216b407  
+2026-11-14 10:27:55 INFO  ExportCJ1Functions.java> Exported ?Compile@InstructionInst@@QAEHPAVCStringArray@@HPAVCStringList@@1HHHW4nDATA_TYPE@OMRONCXPKBASECOMPLib@@HW4ePROG_TYPE@5@@Z at 1216b432  
+2026-11-14 10:28:01 INFO  ExportCJ1Functions.java> Exported ?Compile@PLC_Program@@QAEHPAVPLC_KBase@@_N@Z at 121e3eef  

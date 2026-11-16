@@ -1,0 +1,6 @@
+2026-11-16 02:05:03 INFO  ExportCJ1Functions.java> Exported ?SetProgramCopyProhibited@PLC_KBase@@QAEXH@Z at 12012620  
+2026-11-16 02:05:03 INFO  ExportCJ1Functions.java> Exported ?SetProgramOverwriteProhibited@PLC_KBase@@QAEXH@Z at 12012640  
+2026-11-16 02:05:04 INFO  ExportCJ1Functions.java> Exported ?SetExtendedProtect@PLC_KBase@@QAEXH@Z at 120126a0  
+2026-11-16 02:05:04 INFO  ExportCJ1Functions.java> Exported ?ConvertPasswordString@PLC_KBase@@AAEXPAEH@Z at 121cb60a  
+2026-11-16 02:05:04 INFO  ExportCJ1Functions.java> Exported ?GenerateInst@PLC_Program@@QAEPAVInstructionInst@@PBDPAVCStringArray@@@Z at 121e3bde  
+2026-11-16 02:05:04 INFO  ExportCJ1Functions.java> Exported ?AddToProgram@PLC_Program@@QAEXPAVInstructionInst@@@Z at 121d62a8  

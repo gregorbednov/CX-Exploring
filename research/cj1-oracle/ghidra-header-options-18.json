@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "engine": "ghidra",
+  "engineVersion": "12.1.4",
+  "sourceSHA256": "a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141",
+  "language": "x86:LE:32:default",
+  "imageBase": "12000000",
+  "status": "research-only; CPU encoding unverified",
+  "analysisMode": "selected-functions; no whole-program auto-analysis",
+  "limitations": "Types and calling conventions may be incomplete; compare assembly before assigning semantics.",
+  "functions": [
+    {
+      "requestedAddress": "120128c0",
+      "entry": "120128c0",
+      "name": "?SetDR_IR_NotDependantFlag@PLC_KBase@@QAEXH@Z",
+      "signature": "undefined ?SetDR_IR_NotDependantFlag@PLC_KBase@@QAEXH@Z(void)",
+      "instructions": [
+        {
+          "address": "120128c0",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "120128c1",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "120128c3",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "120128c4",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "120128c7",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "120128ca",
+          "text": "MOV ECX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "120128cd",
+          "text": "MOV dword ptr [EAX + 0x29c],ECX"
+        },
+        {
+          "address": "120128d3",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "120128d5",
+          "text": "POP EBP"
+        },
+        {
+          "address": "120128d6",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __thiscall _SetDR_IR_NotDependantFlag_PLC_KBase__QAEXH_Z(int param_1,undefined4 param_2)\r\n\r\n{\r\n                    /* 0x128c0  553  ?SetDR_IR_NotDependantFlag@PLC_KBase@@QAEXH@Z */\r\n  *(undefined4 *)(param_1 + 0x29c) \u003d param_2;\r\n  return;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "120128e0",
+      "entry": "120128e0",
+      "name": "?GetDR_IR_NotDependantFlag@PLC_KBase@@QAEHXZ",
+      "signature": "undefined ?GetDR_IR_NotDependantFlag@PLC_KBase@@QAEHXZ(void)",
+      "instructions": [
+        {
+          "address": "120128e0",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "120128e1",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "120128e3",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "120128e4",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "120128e7",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "120128ea",
+          "text": "MOV EAX,dword ptr [EAX + 0x29c]"
+        },
+        {
+          "address": "120128f0",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "120128f2",
+          "text": "POP EBP"
+        },
+        {
+          "address": "120128f3",
+          "text": "RET"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nundefined4 __fastcall _GetDR_IR_NotDependantFlag_PLC_KBase__QAEHXZ(int param_1)\r\n\r\n{\r\n                    /* 0x128e0  182  ?GetDR_IR_NotDependantFlag@PLC_KBase@@QAEHXZ */\r\n  return *(undefined4 *)(param_1 + 0x29c);\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "121cf715",
+      "entry": "121cf715",
+      "name": "?SetUseExtendedTIMHoldStatusArea@PLC_KBase@@QAEXH@Z",
+      "signature": "undefined ?SetUseExtendedTIMHoldStatusArea@PLC_KBase@@QAEXH@Z(void)",
+      "instructions": [
+        {
+          "address": "121cf715",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "121cf716",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "121cf718",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "121cf719",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "121cf71c",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "121cf71f",
+          "text": "MOV ECX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "121cf722",
+          "text": "MOV dword ptr [EAX + 0x2a4],ECX"
+        },
+        {
+          "address": "121cf728",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "121cf72a",
+          "text": "POP EBP"
+        },
+        {
+          "address": "121cf72b",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __thiscall _SetUseExtendedTIMHoldStatusArea_PLC_KBase__QAEXH_Z(int param_1,undefined4 param_2)\r\n\r\n{\r\n                    /* 0x1cf715  610  ?SetUseExtendedTIMHoldStatusArea@PLC_KBase@@QAEXH@Z */\r\n  *(undefined4 *)(param_1 + 0x2a4) \u003d param_2;\r\n  return;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "121cf72e",
+      "entry": "121cf72e",
+      "name": "?GetUseExtendedTIMHoldStatusArea@PLC_KBase@@QAEHXZ",
+      "signature": "undefined ?GetUseExtendedTIMHoldStatusArea@PLC_KBase@@QAEHXZ(void)",
+      "instructions": [
+        {
+          "address": "121cf72e",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "121cf72f",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "121cf731",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "121cf732",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "121cf735",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "121cf738",
+          "text": "MOV EAX,dword ptr [EAX + 0x2a4]"
+        },
+        {
+          "address": "121cf73e",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "121cf740",
+          "text": "POP EBP"
+        },
+        {
+          "address": "121cf741",
+          "text": "RET"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nundefined4 __fastcall _GetUseExtendedTIMHoldStatusArea_PLC_KBase__QAEHXZ(int param_1)\r\n\r\n{\r\n                    /* 0x1cf72e  343  ?GetUseExtendedTIMHoldStatusArea@PLC_KBase@@QAEHXZ */\r\n  return *(undefined4 *)(param_1 + 0x2a4);\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "121cf6b3",
+      "entry": "121cf6b3",
+      "name": "?SetTimerCounterModeBcd@PLC_KBase@@QAEXXZ",
+      "signature": "undefined ?SetTimerCounterModeBcd@PLC_KBase@@QAEXXZ(void)",
+      "instructions": [
+        {
+          "address": "121cf6b3",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "121cf6b4",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "121cf6b6",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "121cf6b7",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "121cf6ba",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "121cf6bd",
+          "text": "MOV dword ptr [EAX + 0x2a0],0x1"
+        },
+        {
+          "address": "121cf6c7",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "121cf6c9",
+          "text": "POP EBP"
+        },
+        {
+          "address": "121cf6ca",
+          "text": "RET"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __fastcall _SetTimerCounterModeBcd_PLC_KBase__QAEXXZ(int param_1)\r\n\r\n{\r\n                    /* 0x1cf6b3  604  ?SetTimerCounterModeBcd@PLC_KBase@@QAEXXZ */\r\n  *(undefined4 *)(param_1 + 0x2a0) \u003d 1;\r\n  return;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "121cf6cb",
+      "entry": "121cf6cb",
+      "name": "?SetTimerCounterModeHex@PLC_KBase@@QAEXXZ",
+      "signature": "undefined ?SetTimerCounterModeHex@PLC_KBase@@QAEXXZ(void)",
+      "instructions": [
+        {
+          "address": "121cf6cb",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "121cf6cc",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "121cf6ce",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "121cf6cf",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "121cf6d2",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "121cf6d5",
+          "text": "MOV dword ptr [EAX + 0x2a0],0x0"
+        },
+        {
+          "address": "121cf6df",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "121cf6e1",
+          "text": "POP EBP"
+        },
+        {
+          "address": "121cf6e2",
+          "text": "RET"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __fastcall _SetTimerCounterModeHex_PLC_KBase__QAEXXZ(int param_1)\r\n\r\n{\r\n                    /* 0x1cf6cb  605  ?SetTimerCounterModeHex@PLC_KBase@@QAEXXZ */\r\n  *(undefined4 *)(param_1 + 0x2a0) \u003d 0;\r\n  return;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "12012aa0",
+      "entry": "12012aa0",
+      "name": "?IsTaskProptectPropertyChecked@PLC_KBase@@QAE_NXZ",
+      "signature": "undefined ?IsTaskProptectPropertyChecked@PLC_KBase@@QAE_NXZ(void)",
+      "instructions": [
+        {
+          "address": "12012aa0",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "12012aa1",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "12012aa3",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12012aa4",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "12012aa7",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "12012aaa",
+          "text": "MOV AL,byte ptr [EAX + 0x215]"
+        },
+        {
+          "address": "12012ab0",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "12012ab2",
+          "text": "POP EBP"
+        },
+        {
+          "address": "12012ab3",
+          "text": "RET"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nundefined1 __fastcall _IsTaskProptectPropertyChecked_PLC_KBase__QAE_NXZ(int param_1)\r\n\r\n{\r\n                    /* 0x12aa0  473  ?IsTaskProptectPropertyChecked@PLC_KBase@@QAE_NXZ */\r\n  return *(undefined1 *)(param_1 + 0x215);\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "12012ac0",
+      "entry": "12012ac0",
+      "name": "?SetTaskProptectPropertyChecked@PLC_KBase@@QAEX_N@Z",
+      "signature": "undefined ?SetTaskProptectPropertyChecked@PLC_KBase@@QAEX_N@Z(void)",
+      "instructions": [
+        {
+          "address": "12012ac0",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "12012ac1",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "12012ac3",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12012ac4",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "12012ac7",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "12012aca",
+          "text": "MOV CL,byte ptr [EBP + 0x8]"
+        },
+        {
+          "address": "12012acd",
+          "text": "MOV byte ptr [EAX + 0x215],CL"
+        },
+        {
+          "address": "12012ad3",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "12012ad5",
+          "text": "POP EBP"
+        },
+        {
+          "address": "12012ad6",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __thiscall _SetTaskProptectPropertyChecked_PLC_KBase__QAEX_N_Z(int param_1,undefined1 param_2)\r\n\r\n{\r\n                    /* 0x12ac0  601  ?SetTaskProptectPropertyChecked@PLC_KBase@@QAEX_N@Z */\r\n  *(undefined1 *)(param_1 + 0x215) \u003d param_2;\r\n  return;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "12012760",
+      "entry": "12012760",
+      "name": "?SetNestedFBIncluded@PLC_KBase@@QAEX_N@Z",
+      "signature": "undefined ?SetNestedFBIncluded@PLC_KBase@@QAEX_N@Z(void)",
+      "instructions": [
+        {
+          "address": "12012760",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "12012761",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "12012763",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12012764",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "12012767",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "1201276a",
+          "text": "MOV CL,byte ptr [EBP + 0x8]"
+        },
+        {
+          "address": "1201276d",
+          "text": "MOV byte ptr [EAX + 0x218],CL"
+        },
+        {
+          "address": "12012773",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "12012775",
+          "text": "POP EBP"
+        },
+        {
+          "address": "12012776",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __thiscall _SetNestedFBIncluded_PLC_KBase__QAEX_N_Z(int param_1,undefined1 param_2)\r\n\r\n{\r\n                    /* 0x12760  576  ?SetNestedFBIncluded@PLC_KBase@@QAEX_N@Z */\r\n  *(undefined1 *)(param_1 + 0x218) \u003d param_2;\r\n  return;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "120127a0",
+      "entry": "120127a0",
+      "name": "?SetUsingStringOrVarInOut@PLC_KBase@@QAEXH@Z",
+      "signature": "undefined ?SetUsingStringOrVarInOut@PLC_KBase@@QAEXH@Z(void)",
+      "instructions": [
+        {
+          "address": "120127a0",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "120127a1",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "120127a3",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "120127a4",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "120127a7",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "120127aa",
+          "text": "MOV ECX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "120127ad",
+          "text": "MOV dword ptr [EAX + 0x21c],ECX"
+        },
+        {
+          "address": "120127b3",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "120127b5",
+          "text": "POP EBP"
+        },
+        {
+          "address": "120127b6",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __thiscall _SetUsingStringOrVarInOut_PLC_KBase__QAEXH_Z(int param_1,undefined4 param_2)\r\n\r\n{\r\n                    /* 0x127a0  613  ?SetUsingStringOrVarInOut@PLC_KBase@@QAEXH@Z */\r\n  *(undefined4 *)(param_1 + 0x21c) \u003d param_2;\r\n  return;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "12012720",
+      "entry": "12012720",
+      "name": "?SetFBProgramUploaded@PLC_KBase@@QAEX_N@Z",
+      "signature": "undefined ?SetFBProgramUploaded@PLC_KBase@@QAEX_N@Z(void)",
+      "instructions": [
+        {
+          "address": "12012720",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "12012721",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "12012723",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12012724",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "12012727",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "1201272a",
+          "text": "MOV CL,byte ptr [EBP + 0x8]"
+        },
+        {
+          "address": "1201272d",
+          "text": "MOV byte ptr [EAX + 0x216],CL"
+        },
+        {
+          "address": "12012733",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "12012735",
+          "text": "POP EBP"
+        },
+        {
+          "address": "12012736",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __thiscall _SetFBProgramUploaded_PLC_KBase__QAEX_N_Z(int param_1,undefined1 param_2)\r\n\r\n{\r\n                    /* 0x12720  567  ?SetFBProgramUploaded@PLC_KBase@@QAEX_N@Z */\r\n  *(undefined1 *)(param_1 + 0x216) \u003d param_2;\r\n  return;\r\n}\r\n\r\n"
+    }
+  ]
+}

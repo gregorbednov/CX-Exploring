@@ -1,0 +1,25 @@
+# Local caches, transfer archives and installed toolchains
+/.cache/
+/.transfer/
+/tools/
+/bin/
+/hs_err_pid*.log
+/cxp-gui-attempt-*.txt
+
+# Rebuild Nautilus executables from the pinned submodule
+/research/**/naut-*
+*.exe
+*.dll
+
+# Local analysis databases and third-party reference manual
+/research/ghidra/
+/research/ghidra-tool/
+/research/W342.pdf
+/research/cx-common-tools-install.log
+/research/cxone-repair/
+*.pid
+*.lock
+*.lock~
+*.bak
+.env
+.env.*

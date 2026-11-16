@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "method": "oleaut32-LoadTypeLibEx-REGKIND_NONE",
+  "sourceSHA256": "653401ea23bab196bcc9e0f8e452a35b50e7d991fec16276112a494b0ebc6de0",
+  "sourceName": "POUTypeManagerContainer.dll",
+  "pointerBytes": 8,
+  "vendorObjectCreated": false,
+  "enums": []
+}

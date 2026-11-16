@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "status": "no-compiler-events",
+  "method": "Frida observer; no native calls or argument replacement",
+  "declaredCPU": "CJ1H-H CPU65",
+  "cpuDeclarationVerified": false,
+  "project": "E:\\cx-proger\\research\\cj1-oracle\\cj1h-experiments\\baseline\\project.cxp",
+  "sourceSHA256": "1fe7d850676d7d0fe19510ceb58c7fe9ab2afd9bee1510f22a5bb8047abbd677",
+  "sourceUnchanged": true,
+  "sourceIdentityInCompilerVerified": false,
+  "compilerSHA256": "a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141",
+  "observerSHA256": "c1c8513b660d2f4d4c498f8cef17ccd7aff434c44b1ef825c476b0d4d10f865d",
+  "eventsSHA256": "1222e6d4319dbc7e1358ef2630905efb4b0d629fe16092a3475fe8bd08aa2414",
+  "eventCount": 4,
+  "instructionCount": 0,
+  "programCount": 0,
+  "errors": [],
+  "profiles": [],
+  "executableUMCaptured": false,
+  "hardwareQualified": false,
+  "limitations": [
+    "CPU and source identity require matching manual compile evidence.",
+    "Container bytes are x86 memory order; PLC wire serialization is unverified.",
+    "Program buffers alone do not establish a complete serialized UM image."
+  ]
+}

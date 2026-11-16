@@ -1,0 +1,5 @@
+2026-11-15 21:57:44 INFO  ExportCJ1Functions.java> Exported ?SetTaskID@PLC_Program@@QAEHPAVPLC_KBase@@H@Z at 12215f70  
+2026-11-15 21:57:44 INFO  ExportCJ1Functions.java> Exported ?SetTaskProtectProperty@PLC_Program@@QAEHPAVPLC_KBase@@H@Z at 1221602c  
+2026-11-15 21:57:44 INFO  ExportCJ1Functions.java> Exported ?GetTaskID@PLC_Program@@QAEHXZ at 12012ce0  
+2026-11-15 21:57:44 INFO  ExportCJ1Functions.java> Exported ?GetTaskProtectProperty@PLC_Program@@QAEHXZ at 12012ca0  
+2026-11-15 21:57:44 INFO  ExportCJ1Functions.java> Exported ?GetTaskType@PLC_KBase@@QAEHH@Z at 121ca1ee  

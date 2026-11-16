@@ -1,0 +1,915 @@
+{
+  "schemaVersion": 1,
+  "engine": "ghidra",
+  "engineVersion": "12.1.4",
+  "sourceSHA256": "a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141",
+  "limitations": "Literal bytes in executable blocks only; receiver type and instruction boundaries require verification.",
+  "matches": [
+    {
+      "displacement": "29c",
+      "matchAddress": "120128cf"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "120128ec"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "120175b0"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "1201b42e"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "12032d8a",
+      "instructionAddress": "12032d88",
+      "instruction": "SUB ESP,0x29c"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "120b16af",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "120b172e",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "120c2efc",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "120c2f4e",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "120c2f65",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "120c2f87",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "121b98aa",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "121c3991",
+      "instructionAddress": "121c398f",
+      "instruction": "MOV EAX,dword ptr [EDX + 0x29c]",
+      "functionEntry": "121c28ef",
+      "function": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "121c4f94",
+      "instructionAddress": "121c4f92",
+      "instruction": "MOV EDX,dword ptr [ECX + 0x29c]",
+      "functionEntry": "121c28ef",
+      "function": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "121c72ad",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "121c72cc",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "121d09bb",
+      "instructionAddress": "121d09b9",
+      "instruction": "MOV EDX,dword ptr [ECX + 0x29c]",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "121d22d6",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "121d22e8",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "121e7c89",
+      "instructionAddress": "121e7c87",
+      "instruction": "MOV EAX,dword ptr [EDX + 0x29c]",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "121fa54c",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "1221a3cf",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "29c",
+      "matchAddress": "12243efa",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "120125ec"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "1201260e"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "120144b5"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "12014f43"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "120166b5"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "12018826"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "1201c866"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "12022d6c"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "12022db8"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "12038065",
+      "instructionAddress": "12038063",
+      "instruction": "JZ 0x12038309"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "12069a80",
+      "precedingFunctionEntry": "120662e3",
+      "precedingFunction": "FUN_120662e3"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "120b2268",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "120b22e7",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "120c3bcb",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "120c3c1d",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "120c3c34",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "120c3c58",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "120e17de",
+      "precedingFunctionEntry": "120c8ec7",
+      "precedingFunction": "FUN_120c8ec7"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "1210b3eb",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "1219aa0a",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "121b99ac",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "121ba83e",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "121bbdd8",
+      "instructionAddress": "121bbdd6",
+      "instruction": "CMP dword ptr [ECX + 0x2a0],0x0",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "121bbe1e",
+      "instructionAddress": "121bbe1c",
+      "instruction": "MOV EAX,dword ptr [EDX + 0x2a0]",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "121bbe42",
+      "instructionAddress": "121bbe40",
+      "instruction": "CMP dword ptr [ECX + 0x2a0],0x0",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "121bf437",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "121bf474",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "121c4fd2",
+      "instructionAddress": "121c4fd0",
+      "instruction": "MOV EAX,dword ptr [EDX + 0x2a0]",
+      "functionEntry": "121c28ef",
+      "function": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "121cf6bf",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "121cf6d7",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "121e8a9c",
+      "instructionAddress": "121e8a9a",
+      "instruction": "CMP dword ptr [ECX + 0x2a0],0x0",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "121f281a",
+      "instructionAddress": "121f2818",
+      "instruction": "MOV EAX,dword ptr [EDX + 0x2a0]",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "121f2863",
+      "instructionAddress": "121f2861",
+      "instruction": "CMP dword ptr [EAX + 0x2a0],0x0",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "121f2e01",
+      "instructionAddress": "121f2dff",
+      "instruction": "JNZ 0x121f30a5",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "1220bad4",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a0",
+      "matchAddress": "1220bb2f",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "1201a32c"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "1201fb1b"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "12067291",
+      "precedingFunctionEntry": "120662e3",
+      "precedingFunction": "FUN_120662e3"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "1206e61a",
+      "precedingFunctionEntry": "120662e3",
+      "precedingFunction": "FUN_120662e3"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "120b2df5",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "120b2e74",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "120c4828",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "120c487a",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "120c4891",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "120c48b5",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "120e608c",
+      "precedingFunctionEntry": "120c8ec7",
+      "precedingFunction": "FUN_120c8ec7"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "1210fd47",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "12176294",
+      "instructionAddress": "12176292",
+      "instruction": "JNZ 0x1217653c",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "121b99b9",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "121c5030",
+      "instructionAddress": "121c502e",
+      "instruction": "CMP dword ptr [EAX + 0x2a4],0x1",
+      "functionEntry": "121c28ef",
+      "function": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "121c728b",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "121c729d",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "121cc4b6",
+      "instructionAddress": "121cc4b4",
+      "instruction": "CMP dword ptr [ECX + 0x2a4],0x0",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "121cf724",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "121cf73a",
+      "instructionAddress": "121cf738",
+      "instruction": "MOV EAX,dword ptr [EAX + 0x2a4]",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "121f204c",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "2a4",
+      "matchAddress": "1220d3cb",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "215",
+      "matchAddress": "12012aac"
+    },
+    {
+      "displacement": "215",
+      "matchAddress": "12012acf"
+    },
+    {
+      "displacement": "215",
+      "matchAddress": "1201ab9c"
+    },
+    {
+      "displacement": "215",
+      "matchAddress": "12097983",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "215",
+      "matchAddress": "12097a02",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "215",
+      "matchAddress": "120a90cf",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "215",
+      "matchAddress": "120a9121",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "215",
+      "matchAddress": "120a9138",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "215",
+      "matchAddress": "120a915a",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "215",
+      "matchAddress": "12138d07",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "215",
+      "matchAddress": "121b9bce",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "215",
+      "matchAddress": "121c4fff",
+      "instructionAddress": "121c4ffd",
+      "instruction": "MOV AL,byte ptr [EDX + 0x215]",
+      "functionEntry": "121c28ef",
+      "function": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "215",
+      "matchAddress": "121c5e19",
+      "instructionAddress": "121c5e17",
+      "instruction": "MOV AL,byte ptr [EDX + 0x215]",
+      "functionEntry": "121c28ef",
+      "function": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "215",
+      "matchAddress": "12200161",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "120112a8"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "120112b4"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "120112d4"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "1201274c"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "1201276f"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "12020548"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "1209826d",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "120982ec",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "120a9adc",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "120a9b2e",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "120a9b45",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "120a9b67",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "120db928",
+      "precedingFunctionEntry": "120c8ec7",
+      "precedingFunction": "FUN_120c8ec7"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "120dbbf6",
+      "precedingFunctionEntry": "120c8ec7",
+      "precedingFunction": "FUN_120c8ec7"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "120dc102",
+      "precedingFunctionEntry": "120c8ec7",
+      "precedingFunction": "FUN_120c8ec7"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "121b9bf9",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "121bd056",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "121c52d3",
+      "instructionAddress": "121c52d1",
+      "instruction": "MOV AL,byte ptr [EDX + 0x218]",
+      "functionEntry": "121c28ef",
+      "function": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "218",
+      "matchAddress": "121e64ae",
+      "instructionAddress": "121e64ac",
+      "instruction": "JZ 0x121e66ca",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "12011335"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "12011341"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "12011361"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "1201278c"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "120127af"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "12020566"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "12098dea",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "12098e69",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "120a154d",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "120a1890",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "120aa527",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "120aa579",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "120aa590",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "120aa5b4",
+      "precedingFunctionEntry": "1207ae0a",
+      "precedingFunction": "FUN_1207ae0a"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "120f3c7b",
+      "precedingFunctionEntry": "120c8ec7",
+      "precedingFunction": "FUN_120c8ec7"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "120f3f7e",
+      "precedingFunctionEntry": "120c8ec7",
+      "precedingFunction": "FUN_120c8ec7"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "120f42c3",
+      "precedingFunctionEntry": "120c8ec7",
+      "precedingFunction": "FUN_120c8ec7"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "12155e55",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "12196f36",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121b9c03",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121c2375",
+      "precedingFunctionEntry": "120fa743",
+      "precedingFunction": "FUN_120fa743"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121c5307",
+      "instructionAddress": "121c5305",
+      "instruction": "MOV ECX,dword ptr [EAX + 0x21c]",
+      "functionEntry": "121c28ef",
+      "function": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121c58a4",
+      "instructionAddress": "121c58a2",
+      "instruction": "JZ 0x121c5ac4",
+      "functionEntry": "121c28ef",
+      "function": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121cc54a",
+      "instructionAddress": "121cc548",
+      "instruction": "MOV ECX,dword ptr [EAX + 0x21c]",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121cc672",
+      "instructionAddress": "121cc670",
+      "instruction": "MOV EAX,dword ptr [EDX + 0x21c]",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121d5cb5",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121d610a",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121de0e2",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121de114",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121e3224",
+      "instructionAddress": "121e3222",
+      "instruction": "MOV EAX,dword ptr [EDX + 0x21c]",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121e35df",
+      "instructionAddress": "121e35dd",
+      "instruction": "MOV EDX,dword ptr [ECX + 0x21c]",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121e36c0",
+      "instructionAddress": "121e36be",
+      "instruction": "MOV ECX,dword ptr [EAX + 0x21c]",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121ee164",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "121f7ff4",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    },
+    {
+      "displacement": "21c",
+      "matchAddress": "1222a88e",
+      "precedingFunctionEntry": "121c28ef",
+      "precedingFunction": "?CompileMultipleProgramsAndProduceBinaryFile@PLC_KBase@@QAEHPAVCPtrArray@@PAVCStringArray@@H_NHHPBD@Z"
+    }
+  ]
+}

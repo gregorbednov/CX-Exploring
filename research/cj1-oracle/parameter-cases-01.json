@@ -1,0 +1,74 @@
+[
+  {
+    "id": "parameter-0",
+    "parameter": {
+      "type": "WORD",
+      "usage": 1,
+      "source": "#0100"
+    },
+    "mnemonic": "FBCALL",
+    "operands": [
+      "&0"
+    ]
+  },
+  {
+    "id": "parameter-1",
+    "parameter": {
+      "type": "UINT",
+      "usage": 1,
+      "source": "#0100"
+    },
+    "mnemonic": "FBCALL",
+    "operands": [
+      "&0"
+    ]
+  },
+  {
+    "id": "parameter-2",
+    "parameter": {
+      "type": "BOOL",
+      "usage": 1,
+      "source": "W0.00"
+    },
+    "mnemonic": "FBCALL",
+    "operands": [
+      "&0"
+    ]
+  },
+  {
+    "id": "parameter-3",
+    "parameter": {
+      "type": "BOOL",
+      "usage": 2,
+      "source": "W0.01"
+    },
+    "mnemonic": "FBCALL",
+    "operands": [
+      "&0"
+    ]
+  },
+  {
+    "id": "parameter-4",
+    "parameter": {
+      "type": "WORD",
+      "usage": 1,
+      "source": "D100"
+    },
+    "mnemonic": "FBCALL",
+    "operands": [
+      "&0"
+    ]
+  },
+  {
+    "id": "parameter-5",
+    "parameter": {
+      "type": "WORD",
+      "usage": 2,
+      "source": "D101"
+    },
+    "mnemonic": "FBCALL",
+    "operands": [
+      "&0"
+    ]
+  }
+]

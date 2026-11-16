@@ -1,0 +1,48 @@
+2026-11-14 10:30:36 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Users/Greg/AppData/Roaming/craft-anything/engines/ghidra/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-14 10:30:36 INFO  (LoggingInitialization) Using log file: E:\cx-proger\research\cj1-oracle\ghidra-encoding.log  
+2026-11-14 10:30:36 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-14 10:30:36 INFO  (Preferences) Loading user preferences: C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences  
+2026-11-14 10:30:36 INFO  (ClassSearcher) Searching for classes...  
+2026-11-14 10:30:37 INFO  (ClassSearcher) Class search complete (1288 ms)  
+2026-11-14 10:30:38 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-14 10:30:38 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-14 10:30:38 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-14 10:30:38 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-14 10:30:38 INFO  (AnalyzeHeadless) Headless startup complete (3963 ms)  
+2026-11-14 10:30:38 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-14 10:30:39 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    E:\cx-proger\nautilus\tools\omron-research\ghidra
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts  
+2026-11-14 10:30:39 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-14 10:30:39 INFO  (HeadlessAnalyzer) Opening existing project: E:\cx-proger\research\ghidra\cj1-selected  
+2026-11-14 10:30:39 INFO  (HeadlessProject) Opening project: E:\cx-proger\research\ghidra\cj1-selected  
+2026-11-14 10:30:42 INFO  (HeadlessAnalyzer) REPORT: Processing read-only project file: /CX-Pdata.dll  
+2026-11-14 10:30:42 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportCJ1Functions.java 'E:\cx-proger\research\cj1-oracle\ghidra-encoding.json' '12012ec0' '12065f6a' '120439e7' '1207ad60' '121d08e1'   
+2026-11-14 10:30:45 INFO  (HeadlessAnalyzer) SCRIPT: E:\cx-proger\nautilus\tools\omron-research\ghidra\ExportCJ1Functions.java  
+2026-11-14 10:30:46 INFO  (GhidraScript) ExportCJ1Functions.java> Exported ??0CInstruction@@QAE@HHHHHHHDDDDDHHHHHDDH_J0HHHHHHHHHHHHP6AXPAVInstructionInst@@@ZP6AHPAH1PAVCDisAssemble@@@Z2525PAP6AXPAVFuncCheckStruct@@PAVPLC_Program@@@Z8PAP6AX6@ZP6AX6PAVCString@@H@ZP6AX67@Z8PAP6AHPAVPLC_KBase@@PAV6@6HPAVCStringList@@PAV7@@ZPAP6AHHH@ZHPAGPAG3333333333HV5@V5@EEEEEEEEEE@Z at 12012ec0  
+2026-11-14 10:30:46 INFO  (GhidraScript) ExportCJ1Functions.java> Exported FUN_12065f6a at 12065f6a  
+2026-11-14 10:30:46 INFO  (GhidraScript) ExportCJ1Functions.java> Exported FUN_120439e7 at 120439e7  
+2026-11-14 10:30:46 INFO  (GhidraScript) ExportCJ1Functions.java> Exported FUN_1207ad60 at 1207ad60  
+2026-11-14 10:30:47 INFO  (GhidraScript) ExportCJ1Functions.java> Exported ?ProduceN2BinaryFile@PLC_KBase@@AAEHAAVCArchive@@PAVCPtrArray@@HHHHHHHHH@Z at 121d08e1  
+2026-11-14 10:30:47 INFO  (HeadlessAnalyzer) REPORT: Discarding changes to the following read-only file: /CX-Pdata.dll  

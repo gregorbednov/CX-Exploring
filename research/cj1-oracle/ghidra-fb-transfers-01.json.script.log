@@ -1,0 +1,5 @@
+2026-11-15 13:21:51 INFO  ExportCJ1Functions.java> Exported ?AddOperandPostamble@InstructionInst@@QAEXPAVPLC_KBase@@AAVCObList@@ABVCString@@2@Z at 12175d65  
+2026-11-15 13:21:54 INFO  ExportCJ1Functions.java> Exported ?AddOperandPreamble@InstructionInst@@QAEXPAVPLC_KBase@@AAVCObList@@AAVCString@@W4PARAM_USAGE@@HW4nDATA_TYPE@OMRONCXPKBASECOMPLib@@HABV4@HH@Z at 121749ea  
+2026-11-15 13:21:54 INFO  ExportCJ1Functions.java> Exported ?DoVarInOutParam@InstructionInst@@QAEHPAVPLC_KBase@@AAVCObList@@AAVCString@@W4PARAM_USAGE@@W4nDATA_TYPE@OMRONCXPKBASECOMPLib@@HH@Z at 12173d43  
+2026-11-15 13:21:54 INFO  ExportCJ1Functions.java> Exported ?GenerateArrayIndexCode@InstructionInst@@QAE_NPAVPLC_KBase@@AAVCString@@W4nDATA_TYPE@OMRONCXPKBASECOMPLib@@HH@Z at 12176744  
+2026-11-15 13:21:54 INFO  ExportCJ1Functions.java> Exported ?GetOperandTypeSize@InstructionInst@@QBEHHAAH0@Z at 1216b1be  

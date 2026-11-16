@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "status": "source-only; no CX-Programmer acceptance or executable UM captured",
+  "originalSHA256": "b819ef1bbc3e7179dccb021b382410b807e164d4fd5c1c07ac14e356ff4dcef0",
+  "rung": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[0]",
+  "cpus": [
+    {
+      "path": "Resource[0].PLC",
+      "config": "[ADDRESS]IPADDR:10.0.174.36;[DEV]DEV:CJ1M;CLOCK:TRUE;CPU:CPU21;GATE:TRUE;REMOTE:TRUE;UM:UM,0,12288,WORD,RW,1,RAM;[DRVR]PORT:9600;[NET]DUPLEX:FULL;FRAME:2000;NET:ETHERNET;TMO:2000;[PROJECT]HANDLE:6;KEY:!D0001;",
+      "device": "CJ1M",
+      "model": "CPU21",
+      "host": "10.0.174.36"
+    }
+  ],
+  "warnings": [
+    "Native executable encoding and CPU configuration have not been verified; this is source inspection, not a deployable artifact.",
+    "Resource[0].PLC: Config identifies CJ1M CPU21 but PLC settings header is \"[OMRON.PLC Setup.Component] CJ1H-H CPU65\""
+  ],
+  "cases": [
+    {
+      "name": "baseline",
+      "feature": "reference rung with direct W operands",
+      "source": "LD W0.00\nOUT W0.01",
+      "cxpSHA256": "07b842a8a2a9830f4778ee1ef4ed07111b5b508328adb1fec9055c388903a7c7",
+      "cxtSHA256": "a0fbf658c045d42f68fb4111e5449d075d16f73443c8db5eaceedaec34000b87"
+    },
+    {
+      "name": "input-bit",
+      "feature": "input bit 00 -\u003e 15",
+      "source": "LD W0.15\nOUT W0.01",
+      "cxpSHA256": "becb4b4c39cad9f8a336ecc61a91957923e69ee46c990effca9125b9eb49badf",
+      "cxtSHA256": "c1881eb043d9acc409a635410e91db03cc3c109c447e3addd65d632bf1d4234e"
+    },
+    {
+      "name": "input-word",
+      "feature": "input word 0 -\u003e 1",
+      "source": "LD W1.00\nOUT W0.01",
+      "cxpSHA256": "39260c9df063eae03a0508ac2f81a89825e1d7c4a4b24ba2a26a38b1c3c6d344",
+      "cxtSHA256": "4080218f474271b5f936140cceecabe9bdc0793e205806bb011a69999efc2b47"
+    },
+    {
+      "name": "input-cio",
+      "feature": "input area W -\u003e CIO",
+      "source": "LD CIO0.00\nOUT W0.01",
+      "cxpSHA256": "971d237fd0130c198f60110ff5082e6b12496c26a909c7ec4072603e56e4abf8",
+      "cxtSHA256": "72eda897c96c91e321b22b23fd1e6364476afb4ff47d85a133ea5301c3b2381c"
+    },
+    {
+      "name": "input-h",
+      "feature": "input area W -\u003e H",
+      "source": "LD H0.00\nOUT W0.01",
+      "cxpSHA256": "9e6ee177891d2cce679d27dcb6df957b6794b3d64bf42b0bb2e5330729cf38b1",
+      "cxtSHA256": "163e461d1f7f993bef65e542cc33d0fe1e6dd30f70d404250160172f1fc06814"
+    },
+    {
+      "name": "output-bit",
+      "feature": "output bit 01 -\u003e 02",
+      "source": "LD W0.00\nOUT W0.02",
+      "cxpSHA256": "322c4950296838ba69a67796b13c58b4b1fb9e5a19174158ef08dc40840552f2",
+      "cxtSHA256": "83dfceaae1d4f6cca7aa926e93e82f9ea565fc283a4af7a19d77b9416febd9d6"
+    },
+    {
+      "name": "inverted-contact",
+      "feature": "LD -\u003e LDNOT",
+      "source": "LDNOT W0.00\nOUT W0.01",
+      "cxpSHA256": "ca64c7c4fd22fc5e1388af1fc091013d46ebd68d3f7075b955513d301c6dbd6a",
+      "cxtSHA256": "c3df2c63948b1ee4f2653f424b73486c74c4b54dd4c2337cc73510a33bd97e70"
+    },
+    {
+      "name": "output-rising",
+      "feature": "OUT -\u003e @OUT (oracle acceptance pending)",
+      "source": "LD W0.00\n@OUT W0.01",
+      "cxpSHA256": "75ead881ceb8dcc8d8ef5e4617dd587adbc9321567664071b885509ce57cedaa",
+      "cxtSHA256": "da91e3118416a31f2fa8e4ae1717d4fe713cf1ce2ff0186953272cdfe31cb6cf"
+    },
+    {
+      "name": "output-falling",
+      "feature": "OUT -\u003e %OUT (oracle acceptance pending)",
+      "source": "LD W0.00\n%OUT W0.01",
+      "cxpSHA256": "07929bbb7b8240827e31a7e55ca178d4311648e853b8c7f826263fb7f390c540",
+      "cxtSHA256": "c764b2a5c7d335b89ebcd81507a58ed3c8ab589baac2ced9c76c4373026935c8"
+    },
+    {
+      "name": "move-hex",
+      "feature": "replace output with MOV hexadecimal literal",
+      "source": "LD W0.00\nMOV(021) #0001 D0",
+      "cxpSHA256": "125dde0d1a48290a8fa1a63559652becd26db3cccc33ddd76145645669c5cd60",
+      "cxtSHA256": "f15a325e13f10c5438ab951a9390d490b9e60b1cd106fae7d2f2d663329cd2d8"
+    },
+    {
+      "name": "move-decimal",
+      "feature": "MOV literal #0001 -\u003e \u00261; compare with move-hex",
+      "source": "LD W0.00\nMOV(021) \u00261 D0",
+      "cxpSHA256": "e5481740f253839e42b6d9f20937de24e706d6e2a83a6b494a56065a53a116c3",
+      "cxtSHA256": "c1261e25a8b0888c463c4763cb23da9850dac3ec697f91b7b47f60e0a7a3204c"
+    },
+    {
+      "name": "timer",
+      "feature": "replace output with TIM",
+      "source": "LD W0.00\nTIM 0 #0010",
+      "cxpSHA256": "8e35a517781c79ba31b16e1bcbc3e94aa9c51cbe7b06180a8e2f22cb6374dab4",
+      "cxtSHA256": "6687a75febb0b25fb1a931ec8b0aeb7eef469e5f05533fcc530a54f71c245f63"
+    },
+    {
+      "name": "timer-fast",
+      "feature": "TIM -\u003e TIMH(015); compare with timer",
+      "source": "LD W0.00\nTIMH(015) 0 #0010",
+      "cxpSHA256": "2594c0b5d660ecbe561b1ce483fd7e7d7bac68fd040c0c0b9ce13e51a5d53216",
+      "cxtSHA256": "d17ae8b22295ab1215bf496826eba7e477c42103973df5e959940ba9576b8dd2"
+    },
+    {
+      "name": "branch",
+      "feature": "parallel condition",
+      "source": "LD W0.00\nOR W0.02\nOUT W0.01",
+      "cxpSHA256": "6c34cf464d55f37aab3adc69d8ac9af538fcbd59ebcd052a06ac6cef9d4360ea",
+      "cxtSHA256": "3d4d56a3f8b701a70e08348bf390bf7e3e685dc1c7c9732ac08834a99edde0b6"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "engine": "ghidra",
+  "engineVersion": "12.1.4",
+  "sourceSHA256": "a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141",
+  "language": "x86:LE:32:default",
+  "imageBase": "12000000",
+  "status": "research-only; CPU encoding unverified",
+  "analysisMode": "selected-functions; no whole-program auto-analysis",
+  "limitations": "Types and calling conventions may be incomplete; compare assembly before assigning semantics.",
+  "functions": [
+    {
+      "requestedAddress": "1216d735",
+      "entry": "1216d735",
+      "name": "?EncodeFunction@InstructionInst@@QAEHPAVPLC_KBase@@@Z",
+      "signature": "undefined ?EncodeFunction@InstructionInst@@QAEHPAVPLC_KBase@@@Z(void)",
+      "instructions": [
+        {
+          "address": "1216d735",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "1216d736",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "1216d738",
+          "text": "PUSH -0x1"
+        },
+        {
+          "address": "1216d73a",
+          "text": "PUSH 0x1225e3ab"
+        },
+        {
+          "address": "1216d73f",
+          "text": "MOV EAX,FS:[0x0]"
+        },
+        {
+          "address": "1216d745",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "1216d746",
+          "text": "MOV dword ptr FS:[0x0],ESP"
+        },
+        {
+          "address": "1216d74d",
+          "text": "SUB ESP,0x7c"
+        },
+        {
+          "address": "1216d750",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "1216d751",
+          "text": "MOV dword ptr [EBP + -0x7c],ECX"
+        },
+        {
+          "address": "1216d754",
+          "text": "MOV EAX,dword ptr [EBP + -0x7c]"
+        },
+        {
+          "address": "1216d757",
+          "text": "CMP dword ptr [EAX + 0x14],0x0"
+        },
+        {
+          "address": "1216d75b",
+          "text": "JNZ 0x1216dc44"
+        },
+        {
+          "address": "1216d761",
+          "text": "MOV ECX,dword ptr [EBP + -0x7c]"
+        },
+        {
+          "address": "1216d764",
+          "text": "CMP dword ptr [ECX + 0x2c],0x0"
+        },
+        {
+          "address": "1216d768",
+          "text": "JNZ 0x1216d780"
+        },
+        {
+          "address": "1216d76a",
+          "text": "MOV EDX,dword ptr [EBP + -0x7c]"
+        },
+        {
+          "address": "1216d76d",
+          "text": "MOV EAX,dword ptr [EDX + 0x14]"
+        },
+        {
+          "address": "1216d770",
+          "text": "ADD EAX,0x1"
+        },
+        {
+          "address": "1216d773",
+          "text": "MOV ECX,dword ptr [EBP + -0x7c]"
+        },
+        {
+          "address": "1216d776",
+          "text": "MOV dword ptr [ECX + 0x14],EAX"
+        },
+        {
+          "address": "1216d779",
+          "text": "XOR EAX,EAX"
+        },
+        {
+          "address": "1216d77b",
+          "text": "JMP 0x1216dc46"
+        },
+        {
+          "address": "1216d780",
+          "text": "LEA ECX,[EBP + -0x10]"
+        },
+        {
+          "address": "1216d783",
+          "text": "CALL 0x1224e2a8"
+        },
+        {
+          "address": "1216d788",
+          "text": "MOV dword ptr [EBP + -0x4],0x0"
+        },
+        {
+          "address": "1216d78f",
+          "text": "MOV dword ptr [EBP + -0x14],0x0"
+        },
+        {
+          "address": "1216d796",
+          "text": "MOV EDX,dword ptr [EBP + -0x7c]"
+        },
+        {
+          "address": "1216d799",
+          "text": "MOV EAX,dword ptr [EDX + 0x2c]"
+        },
+        {
+          "address": "1216d79c",
+          "text": "MOV dword ptr [EAX + 0x13c],0x1"
+        },
+        {
+          "address": "1216d7a6",
+          "text": "MOV ECX,dword ptr [EBP + -0x48]"
+        },
+        {
+          "address": "1216d7a9",
+          "text": "MOV dword ptr [EBP + -0x80],ECX"
+        },
+        {
+          "address": "1216d7ac",
+          "text": "MOV EDX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "1216d7af",
+          "text": "MOV EAX,dword ptr [EDX + 0x2d50]"
+        },
+        {
+          "address": "1216d7b5",
+          "text": "MOV ECX,dword ptr [EAX + 0x44]"
+        },
+        {
+          "address": "1216d7b8",
+          "text": "MOV dword ptr [EBP + -0x80],ECX"
+        },
+        {
+          "address": "1216d7bb",
+          "text": "MOV EDX,dword ptr [EBP + -0x80]"
+        },
+        {
+          "address": "1216d7be",
+          "text": "SUB EDX,0x1"
+        },
+        {
+          "address": "1216d7c1",
+          "text": "MOV dword ptr [EBP + -0x80],EDX"
+        },
+        {
+          "address": "1216d7c4",
+          "text": "CMP dword ptr [EBP + -0x80],0x1f"
+        },
+        {
+          "address": "1216d7c8",
+          "text": "JA 0x1216dc35"
+        },
+        {
+          "address": "1216d7ce",
+          "text": "MOV ECX,dword ptr [EBP + -0x80]"
+        },
+        {
+          "address": "1216d7d1",
+          "text": "XOR EAX,EAX"
+        },
+        {
+          "address": "1216d7d3",
+          "text": "MOV AL,byte ptr [ECX + 0x1216dc67]"
+        },
+        {
+          "address": "1216d7d9",
+          "text": "JMP dword ptr [EAX*0x4 + 0x1216dc57]"
+        },
+        {
+          "address": "1216dc35",
+          "text": "MOV dword ptr [EBP + -0x4],0xffffffff"
+        },
+        {
+          "address": "1216dc3c",
+          "text": "LEA ECX,[EBP + -0x10]"
+        },
+        {
+          "address": "1216dc3f",
+          "text": "CALL 0x1224e2a2"
+        },
+        {
+          "address": "1216dc44",
+          "text": "XOR EAX,EAX"
+        },
+        {
+          "address": "1216dc46",
+          "text": "MOV ECX,dword ptr [EBP + -0xc]"
+        },
+        {
+          "address": "1216dc49",
+          "text": "MOV dword ptr FS:[0x0],ECX"
+        },
+        {
+          "address": "1216dc50",
+          "text": "POP ESI"
+        },
+        {
+          "address": "1216dc51",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "1216dc53",
+          "text": "POP EBP"
+        },
+        {
+          "address": "1216dc54",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [
+        {
+          "site": "1216d783",
+          "target": "1224e2a8"
+        },
+        {
+          "site": "1216dc3f",
+          "target": "1224e2a2"
+        }
+      ],
+      "decompileCompleted": true,
+      "pseudocode": "\r\n/* WARNING: Globals starting with \u0027_\u0027 overlap smaller symbols at the same address */\r\n\r\nundefined4 __thiscall _EncodeFunction_InstructionInst__QAEHPAVPLC_KBase___Z(int param_1,int param_2)\r\n\r\n{\r\n  bool bVar1;\r\n  undefined1 uVar2;\r\n  undefined4 uVar3;\r\n  uint *puVar4;\r\n  int iVar5;\r\n  int iVar6;\r\n  undefined4 *unaff_FS_OFFSET;\r\n  bool bVar7;\r\n  int iStack_1c;\r\n  undefined4 uStack_10;\r\n  undefined *puStack_c;\r\n  undefined4 uStack_8;\r\n  \r\n                    /* 0x16d735  134  ?EncodeFunction@InstructionInst@@QAEHPAVPLC_KBase@@@Z */\r\n  uStack_8 \u003d 0xffffffff;\r\n  puStack_c \u003d \u0026UNK_1225e3ab;\r\n  uStack_10 \u003d *unaff_FS_OFFSET;\r\n  *unaff_FS_OFFSET \u003d \u0026uStack_10;\r\n  if (*(int *)(param_1 + 0x14) \u003d\u003d 0) {\r\n    if (*(int *)(param_1 + 0x2c) \u003d\u003d 0) {\r\n      *(int *)(param_1 + 0x14) \u003d *(int *)(param_1 + 0x14) + 1;\r\n      uVar3 \u003d 0;\r\n      goto LAB_1216dc46;\r\n    }\r\n    func_0x1224e2a8();\r\n    uStack_8 \u003d 0;\r\n    *(undefined4 *)(*(int *)(param_1 + 0x2c) + 0x13c) \u003d 1;\r\n    switch(*(undefined4 *)(*(int *)(param_2 + 0x2d50) + 0x44)) {\r\n    case 1:\r\n      iVar6 \u003d func_0x1224e984(*(undefined4 *)(param_1 + 0x38),0x122a3970);\r\n      if ((iVar6 \u003d\u003d 0) \u0026\u0026 (*(int *)(*(int *)(param_1 + 0x2c) + 0x34) \u003d\u003d 0)) {\r\n        uStack_8 \u003d 0xffffffff;\r\n        func_0x1224e2a2();\r\n        uVar3 \u003d 0;\r\n        goto LAB_1216dc46;\r\n      }\r\n      if (*(int *)(*(int *)(param_1 + 0x2c) + 0x34) !\u003d 0) {\r\n        (**(code **)(*(int *)(param_1 + 0x2c) + 0x34))(param_1);\r\n      }\r\n      iVar6 \u003d func_0x121bfd1d();\r\n      if ((iVar6 !\u003d 0) \u0026\u0026 (iVar6 \u003d func_0x120398aa(*(undefined4 *)(param_2 + 0x2d50)), iVar6 !\u003d 0))\r\n      {\r\n        for (iStack_1c \u003d 0; iStack_1c \u003c 0x12; iStack_1c \u003d iStack_1c + 1) {\r\n          iVar6 \u003d func_0x1224e984(*(undefined4 *)\r\n                                   (*(int *)(param_2 + 0x2cf4) + 0xc + iStack_1c * 0x14),\r\n                                  *(undefined4 *)(*(int *)(param_1 + 0x2c) + 0xc));\r\n          if (iVar6 \u003d\u003d 0) {\r\n            **(int **)(param_1 + 0xc) \u003d\r\n                 (**(uint **)(param_1 + 0xc) \u0026 0xff80) +\r\n                 *(int *)(*(int *)(param_2 + 0x2cf4) + 4 + iStack_1c * 0x14);\r\n            break;\r\n          }\r\n        }\r\n        bVar7 \u003d iStack_1c \u003d\u003d 0x12;\r\n        if (*(int *)(*(int *)(param_1 + 0x2c) + 0xe0) \u003d\u003d 0) {\r\n          if (*(char *)(*(int *)(param_1 + 0x2c) + 0xaa) !\u003d \u0027\\x04\u0027) {\r\n            puVar4 \u003d (uint *)func_0x1224e296(0x10);\r\n            for (iStack_1c \u003d 0; iStack_1c \u003c *(char *)(*(int *)(param_1 + 0x2c) + 0xaa);\r\n                iStack_1c \u003d iStack_1c + 1) {\r\n              puVar4[iStack_1c] \u003d *(uint *)(*(int *)(param_1 + 0xc) + iStack_1c * 4);\r\n            }\r\n            func_0x1224e272(*(undefined4 *)(param_1 + 0xc));\r\n            for (; iStack_1c \u003c 4; iStack_1c \u003d iStack_1c + 1) {\r\n              puVar4[iStack_1c] \u003d 0x100;\r\n              *puVar4 \u003d *puVar4 | 0x400 \u003e\u003e ((char)iStack_1c - 1U \u0026 0x1f);\r\n            }\r\n            *(uint **)(param_1 + 0xc) \u003d puVar4;\r\n            *(undefined1 *)(param_1 + 0x34) \u003d 4;\r\n          }\r\n          iStack_1c \u003d *(int *)(*(int *)(param_1 + 0x2c) + 0xa0);\r\n          bVar1 \u003d false;\r\n          if (bVar7) {\r\n            do {\r\n              iStack_1c \u003d iStack_1c + 1;\r\n              if (_DAT_122a6b84 \u003c\u003d iStack_1c) goto code_r0x1216db53;\r\n              iVar6 \u003d *(int *)(_DAT_122c1f9c + iStack_1c * 4);\r\n              iVar5 \u003d func_0x1224e984(*(undefined4 *)(*(int *)(param_1 + 0x2c) + 0xc),\r\n                                      *(undefined4 *)(iVar6 + 0xc));\r\n              if (iVar5 !\u003d 0) goto code_r0x1216db53;\r\n            } while ((*(uint *)(*(int *)(param_2 + 0x2d50) + 0x68) \u0026 *(uint *)(iVar6 + 0xd8)) \u003d\u003d 0\r\n                     \u0026\u0026 (*(uint *)(*(int *)(param_2 + 0x2d50) + 0x6c) \u0026 *(uint *)(iVar6 + 0xdc)) \u003d\u003d\r\n                        0);\r\n            *(int *)(param_1 + 0x2c) \u003d iVar6;\r\n            *(undefined4 *)(*(int *)(param_1 + 0x2c) + 0x13c) \u003d 1;\r\n            func_0x1224e272(*(undefined4 *)(param_1 + 0xc));\r\n            uVar2 \u003d func_0x1203994e(*(undefined4 *)(param_2 + 0x2d50));\r\n            *(undefined1 *)(param_1 + 0x34) \u003d uVar2;\r\n            uVar3 \u003d func_0x1224e296((int)*(char *)(param_1 + 0x34) \u003c\u003c 2);\r\n            *(undefined4 *)(param_1 + 0xc) \u003d uVar3;\r\n            (**(code **)(*(int *)(param_1 + 0x2c) + 0x34))(param_1);\r\n            bVar1 \u003d true;\r\n          }\r\ncode_r0x1216db53:\r\n          if ((bVar7) \u0026\u0026 (!bVar1)) {\r\n            uStack_8 \u003d 0xffffffff;\r\n            func_0x1224e2a2();\r\n            uVar3 \u003d 0x22db;\r\n            goto LAB_1216dc46;\r\n          }\r\n        }\r\n      }\r\n      break;\r\n    case 2:\r\n      if (*(int *)(*(int *)(param_1 + 0x2c) + 0x38) !\u003d 0) {\r\n        (**(code **)(*(int *)(param_1 + 0x2c) + 0x38))(param_1);\r\n      }\r\n      break;\r\n    case 4:\r\n    case 8:\r\n    case 0x10:\r\n    case 0x20:\r\n      if (*(int *)(param_1 + 0xc) !\u003d 0) {\r\n        func_0x1224e272(*(undefined4 *)(param_1 + 0xc));\r\n      }\r\n      iVar6 \u003d func_0x1224e984(*(undefined4 *)(param_1 + 0x38),0x122a3974);\r\n      if ((iVar6 \u003d\u003d 0) \u0026\u0026 (*(int *)(param_2 + 0x2c0) \u003d\u003d 0)) {\r\n        *(undefined1 *)(param_1 + 0x34) \u003d 0;\r\n        uStack_8 \u003d 0xffffffff;\r\n        func_0x1224e2a2();\r\n        uVar3 \u003d 0;\r\n        goto LAB_1216dc46;\r\n      }\r\n      if (*(int *)(*(int *)(param_1 + 0x2c) + 0x3c) !\u003d 0) {\r\n        (**(code **)(*(int *)(param_1 + 0x2c) + 0x3c))(param_1);\r\n      }\r\n    }\r\n    uStack_8 \u003d 0xffffffff;\r\n    func_0x1224e2a2();\r\n  }\r\n  uVar3 \u003d 0;\r\nLAB_1216dc46:\r\n  *unaff_FS_OFFSET \u003d uStack_10;\r\n  return uVar3;\r\n}\r\n\r\n"
+    }
+  ]
+}

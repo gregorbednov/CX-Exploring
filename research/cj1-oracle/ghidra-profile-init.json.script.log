@@ -1,0 +1,2 @@
+2026-11-14 14:48:11 INFO  ExportCJ1Functions.java> Exported ?FindPLCAndInitialise@PLC_KBase@@AAE_NABVCString@@0@Z at 121ba4b2  
+2026-11-14 14:48:11 INFO  ExportCJ1Functions.java> Exported ?N1WriteToArchive@PLC_KBase@@QAEXAAVCArchive@@PAHH@Z at 121c632d  

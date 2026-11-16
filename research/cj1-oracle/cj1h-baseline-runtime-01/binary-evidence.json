@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "method": "Copy of compiler temp file identified by compile-enter output path; compile-leave result 1",
+  "file": "compiler-output.bin",
+  "byteLength": 4592,
+  "sha256": "8a88c6e726542537787cea1419ccc42a1d203a37efb2304218c2a4e1687ce4f3",
+  "observedPath": "C:\\Users\\Greg\\AppData\\Local\\Temp\\BINEBF3.tmp",
+  "repeatFile": "C:\\Users\\Greg\\AppData\\Local\\Temp\\BIN4593.tmp",
+  "repeatSHA256": "8a88c6e726542537787cea1419ccc42a1d203a37efb2304218c2a4e1687ce4f3",
+  "sourceSHA256": "1fe7d850676d7d0fe19510ceb58c7fe9ab2afd9bee1510f22a5bb8047abbd677",
+  "runtimeSelector": 8,
+  "runtimeFamilyMaskLow": 524288,
+  "format": "N1",
+  "hardwareQualified": false
+}

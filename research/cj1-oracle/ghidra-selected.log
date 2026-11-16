@@ -1,0 +1,129 @@
+2026-11-14 10:27:33 INFO  (LoggingInitialization) Using log config file: jar:file:/C:/Users/Greg/AppData/Roaming/craft-anything/engines/ghidra/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-14 10:27:33 INFO  (LoggingInitialization) Using log file: E:\cx-proger\research\cj1-oracle\ghidra-selected.log  
+2026-11-14 10:27:33 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-14 10:27:33 INFO  (Preferences) Loading user preferences: C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences  
+2026-11-14 10:27:33 INFO  (ClassSearcher) Searching for classes...  
+2026-11-14 10:27:35 INFO  (ClassSearcher) Class search complete (1479 ms)  
+2026-11-14 10:27:35 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-14 10:27:35 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-14 10:27:35 INFO  (SecureRandomFactory) Random Number Generator initialization complete: SHA1PRNG  
+2026-11-14 10:27:35 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-14 10:27:36 INFO  (AnalyzeHeadless) Headless startup complete (5222 ms)  
+2026-11-14 10:27:36 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-14 10:27:37 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    E:\cx-proger\nautilus\tools\omron-research\ghidra
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts  
+2026-11-14 10:27:37 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-14 10:27:37 INFO  (HeadlessAnalyzer) Creating project: E:\cx-proger\research\ghidra\cj1-selected  
+2026-11-14 10:27:37 INFO  (DefaultProject) Creating project: E:\cx-proger\research\ghidra\cj1-selected  
+2026-11-14 10:27:37 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-14 10:27:37 INFO  (HeadlessAnalyzer)      project: E:\cx-proger\research\ghidra\cj1-selected  
+2026-11-14 10:27:37 INFO  (HeadlessAnalyzer) IMPORTING: file:///E:/cx-proger/.cache/ghidra/CX-Pdata.dll  
+2026-11-14 10:27:40 INFO  (ProgramLoader) Using Loader: Portable Executable (PE)  
+2026-11-14 10:27:40 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:32:default:windows  
+2026-11-14 10:27:40 INFO  (ProgramLoader) Using Library Search Path: [., C:\Windows\SysWOW64, C:\Users\Greg\AppData\Roaming\craft-anything\engines\jdk\jdk-21.0.12.1+1\bin, C:\Windows\Sun\Java\bin, C:\Windows\system32, C:\Windows, C:\Users\Greg\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\powershell, C:\Users\Greg\.codex\tmp\arg0-windows\codex-arg06sMPjy, C:\Users\Greg\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\libheif\libheif\bin, C:\Users\Greg\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\jxrlib\jxrlib\bin, C:\Users\Greg\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\poppler\Library\bin, C:\Users\Greg\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\override, C:\Windows\System32\Wbem, C:\Windows\System32\WindowsPowerShell\v1.0\, C:\Windows\System32\OpenSSH\, C:\Users\Greg\AppData\Local\Microsoft\WindowsApps, C:\Users\Greg\.cache\codex-runtimes\codex-primary-runtime\dependencies\bin\fallback, C:\Users\Greg\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\bin, C:\Users\Greg\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd, C:\Users\Greg\AppData\Local\OpenAI\Codex\bin\44c9056388da383f, C:\Users\Greg\AppData\Local\OpenAI\Codex\bin\c38161ad8494f88c]  
+2026-11-14 10:27:45 WARN  (ExportDataDirectory) Invalid or missing function at 4d512d94  
+2026-11-14 10:27:47 INFO  (TLSDirectory) TLS callbacks at 1001692c  
+2026-11-14 10:27:47 WARN  (ExportDataDirectory) Invalid or missing function at 100f26a0  
+2026-11-14 10:27:48 DEBUG (LibraryLookupTable) got exception looking for .exports file (or parsing, etc.)  
+2026-11-14 10:27:48 INFO  (TLSDirectory) TLS callbacks at 10101ef0  
+2026-11-14 10:27:48 INFO  (TLSDirectory) TLS callbacks at 1000701c  
+2026-11-14 10:27:48 WARN  (ExportDataDirectory) Invalid or missing function at 10085ac8  
+2026-11-14 10:27:49 WARN  (ExportDataDirectory) Invalid or missing function at 69e9a758  
+2026-11-14 10:27:49 DEBUG (WEVTResourceDataType) Error processing Provider Element.  
+2026-11-14 10:27:49 INFO  (ProgramLoader) Additional info:
+Loading file:///E:/cx-proger/.cache/ghidra/CX-Pdata.dll?MD5=3d25bc4b3dbef27a068980cf4485a541...
+------------------------------------------------
+
+Searching 20 paths for library ADVAPI32.DLL...
+Loading file:///C:/Windows/SysWOW64/advapi32.dll?MD5=2fac23f01252faa755f161cf69b72054...
+Using existing exports file: C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\advapi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 20 paths for library GDI32.DLL...
+Loading file:///C:/Windows/SysWOW64/gdi32.dll?MD5=3e22ec8cc7ea2a07b018021ed9e7369c...
+Using existing exports file: C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\gdi32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 20 paths for library KERNEL32.DLL...
+Loading file:///C:/Windows/SysWOW64/kernel32.dll?MD5=6c129c2e91f4052705a0d9447248d4ca...
+Using existing exports file: C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\kernel32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 20 paths for library MFC42.DLL...
+Loading file:///C:/Windows/SysWOW64/mfc42.dll?MD5=37ffd231ce2ecb0192f1306408f90de6...
+Using existing exports file: C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\data\symbols\win32\mfc42.exports
+WARNING: Existing exports file may not be an exact match.
+Library not saved to project.
+------------------------------------------------
+
+Searching 20 paths for library MSVCRT.DLL...
+Loading file:///C:/Windows/SysWOW64/msvcrt.dll?MD5=0daa0d9dc786f95c8dc2ccc0221b2863...
+Using existing exports file: C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\msvcrt.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 20 paths for library OLEAUT32.DLL...
+Loading file:///C:/Windows/SysWOW64/oleaut32.dll?MD5=b8f07db92edf94608e0514f9139f60e9...
+Using existing exports file: C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\oleaut32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 20 paths for library USER32.DLL...
+Loading file:///C:/Windows/SysWOW64/user32.dll?MD5=ca6f790ec4e46f728fd3d0bda863cee0...
+[user32.dll]: failed to create WEVTResource at 69eafa70: Failed to resolve data length for WEVTResource
+Using existing exports file: C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\user32.exports
+Library not saved to project.
+------------------------------------------------
+
+Applying C:\Users\Greg\AppData\Roaming\craft-anything\engines\ghidra\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\data\symbols\win32\mfc42.exports
+Applying C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\msvcrt.exports
+Applying C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\kernel32.exports
+Applying C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\user32.exports
+Applying C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\gdi32.exports
+Applying C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\advapi32.exports
+Applying C:\Users\Greg\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\symbols\win32\oleaut32.exports
+Linking the External Programs of 'CX-Pdata.dll' to imported libraries...
+  [MFC42.DLL] -> not found in project
+  [MSVCRT.DLL] -> not found in project
+  [KERNEL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [GDI32.DLL] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+  [OLEAUT32.DLL] -> not found in project
+------------------------------------------------
+
+  
+2026-11-14 10:27:49 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-14 10:27:50 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportCJ1Functions.java 'E:\cx-proger\research\cj1-oracle\ghidra-compile.json' '1216b407' '1216b432' '121e3eef'   
+2026-11-14 10:27:53 INFO  (HeadlessAnalyzer) SCRIPT: E:\cx-proger\nautilus\tools\omron-research\ghidra\ExportCJ1Functions.java  
+2026-11-14 10:27:54 INFO  (GhidraScript) ExportCJ1Functions.java> Exported ?Compile@InstructionInst@@QAEHPAVCStringArray@@@Z at 1216b407  
+2026-11-14 10:27:55 INFO  (GhidraScript) ExportCJ1Functions.java> Exported ?Compile@InstructionInst@@QAEHPAVCStringArray@@HPAVCStringList@@1HHHW4nDATA_TYPE@OMRONCXPKBASECOMPLib@@HW4ePROG_TYPE@5@@Z at 1216b432  
+2026-11-14 10:28:01 INFO  (GhidraScript) ExportCJ1Functions.java> Exported ?Compile@PLC_Program@@QAEHPAVPLC_KBase@@_N@Z at 121e3eef  
+2026-11-14 10:28:02 INFO  (LocalFileSystem) /CX-Pdata.dll: file created (Greg)  
+2026-11-14 10:28:02 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /CX-Pdata.dll (cj1-selected:/CX-Pdata.dll)  
+2026-11-14 10:28:02 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  

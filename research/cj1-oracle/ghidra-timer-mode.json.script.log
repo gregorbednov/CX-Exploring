@@ -1,0 +1,4 @@
+2026-11-14 17:24:19 INFO  ExportCJ1Functions.java> Exported ?SetTimerCounterModeBcd@PLC_KBase@@QAEXXZ at 121cf6b3  
+2026-11-14 17:24:19 INFO  ExportCJ1Functions.java> Exported ?SetTimerCounterModeHex@PLC_KBase@@QAEXXZ at 121cf6cb  
+2026-11-14 17:24:19 INFO  ExportCJ1Functions.java> Exported ?IsTimerCounterModeBcd@PLC_KBase@@QAEHXZ at 120125e0  
+2026-11-14 17:24:19 INFO  ExportCJ1Functions.java> Exported ?IsTimerCounterModeBin@PLC_KBase@@QAEHXZ at 12012600  

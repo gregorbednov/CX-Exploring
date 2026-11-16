@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "format": "cxp-fb-call-plan",
+  "sourceSHA256": "b819ef1bbc3e7179dccb021b382410b807e164d4fd5c1c07ac14e356ff4dcef0",
+  "typeCodesQualified": false,
+  "declarationTypesIdentified": true,
+  "compiled": false,
+  "hardwareQualified": false,
+  "plan": {
+    "program": "Resource[0].Programs.Program[0]",
+    "rung": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[4]",
+    "instance": "BLINK_L1",
+    "instanceNumber": 0,
+    "definition": "BLINK",
+    "definitionPath": "Resource[0].FunctionBlocks.FunctionBlockWrapper[0].FunctionBlock",
+    "definitionTaskID": 1024,
+    "version": "22.02.2020 15:11:13",
+    "enable": {
+      "source": "ON",
+      "operand": "W1.00",
+      "line": 788,
+      "symbol": {
+        "name": "ON",
+        "address": "W1.00",
+        "dataType": "BOOL",
+        "scope": "Resource[0]",
+        "line": 471
+      }
+    },
+    "inputs": [
+      {
+        "declaration": {
+          "name": "PV",
+          "usageCode": 1,
+          "typeCode": 1,
+          "typeName": "INT",
+          "remainingColumns": [
+            "",
+            "0",
+            "0",
+            "0"
+          ],
+          "comment": "",
+          "line": 553
+        },
+        "value": {
+          "source": "#100",
+          "operand": "#100",
+          "line": 798
+        },
+        "row": 2
+      },
+      {
+        "declaration": {
+          "name": "PN",
+          "usageCode": 1,
+          "typeCode": 1,
+          "typeName": "INT",
+          "remainingColumns": [
+            "",
+            "0",
+            "0",
+            "0"
+          ],
+          "comment": "",
+          "line": 554
+        },
+        "value": {
+          "source": "#100",
+          "operand": "#100",
+          "line": 794
+        },
+        "row": 3
+      },
+      {
+        "declaration": {
+          "name": "IN",
+          "usageCode": 1,
+          "typeCode": 0,
+          "typeName": "BOOL",
+          "remainingColumns": [
+            "",
+            "0",
+            "FALSE",
+            "0"
+          ],
+          "comment": "",
+          "line": 555
+        },
+        "value": {
+          "source": "L1_out_powerON",
+          "operand": "4.14",
+          "line": 792,
+          "symbol": {
+            "name": "L1_out_powerON",
+            "address": "4.14",
+            "dataType": "BOOL",
+            "scope": "Resource[0].Programs.Program[0]",
+            "line": 680
+          }
+        },
+        "row": 4
+      }
+    ],
+    "outputs": [
+      {
+        "declaration": {
+          "name": "OUT",
+          "usageCode": 2,
+          "typeCode": 0,
+          "typeName": "BOOL",
+          "remainingColumns": [
+            "",
+            "0",
+            "FALSE",
+            "0"
+          ],
+          "comment": "",
+          "line": 556
+        },
+        "value": {
+          "source": "BLINK_1_OUT",
+          "operand": "W1.01",
+          "line": 796,
+          "symbol": {
+            "name": "BLINK_1_OUT",
+            "address": "W1.01",
+            "dataType": "BOOL",
+            "scope": "Resource[0].Programs.Program[0]",
+            "line": 667
+          }
+        },
+        "row": 2
+      }
+    ],
+    "variables": [
+      {
+        "name": "TIMER_1",
+        "usageCode": 0,
+        "typeCode": 13,
+        "typeName": "TIMER",
+        "remainingColumns": [
+          "",
+          "0",
+          "",
+          "0"
+        ],
+        "comment": "",
+        "line": 550
+      },
+      {
+        "name": "TIMER_2",
+        "usageCode": 0,
+        "typeCode": 13,
+        "typeName": "TIMER",
+        "remainingColumns": [
+          "",
+          "0",
+          "",
+          "0"
+        ],
+        "comment": "",
+        "line": 551
+      },
+      {
+        "name": "ON",
+        "usageCode": 0,
+        "typeCode": 0,
+        "typeName": "BOOL",
+        "remainingColumns": [
+          "",
+          "0",
+          "FALSE",
+          "0"
+        ],
+        "comment": "",
+        "line": 552
+      },
+      {
+        "name": "PV",
+        "usageCode": 1,
+        "typeCode": 1,
+        "typeName": "INT",
+        "remainingColumns": [
+          "",
+          "0",
+          "0",
+          "0"
+        ],
+        "comment": "",
+        "line": 553
+      },
+      {
+        "name": "PN",
+        "usageCode": 1,
+        "typeCode": 1,
+        "typeName": "INT",
+        "remainingColumns": [
+          "",
+          "0",
+          "0",
+          "0"
+        ],
+        "comment": "",
+        "line": 554
+      },
+      {
+        "name": "IN",
+        "usageCode": 1,
+        "typeCode": 0,
+        "typeName": "BOOL",
+        "remainingColumns": [
+          "",
+          "0",
+          "FALSE",
+          "0"
+        ],
+        "comment": "",
+        "line": 555
+      },
+      {
+        "name": "OUT",
+        "usageCode": 2,
+        "typeCode": 0,
+        "typeName": "BOOL",
+        "remainingColumns": [
+          "",
+          "0",
+          "FALSE",
+          "0"
+        ],
+        "comment": "",
+        "line": 556
+      }
+    ]
+  }
+}

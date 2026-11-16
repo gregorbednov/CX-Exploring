@@ -1,0 +1,4 @@
+2026-11-15 13:36:28 INFO  ExportCJ1Functions.java> Exported ?Decompile@PLC_Program@@QAEXPAVPLC_KBase@@PAHH@Z at 121e8b11  
+2026-11-15 13:36:28 INFO  ExportCJ1Functions.java> Exported ?Decompile@PLC_Program@@QAEXPAVPLC_KBase@@PBD@Z at 121e8bd0  
+2026-11-15 13:36:28 INFO  ExportCJ1Functions.java> Exported ?GetBinaryText@InstructionInst@@QAEXAAVCString@@@Z at 1216f154  
+2026-11-15 13:36:28 INFO  ExportCJ1Functions.java> Exported ?SetProgramType@PLC_Program@@QAEXW4ePROG_TYPE@OMRONCXPKBASECOMPLib@@@Z at 121d6216  

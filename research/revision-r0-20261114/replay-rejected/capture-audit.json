@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "complete": false,
+  "eventsSHA256": "cb702ba6bf3e8098033cc5ec5673bc4ffe2eadf37880bb1c72a798fa9c0a5422",
+  "eventCount": 1125,
+  "compilations": [
+    {
+      "sequence": 316,
+      "thread": 3528,
+      "profile": {
+        "descriptor": "0x122c7dc8",
+        "selector": 8,
+        "familyMaskLow": 1024,
+        "familyMaskHigh": 0
+      },
+      "observedCPU": "CJ1M CPU21",
+      "result": 1,
+      "fileSHA256": "8a88c6e726542537787cea1419ccc42a1d203a37efb2304218c2a4e1687ce4f3",
+      "correlation": "thread-order"
+    }
+  ],
+  "problems": [
+    "injector stderr is not empty"
+  ],
+  "sourceIdentityInCompilerVerified": false,
+  "hardwareQualified": false
+}

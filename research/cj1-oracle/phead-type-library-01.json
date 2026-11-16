@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "method": "oleaut32-LoadTypeLibEx-REGKIND_NONE",
+  "sourceSHA256": "463eb4402bb6fa00453a5d7a745d77ced6be454d77aa2a683eb67de7e38ba71c",
+  "sourceName": "PHeadDoc.dll",
+  "pointerBytes": 8,
+  "vendorObjectCreated": false,
+  "typeNames": [
+    "_ICXP_POUHeadDocEvents2:TKIND_DISPATCH",
+    "PH_CHANGE:TKIND_ENUM",
+    "CXP_POUHeadDoc2:TKIND_COCLASS",
+    "ICXP_POUHeadDoc2:TKIND_DISPATCH",
+    "PH_USAGE_VAR:TKIND_ENUM",
+    "PH_SORT_FIELD:TKIND_ENUM",
+    "PH_SORT_DIRECTION:TKIND_ENUM",
+    "PH_TYPE:TKIND_ENUM",
+    "PH_BASE:TKIND_ENUM",
+    "PH_SEARCH_FIELD:TKIND_ENUM",
+    "PH_TRIGGER:TKIND_ENUM"
+  ],
+  "functions": [
+    "_ICXP_POUHeadDocEvents2.ShowEditDlg(bstr:8,nType:3):25",
+    "_ICXP_POUHeadDocEvents2.ShowFindDlg():25",
+    "_ICXP_POUHeadDocEvents2.ShowReplaceDlg():25",
+    "_ICXP_POUHeadDocEvents2.UpdateView():25",
+    "_ICXP_POUHeadDocEvents2.SelectAllRows():25",
+    "_ICXP_POUHeadDocEvents2.NotifyChange(bstrName:8,enChange:29):25",
+    "_ICXP_POUHeadDocEvents2.ShowSelectedVar(nUsage:3,nIndex:3):25",
+    "_ICXP_POUHeadDocEvents2.UndoRedoNotify(enumUsage:3,bstrName:8,enumType:3,nTypeArraySize:3,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3,bstrFBDefinition:8):25",
+    "_ICXP_POUHeadDocEvents2.IsVariableReferenced(bstrName:8):3",
+    "_ICXP_POUHeadDocEvents2.GetOnlineBOOLMemorySize(nFBMemoryNum:3):3",
+    "_ICXP_POUHeadDocEvents2.GetOnlineOTHERMemorySize(nFBMemoryNum:3):3",
+    "_ICXP_POUHeadDocEvents2.CursorChangeNotify(bstrVarName:8,bReportCross:3):24",
+    "_ICXP_POUHeadDocEvents2.UndoRedoNotify2(enumUsage:3,bstrName:8,enumType:3,bstrArrayDimensions:8,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3,bstrFBDefinition:8):25",
+    "ICXP_POUHeadDoc2.QueryInterface(riid:26,ppvObj:26):24",
+    "ICXP_POUHeadDoc2.AddRef():19",
+    "ICXP_POUHeadDoc2.Release():19",
+    "ICXP_POUHeadDoc2.GetTypeInfoCount(pctinfo:26):24",
+    "ICXP_POUHeadDoc2.GetTypeInfo(itinfo:23,lcid:19,pptinfo:26):24",
+    "ICXP_POUHeadDoc2.GetIDsOfNames(riid:26,rgszNames:26,cNames:23,lcid:19,rgdispid:26):24",
+    "ICXP_POUHeadDoc2.Invoke(dispidMember:3,riid:26,lcid:19,wFlags:18,pdispparams:26,pvarResult:26,pexcepinfo:26,puArgErr:26):24",
+    "ICXP_POUHeadDoc2.DeleteAll():24",
+    "ICXP_POUHeadDoc2.Delete(enumUsage:29,nIndex:3):24",
+    "ICXP_POUHeadDoc2.Sort(enUsage:29,enSortField:29,enDirection:29):24",
+    "ICXP_POUHeadDoc2.CheckValidName(bstrName:8,pbstrErrorMessage:26):3",
+    "ICXP_POUHeadDoc2.GetVarComment(bstrName:8,pbstrComment:26):3",
+    "ICXP_POUHeadDoc2.GetNearMatch(bstrNameIn:8,pbstrNameOut:26,pnIndex:26,penumUsage:26):3",
+    "ICXP_POUHeadDoc2.EnterVar(bstrName:8,enTyp:29):3",
+    "ICXP_POUHeadDoc2.GetAddressOffset(bstrName:26,pbstrOffset:26):3",
+    "ICXP_POUHeadDoc2.GetMemorySize(enumBase:29):3",
+    "ICXP_POUHeadDoc2.AddVariable(enumUsage:29,bstrName:8,enumType:29,nTypeArraySize:3,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3,bPredefined:3):24",
+    "ICXP_POUHeadDoc2.InsertVariable(enumUsage:29,nIndex:3,bstrName:8,enumType:29,nArrayTypeSize:3,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3,bPredefined:3):24",
+    "ICXP_POUHeadDoc2.GetVariable(enumUsage:29,nIndex:3,pbstrName:26,penumType:26,pnTypeArraySize:26,pbstrAtAddress:26,pbstrInitial:26,pbstrComment:26,pbRetained:26,pbPredefined:26):3",
+    "ICXP_POUHeadDoc2.ReplaceVariable(enumUsage:29,nIndex:3,bstrName:8,enumType:29,nArrayTypeSize:3,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3):24",
+    "ICXP_POUHeadDoc2.GetNumberVars(nUsage:29):3",
+    "ICXP_POUHeadDoc2.SetKBase(pView:13):24",
+    "ICXP_POUHeadDoc2.ShowFindDlg():24",
+    "ICXP_POUHeadDoc2.ShowReplaceDlg():24",
+    "ICXP_POUHeadDoc2.FindName(bstrName:8,nIndex:26,enumUsage:26,bMatchCase:3):3",
+    "ICXP_POUHeadDoc2.GetItem(nIndex:3,pbstrName:26,pnUsage:26,penumType:26,pnTypeArraySize:26,pbstrAtAddress:26,pbstrInitial:26,pbstrComment:26,bRetained:26,pbPredefined:26):3",
+    "ICXP_POUHeadDoc2.GetItemCount():3",
+    "ICXP_POUHeadDoc2.GetVariableName(nIndex:3,pbstrName:26):3",
+    "ICXP_POUHeadDoc2.GetVariableCount():3",
+    "ICXP_POUHeadDoc2.GetTypeString(enType:29,pbstrTypeString:26):24",
+    "ICXP_POUHeadDoc2.SetVariableTag(nIndex:3,enUsage:29,bSet:3):24",
+    "ICXP_POUHeadDoc2.DeleteVariablesWithTagSet():24",
+    "ICXP_POUHeadDoc2.ResetAllVariableTags():24",
+    "ICXP_POUHeadDoc2.GetVariableTag(nIndex:3,enUsage:29,bTag:26):3",
+    "ICXP_POUHeadDoc2.FindTextInField(bReplace:3,enSearchField:29,bstrTxtIn:8,bMatchCase:3,bMatchExact:3,bIncludeBool:3):3",
+    "ICXP_POUHeadDoc2.MaxNumberVarExceeded(lNumber:3,enUsage:29,pbstrErrorMessage:26):3",
+    "ICXP_POUHeadDoc2.GetVarParamString(bstrName:8,pbstrParams:26):3",
+    "ICXP_POUHeadDoc2.AddVarParamString(bstrParam:8):24",
+    "ICXP_POUHeadDoc2.ShowEditDlg(bstrName:8,nType:3):24",
+    "ICXP_POUHeadDoc2.UpdateView():24",
+    "ICXP_POUHeadDoc2.FindNameInExternals(bstrName:8):3",
+    "ICXP_POUHeadDoc2.ValidateMemoryAddress(bReadMemory:3,enumDataType:29,lArraySize:3,pbstrAddress:26):3",
+    "ICXP_POUHeadDoc2.SelectAllRows():24",
+    "ICXP_POUHeadDoc2.GetFindInTxtPositions(nIndex:3,enUsage:29,nPositionDataIndex:3):3",
+    "ICXP_POUHeadDoc2.GetFindInTxtCount(nIndex:3,enUsage:29):3",
+    "ICXP_POUHeadDoc2.GetDeletedVarCount():3",
+    "ICXP_POUHeadDoc2.GetDeletedVar(nListIndex:3,nIndex:26,enUsage:26,pbstrName:26,penumType:26,pnTypeArraySize:26,pbstrAtAddress:26,pbstrInitial:26,pbstrComment:26,pbRetained:26,penTrigger:26,pbstrFBDefinition:26,pnFBDefinitionIndex:26,nMultiple:26,pnStringSize:26):24",
+    "ICXP_POUHeadDoc2.ClearDeletedVar():24",
+    "ICXP_POUHeadDoc2.GetTypeSize(enType:29,nNumberBits:26,nNumberWords:26):24",
+    "ICXP_POUHeadDoc2.GetVariableSize(bstrName:8,nSize:26):3",
+    "ICXP_POUHeadDoc2.GetMemoryRanges(bReadMemory:3,enumDataType:29,lArraySize:3):8",
+    "ICXP_POUHeadDoc2.SetKeywords(bstrKeywords:8):24",
+    "ICXP_POUHeadDoc2.IsKeyword(bstrName:8):3",
+    "ICXP_POUHeadDoc2.HighlightVariable(enUsage:29,nIndex:3):24",
+    "ICXP_POUHeadDoc2.GetInstanceID():8",
+    "ICXP_POUHeadDoc2.SetInstanceID(bstrID:8):24",
+    "ICXP_POUHeadDoc2.GetClipboardFormat(wFormat:26):24",
+    "ICXP_POUHeadDoc2.IsPredefined(bstrName:8,bstrErrorMsg:26):3",
+    "ICXP_POUHeadDoc2.GetID():3",
+    "ICXP_POUHeadDoc2.MoveVariable(nIndex:3,enDeleteUsage:29,enumUsage:29,bstrName:8,enumType:29,nTypeArraySize:3,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3,enTrigger:29,bstrFBDefinition:8,nStringSize:3):24",
+    "ICXP_POUHeadDoc2.UpdateUndoRedoSort(bNewData:3,enUsage:29):24",
+    "ICXP_POUHeadDoc2.UndoRedoSort(bRedo:3,enUsage:29):24",
+    "ICXP_POUHeadDoc2.IsFunctionBlock(nIndex:3):3",
+    "ICXP_POUHeadDoc2.GetFunctionBlockDefinitionsCount():3",
+    "ICXP_POUHeadDoc2.GetFunctionBlockDefinition(nDefinitionIndex:3,pbstrDefinition:26):3",
+    "ICXP_POUHeadDoc2.GetItem2(nIndex:3,pbstrName:26,pnUsage:26,penumType:26,pnTypeArraySize:26,pbstrAtAddress:26,pbstrInitial:26,pbstrComment:26,bRetained:26,pbPredefined:26,penTrigger:26,pbstrFBDefinition:26,pnStringSize:26):3",
+    "ICXP_POUHeadDoc2.AddItem(enUsage:29,bstrName:8,enumType:29,nTypeArraySize:3,bstrAtAddress:8,bstrInitial:8,pbstrComment:8,bRetained:3,bPredefined:3,enTrigger:29,bstrFBDefinition:8,nStringSize:3):24",
+    "ICXP_POUHeadDoc2.LoadVersion1Externals():24",
+    "ICXP_POUHeadDoc2.SetTypeManager(pTypeManager:13):24",
+    "ICXP_POUHeadDoc2.GetDefinedFBCount():3",
+    "ICXP_POUHeadDoc2.GetDefinedFBName(nIndex:3,bstrName:26,bstrDefinitionName:26):3",
+    "ICXP_POUHeadDoc2.IsValidFunctionBlockDefinition(bstrDefinitionName:8):3",
+    "ICXP_POUHeadDoc2.AddVariable2(enumUsage:29,bstrName:8,enumType:29,nTypeArraySize:3,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3,bPredefined:3,enTrigger:29,bstrFBDefinition:8,nStringSize:3):24",
+    "ICXP_POUHeadDoc2.ReplaceVariable2(enumUsage:29,nIndex:3,bstrName:8,enumType:29,nArrayTypeSize:3,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3,enTrigger:29,bstrFBDefinition:8,nStringSize:3):24",
+    "ICXP_POUHeadDoc2.GetVariable2(enumUsage:29,nIndex:3,pbstrName:26,penumType:26,pnTypeArraySize:26,pbstrAtAddress:26,pbstrInitial:26,pbstrComment:26,pbRetained:26,pbPredefined:26,penTrigger:26,pbstrFBDefinition:26,pnStringSize:26):3",
+    "ICXP_POUHeadDoc2.InsertVariable2(enumUsage:29,nIndex:3,bstrName:8,enumType:29,nArrayTypeSize:3,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3,bPredefined:3,enTrigger:29,bstrFBDefinition:8,nStringSize:3):24",
+    "ICXP_POUHeadDoc2.ValidateName(bstrName:8,bExists:26,bstrError:26):3",
+    "ICXP_POUHeadDoc2.ValidateType(bstrName:8,enumType:29,bST:3,enumUsage:29,nTypeArraySize:22,bstrAtAddress:8,bstrInitial:8,bstrFunctionBlock:8,bRetained:3,nStringSize:3,bstrError:26):3",
+    "ICXP_POUHeadDoc2.ValidateArray(nTypeArraySize:3,enUsage:29,enumType:29,bstrError:26):3",
+    "ICXP_POUHeadDoc2.ValidateATAddress(bstrAtAddress:26,enUsage:29,enumType:29,nTypeArraySize:3,bstrError:26):3",
+    "ICXP_POUHeadDoc2.ValidateRetained(bRetained:3,enumUsage:29,bstrError:26):3",
+    "ICXP_POUHeadDoc2.ValidateInitialValue(bstrInitial:8,enType:29,bstrError:26):3",
+    "ICXP_POUHeadDoc2.ValidateInitialSyntax(bstrInitial:26,enType:29,bstrNonDecimalNumber:26,nBase:26,bNonDecimal:26,bstrError:26):3",
+    "ICXP_POUHeadDoc2.ValidateNonDecimalInitialValue(bstrNumber:8,enType:29,nBase:22,bstrErrorMsg:26):3",
+    "ICXP_POUHeadDoc2.ValidateTrigger(enTrigger:29,enUsage:29,enType:29,bstrErrorMsg:26):3",
+    "ICXP_POUHeadDoc2.ValidateNameNotADuplicate(bstrName:8,bstrErrorMsg:26):3",
+    "ICXP_POUHeadDoc2.SetDefinitionName(bstrName:8):24",
+    "ICXP_POUHeadDoc2.GetDefinitionName():8",
+    "ICXP_POUHeadDoc2.ReplaceDefinitionName(bstrNewName:8,bstrOldName:8):24",
+    "ICXP_POUHeadDoc2.IsVariableReferenced(bstrName:8):3",
+    "ICXP_POUHeadDoc2.GetOptionAutoControlIME(bAutoControlIME:26):24",
+    "ICXP_POUHeadDoc2.SetOptionAutoControlIME(bAutoControlIME:3):24",
+    "ICXP_POUHeadDoc2.CheckValidAsAddress(bstrName:8,bAutoControlIME:26):24",
+    "ICXP_POUHeadDoc2.IsUsedTypeStringOrVerInOut():3",
+    "ICXP_POUHeadDoc2.SetFBOnLineEditMode(bOnlineEditing:3):24",
+    "ICXP_POUHeadDoc2.IsFBOnlineEditing():3",
+    "ICXP_POUHeadDoc2.CanAddVariableForOnlineEdit(enumUsage:29,bstrName:8,enumType:29,nTypeArraySize:3,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3,bPredefined:3,enTrigger:29,bstrFBDefinition:8,nStringSize:3):3",
+    "ICXP_POUHeadDoc2.GetUsedBOOLAndWORDSize(bBase:29,nBOOLSize:26,nWORDSize:26):24",
+    "ICXP_POUHeadDoc2.MaxNumVarExceededForChangeUsage(lNumber:3,enUsage:29,enOrgUsage:29,pbstrErrorMessage:26):3",
+    "ICXP_POUHeadDoc2.MakeVarDiffText(enumUsage:29,nIndex:3,pDiffVariableText:26):24",
+    "ICXP_POUHeadDoc2.CursorChange(bstrVarName:8,bReportCross:3):24",
+    "ICXP_POUHeadDoc2.GetStructureDefinitionsCount():3",
+    "ICXP_POUHeadDoc2.GetStructureDefinition(nDefinitionIndex:3,pbstrDefinition:26):3",
+    "ICXP_POUHeadDoc2.GetTypeSupplier():13",
+    "ICXP_POUHeadDoc2.ValidateMemoryAddress2(bReadMemory:3,enumDataType:29,bstrArrayDimensions:8,pbstrAddress:26):3",
+    "ICXP_POUHeadDoc2.GetDeletedVar2(nListIndex:3,nIndex:26,enUsage:26,pbstrName:26,penumType:26,pbstrArrayDimensions:26,pbstrAtAddress:26,pbstrInitial:26,pbstrComment:26,pbRetained:26,penTrigger:26,pbstrFBDefinition:26,pnFBDefinitionIndex:26,nMultiple:26,pnStringSize:26):24",
+    "ICXP_POUHeadDoc2.GetMemoryRanges2(bReadMemory:3,enumDataType:29,bstrArrayDimensions:8):8",
+    "ICXP_POUHeadDoc2.MoveVariable2(nIndex:3,enDeleteUsage:29,enumUsage:29,bstrName:8,enumType:29,bstrArrayDimensions:8,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3,enTrigger:29,bstrFBDefinition:8,nStringSize:3):24",
+    "ICXP_POUHeadDoc2.GetItem3(nIndex:3,pbstrName:26,pnUsage:26,penumType:26,pbstrArrayDimensions:26,pbstrAtAddress:26,pbstrInitial:26,pbstrComment:26,bRetained:26,pbPredefined:26,penTrigger:26,pbstrFBDefinition:26,pnStringSize:26):3",
+    "ICXP_POUHeadDoc2.AddItem2(enUsage:29,bstrName:8,enumType:29,bstrArrayDimensions:8,bstrAtAddress:8,bstrInitial:8,pbstrComment:8,bRetained:3,bPredefined:3,enTrigger:29,bstrFBDefinition:8,nStringSize:3):24",
+    "ICXP_POUHeadDoc2.AddVariable3(enumUsage:29,bstrName:8,enumType:29,bstrArrayDimensions:8,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3,bPredefined:3,enTrigger:29,bstrFBDefinition:8,nStringSize:3):24",
+    "ICXP_POUHeadDoc2.ReplaceVariable3(enumUsage:29,nIndex:3,bstrName:8,enumType:29,bstrArrayDimensions:8,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3,enTrigger:29,bstrFBDefinition:8,nStringSize:3):24",
+    "ICXP_POUHeadDoc2.GetVariable3(enumUsage:29,nIndex:3,pbstrName:26,penumType:26,pbstrArrayDimensions:26,pbstrAtAddress:26,pbstrInitial:26,pbstrComment:26,pbRetained:26,pbPredefined:26,penTrigger:26,pbstrFBDefinition:26,pnStringSize:26):3",
+    "ICXP_POUHeadDoc2.InsertVariable3(enumUsage:29,nIndex:3,bstrName:8,enumType:29,bstrArrayDimensions:8,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3,bPredefined:3,enTrigger:29,bstrFBDefinition:8,nStringSize:3):24",
+    "ICXP_POUHeadDoc2.ValidateType2(bstrName:8,enumType:29,bST:3,enumUsage:29,bstrArrayDimensions:8,bstrAtAddress:8,bstrInitial:8,bstrFunctionBlock:8,bRetained:3,nStringSize:3,bstrError:26):3",
+    "ICXP_POUHeadDoc2.ValidateArray2(bstrArrayDimensions:8,enUsage:29,enumType:29,bstrError:26):3",
+    "ICXP_POUHeadDoc2.ValidateATAddress2(bstrAtAddress:26,enUsage:29,enumType:29,bstrArrayDimensions:8,bstrError:26):3",
+    "ICXP_POUHeadDoc2.CanAddVariableForOnlineEdit2(enumUsage:29,bstrName:8,enumType:29,bstrArrayDimensions:8,bstrAtAddress:8,bstrInitial:8,bstrComment:8,bRetained:3,bPredefined:3,enTrigger:29,bstrFBDefinition:8,nStringSize:3):3",
+    "ICXP_POUHeadDoc2.GetStructureMemorySize():3",
+    "ICXP_POUHeadDoc2.GetStructureMemberOffset(bstrName:8,pnOffset:26,pbIsBool:26):3",
+    "ICXP_POUHeadDoc2.GetOperandInfo(bstrPath:8,penumUsage:26,penumType:26,pbstrFBDefinition:26):3",
+    "ICXP_POUHeadDoc2.IsValidStructureDefinition(bstrDefinitionName:8):3",
+    "ICXP_POUHeadDoc2.UpdateStructureDefinition(bstrDefinitionName:8):24",
+    "ICXP_POUHeadDoc2.IsIncludeStructureDefinition(bstrDefinitionName:8):3",
+    "ICXP_POUHeadDoc2.GetStructureMemberNum(pnMemberNum:26):24",
+    "ICXP_POUHeadDoc2.GetStructureMemberInfo(Index:3,MemberName:26,pbstrType:26,pnTypeArraySize:26,pbstrFBDefinition:26,pbstrComment:26):24"
+  ],
+  "enums": [
+    {
+      "Name": "PH_CHANGE",
+      "Members": [
+        {
+          "Name": "PH_VAR_ADD",
+          "Value": 0
+        },
+        {
+          "Name": "PH_VAR_DELETE",
+          "Value": 1
+        },
+        {
+          "Name": "PH_VAR_MODIFY",
+          "Value": 2
+        },
+        {
+          "Name": "PH_VAR_DATATYPE",
+          "Value": 3
+        },
+        {
+          "Name": "PH_CHANGE_END",
+          "Value": 4
+        }
+      ]
+    },
+    {
+      "Name": "PH_USAGE_VAR",
+      "Members": [
+        {
+          "Name": "PH_INTERNAL",
+          "Value": 0
+        },
+        {
+          "Name": "PH_INPUT",
+          "Value": 1
+        },
+        {
+          "Name": "PH_OUTPUT",
+          "Value": 2
+        },
+        {
+          "Name": "PH_INPUT_OUTPUT",
+          "Value": 3
+        },
+        {
+          "Name": "PH_EXTERNAL",
+          "Value": 4
+        },
+        {
+          "Name": "PH_STRUCTURE_MEMBERS",
+          "Value": 5
+        },
+        {
+          "Name": "PH_USAGE_END",
+          "Value": 6
+        }
+      ]
+    },
+    {
+      "Name": "PH_SORT_FIELD",
+      "Members": [
+        {
+          "Name": "PH_SORT_NAME",
+          "Value": 0
+        },
+        {
+          "Name": "PH_SORT_TYPE",
+          "Value": 1
+        },
+        {
+          "Name": "PH_SORT_ATADDRESS",
+          "Value": 2
+        },
+        {
+          "Name": "PH_SORT_INIT",
+          "Value": 3
+        },
+        {
+          "Name": "PH_SORT_RETAINED",
+          "Value": 4
+        },
+        {
+          "Name": "PH_SORT_COMMENT",
+          "Value": 5
+        },
+        {
+          "Name": "PH_SORT_FIELD_END",
+          "Value": 6
+        }
+      ]
+    },
+    {
+      "Name": "PH_SORT_DIRECTION",
+      "Members": [
+        {
+          "Name": "PH_NO_SORT",
+          "Value": 0
+        },
+        {
+          "Name": "PH_SORT_UP",
+          "Value": 1
+        },
+        {
+          "Name": "PH_SORT_DOWN",
+          "Value": 2
+        },
+        {
+          "Name": "PH_SORT_END",
+          "Value": 3
+        }
+      ]
+    },
+    {
+      "Name": "PH_TYPE",
+      "Members": [
+        {
+          "Name": "PH_BOOL",
+          "Value": 0
+        },
+        {
+          "Name": "PH_INT",
+          "Value": 1
+        },
+        {
+          "Name": "PH_UINT",
+          "Value": 2
+        },
+        {
+          "Name": "PH_DINT",
+          "Value": 3
+        },
+        {
+          "Name": "PH_UDINT",
+          "Value": 4
+        },
+        {
+          "Name": "PH_LINT",
+          "Value": 5
+        },
+        {
+          "Name": "PH_ULINT",
+          "Value": 6
+        },
+        {
+          "Name": "PH_WORD",
+          "Value": 7
+        },
+        {
+          "Name": "PH_DWORD",
+          "Value": 8
+        },
+        {
+          "Name": "PH_LWORD",
+          "Value": 9
+        },
+        {
+          "Name": "PH_REAL",
+          "Value": 10
+        },
+        {
+          "Name": "PH_LREAL",
+          "Value": 11
+        },
+        {
+          "Name": "PH_COUNTER",
+          "Value": 12
+        },
+        {
+          "Name": "PH_TIMER",
+          "Value": 13
+        },
+        {
+          "Name": "PH_FUNCTION_BLOCK",
+          "Value": 14
+        },
+        {
+          "Name": "PH_STRING",
+          "Value": 15
+        },
+        {
+          "Name": "PH_STRUCTURE",
+          "Value": 16
+        },
+        {
+          "Name": "PH_TYPE_END",
+          "Value": 17
+        }
+      ]
+    },
+    {
+      "Name": "PH_BASE",
+      "Members": [
+        {
+          "Name": "PH_BR0",
+          "Value": 0
+        },
+        {
+          "Name": "PH_BR1",
+          "Value": 1
+        },
+        {
+          "Name": "PH_BR2",
+          "Value": 2
+        },
+        {
+          "Name": "PH_BR3",
+          "Value": 3
+        },
+        {
+          "Name": "PH_BR4",
+          "Value": 4
+        },
+        {
+          "Name": "PH_BASE_END",
+          "Value": 5
+        }
+      ]
+    },
+    {
+      "Name": "PH_SEARCH_FIELD",
+      "Members": [
+        {
+          "Name": "PH_SEARCH_NAME",
+          "Value": 0
+        },
+        {
+          "Name": "PH_SEARCH_COMMENT",
+          "Value": 1
+        },
+        {
+          "Name": "PH_SEARCH_ALL",
+          "Value": 2
+        },
+        {
+          "Name": "PH_SEARCH_ADDRESS",
+          "Value": 3
+        }
+      ]
+    },
+    {
+      "Name": "PH_TRIGGER",
+      "Members": [
+        {
+          "Name": "PH_NONE",
+          "Value": 0
+        },
+        {
+          "Name": "PH_RISING",
+          "Value": 1
+        },
+        {
+          "Name": "PH_FALLING",
+          "Value": 2
+        },
+        {
+          "Name": "PH_END",
+          "Value": 3
+        }
+      ]
+    }
+  ]
+}

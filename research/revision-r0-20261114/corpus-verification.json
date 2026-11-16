@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "id": "cj1h-baseline",
+      "declaredCPU": "CJ1H-H CPU65",
+      "cpuIdentitySource": "operator+compile-profile",
+      "sourceRecipeVerified": true,
+      "sourceIdentityInCompilerVerified": false,
+      "captureComplete": false,
+      "binaryBindingVerified": false,
+      "image": {
+        "format": "cx-programmer-n1",
+        "sha256": "8a88c6e726542537787cea1419ccc42a1d203a37efb2304218c2a4e1687ce4f3",
+        "byteLength": 4592,
+        "flags": 0,
+        "directoryOffsetWords": 496,
+        "uninterpretedPrefixBytes": 664,
+        "tasks": [
+          {
+            "number": 256,
+            "nameASCII": "MotorDrive_LIFT_1",
+            "nameHex": "4d6f746f7244726976655f4c4946545f31",
+            "flags": 0,
+            "offsetWords": 784,
+            "lengthWords": 188,
+            "codeWords": 151,
+            "independentIRDR": false
+          },
+          {
+            "number": 257,
+            "nameASCII": "NewProgram1",
+            "nameHex": "4e657750726f6772616d31",
+            "flags": 0,
+            "offsetWords": 972,
+            "lengthWords": 176,
+            "codeWords": 139,
+            "independentIRDR": false
+          }
+        ],
+        "hardwareQualified": false
+      }
+    },
+    {
+      "id": "cj1m-baseline",
+      "declaredCPU": "CJ1M CPU21",
+      "cpuIdentitySource": "runtime-initialization",
+      "sourceRecipeVerified": true,
+      "sourceIdentityInCompilerVerified": false,
+      "captureComplete": true,
+      "binaryBindingVerified": true,
+      "image": {
+        "format": "cx-programmer-n1",
+        "sha256": "8a88c6e726542537787cea1419ccc42a1d203a37efb2304218c2a4e1687ce4f3",
+        "byteLength": 4592,
+        "flags": 0,
+        "directoryOffsetWords": 496,
+        "uninterpretedPrefixBytes": 664,
+        "tasks": [
+          {
+            "number": 256,
+            "nameASCII": "MotorDrive_LIFT_1",
+            "nameHex": "4d6f746f7244726976655f4c4946545f31",
+            "flags": 0,
+            "offsetWords": 784,
+            "lengthWords": 188,
+            "codeWords": 151,
+            "independentIRDR": false
+          },
+          {
+            "number": 257,
+            "nameASCII": "NewProgram1",
+            "nameHex": "4e657750726f6772616d31",
+            "flags": 0,
+            "offsetWords": 972,
+            "lengthWords": 176,
+            "codeWords": 139,
+            "independentIRDR": false
+          }
+        ],
+        "hardwareQualified": false
+      }
+    },
+    {
+      "id": "cj1m-input-bit",
+      "declaredCPU": "CJ1M CPU21",
+      "cpuIdentitySource": "runtime-initialization",
+      "sourceRecipeVerified": true,
+      "sourceIdentityInCompilerVerified": false,
+      "captureComplete": true,
+      "binaryBindingVerified": true,
+      "image": {
+        "format": "cx-programmer-n1",
+        "sha256": "52d783d09159eb2be3a76aa56dcf899bfd7d313da727107bcabe0a416b28eeb5",
+        "byteLength": 4592,
+        "flags": 0,
+        "directoryOffsetWords": 496,
+        "uninterpretedPrefixBytes": 664,
+        "tasks": [
+          {
+            "number": 256,
+            "nameASCII": "MotorDrive_LIFT_1",
+            "nameHex": "4d6f746f7244726976655f4c4946545f31",
+            "flags": 0,
+            "offsetWords": 784,
+            "lengthWords": 188,
+            "codeWords": 151,
+            "independentIRDR": false
+          },
+          {
+            "number": 257,
+            "nameASCII": "NewProgram1",
+            "nameHex": "4e657750726f6772616d31",
+            "flags": 0,
+            "offsetWords": 972,
+            "lengthWords": 176,
+            "codeWords": 139,
+            "independentIRDR": false
+          }
+        ],
+        "hardwareQualified": false
+      }
+    }
+  ],
+  "comparisonsVerified": 2,
+  "hardwareQualified": false
+}

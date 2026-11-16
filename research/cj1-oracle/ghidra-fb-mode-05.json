@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "engine": "ghidra",
+  "engineVersion": "12.1.4",
+  "sourceSHA256": "a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141",
+  "language": "x86:LE:32:default",
+  "imageBase": "12000000",
+  "status": "research-only; CPU encoding unverified",
+  "analysisMode": "selected-functions; no whole-program auto-analysis",
+  "limitations": "Types and calling conventions may be incomplete; compare assembly before assigning semantics.",
+  "functions": [
+    {
+      "requestedAddress": "121cf742",
+      "entry": "121cf742",
+      "name": "?SetUseFunctionBlockFlag@PLC_KBase@@QAEXH@Z",
+      "signature": "undefined ?SetUseFunctionBlockFlag@PLC_KBase@@QAEXH@Z(void)",
+      "instructions": [
+        {
+          "address": "121cf742",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "121cf743",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "121cf745",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "121cf746",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "121cf749",
+          "text": "PUSH 0x0"
+        },
+        {
+          "address": "121cf74b",
+          "text": "MOV ECX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "121cf74e",
+          "text": "CALL 0x121c0178"
+        },
+        {
+          "address": "121cf753",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "121cf755",
+          "text": "JZ 0x121cf777"
+        },
+        {
+          "address": "121cf757",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "121cf75a",
+          "text": "MOV ECX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "121cf75d",
+          "text": "MOV dword ptr [EAX + 0x2a8],ECX"
+        },
+        {
+          "address": "121cf763",
+          "text": "MOV EDX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "121cf766",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "121cf767",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "121cf76a",
+          "text": "MOV ECX,dword ptr [EAX + 0x2d50]"
+        },
+        {
+          "address": "121cf770",
+          "text": "CALL 0x121b0e14"
+        },
+        {
+          "address": "121cf775",
+          "text": "JMP 0x121cf794"
+        },
+        {
+          "address": "121cf777",
+          "text": "MOV ECX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "121cf77a",
+          "text": "MOV dword ptr [ECX + 0x2a8],0x0"
+        },
+        {
+          "address": "121cf784",
+          "text": "PUSH 0x0"
+        },
+        {
+          "address": "121cf786",
+          "text": "MOV EDX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "121cf789",
+          "text": "MOV ECX,dword ptr [EDX + 0x2d50]"
+        },
+        {
+          "address": "121cf78f",
+          "text": "CALL 0x121b0e14"
+        },
+        {
+          "address": "121cf794",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "121cf796",
+          "text": "POP EBP"
+        },
+        {
+          "address": "121cf797",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [
+        {
+          "site": "121cf74e",
+          "target": "121c0178"
+        },
+        {
+          "site": "121cf770",
+          "target": "121b0e14"
+        },
+        {
+          "site": "121cf78f",
+          "target": "121b0e14"
+        }
+      ],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __thiscall _SetUseFunctionBlockFlag_PLC_KBase__QAEXH_Z(int param_1,undefined4 param_2)\r\n\r\n{\r\n  int iVar1;\r\n  \r\n                    /* 0x1cf742  611  ?SetUseFunctionBlockFlag@PLC_KBase@@QAEXH@Z */\r\n  iVar1 \u003d func_0x121c0178(0);\r\n  if (iVar1 \u003d\u003d 0) {\r\n    *(undefined4 *)(param_1 + 0x2a8) \u003d 0;\r\n    func_0x121b0e14(0);\r\n  }\r\n  else {\r\n    *(undefined4 *)(param_1 + 0x2a8) \u003d param_2;\r\n    func_0x121b0e14(param_2);\r\n  }\r\n  return;\r\n}\r\n\r\n"
+    }
+  ]
+}

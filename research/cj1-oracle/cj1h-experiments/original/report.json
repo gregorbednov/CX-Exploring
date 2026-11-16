@@ -1,0 +1,3100 @@
+{
+  "format": "cxp",
+  "sha256": "4a1c46b3b36696a0f957759d7087ff7f562d154f08ea0d33c5dbbac53fdb236c",
+  "textBytes": 61128,
+  "cpus": [
+    {
+      "path": "Resource[0].PLC",
+      "config": "[ADDRESS]IPADDR:10.0.174.37;[DEV]DEV:CJ1H-H;CLOCK:TRUE;CPU:CPU65;EM:E,0,32768,WORD,RW,3,RAM;GATE:TRUE;REMOTE:TRUE;UM:UM,0,124928,WORD,RW,1,RAM;[DRVR]PORT:9600;[NET]DUPLEX:FULL;FRAME:2000;NET:ETHERNET;TMO:2000;[PROJECT]HANDLE:6;KEY:!D0001;",
+      "device": "CJ1H-H",
+      "model": "CPU65",
+      "host": "10.0.174.37"
+    }
+  ],
+  "rungs": [
+    {
+      "path": "Resource[0].FunctionBlocks.FunctionBlockWrapper[0].FunctionBlock.POUBody.FBProgramData.FBR[0]",
+      "instructions": [],
+      "graphic": [
+        {
+          "name": "[0]",
+          "kind": "scalar",
+          "value": "\"5,0,1,1,0,3\"",
+          "line": 571
+        },
+        {
+          "name": "[1]",
+          "kind": "scalar",
+          "value": "\"4,0,1,1,0,3\"",
+          "line": 572
+        },
+        {
+          "name": "[2]",
+          "kind": "scalar",
+          "value": "\"3,0,1,1,0,3\"",
+          "line": 573
+        },
+        {
+          "name": "[3]",
+          "kind": "scalar",
+          "value": "\"1,0,1,1,1,1,ON, 8\"",
+          "line": 574
+        },
+        {
+          "name": "[4]",
+          "kind": "scalar",
+          "value": "\"2,0,1,1,1,1,EN, 0\"",
+          "line": 575
+        },
+        {
+          "name": "[5]",
+          "kind": "scalar",
+          "value": "\"6,0,1,0,3,5,TIMH(015), 0,TIMER_1, 0,PV, 0\"",
+          "line": 576
+        },
+        {
+          "name": "[6]",
+          "kind": "scalar",
+          "value": "\"0,0,1,1,1,1,IN, 8\"",
+          "line": 577
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].FunctionBlocks.FunctionBlockWrapper[0].FunctionBlock.POUBody.FBProgramData.FBR[1]",
+      "instructions": [],
+      "graphic": [
+        {
+          "name": "[0]",
+          "kind": "scalar",
+          "value": "\"5,0,1,1,0,3\"",
+          "line": 584
+        },
+        {
+          "name": "[1]",
+          "kind": "scalar",
+          "value": "\"4,0,1,1,0,3\"",
+          "line": 585
+        },
+        {
+          "name": "[2]",
+          "kind": "scalar",
+          "value": "\"3,0,1,1,0,3\"",
+          "line": 586
+        },
+        {
+          "name": "[3]",
+          "kind": "scalar",
+          "value": "\"2,0,1,1,0,3\"",
+          "line": 587
+        },
+        {
+          "name": "[4]",
+          "kind": "scalar",
+          "value": "\"1,0,1,1,0,3\"",
+          "line": 588
+        },
+        {
+          "name": "[5]",
+          "kind": "scalar",
+          "value": "\"6,0,1,0,3,5,TIMH(015), 0,TIMER_2, 0,PN, 0\"",
+          "line": 589
+        },
+        {
+          "name": "[6]",
+          "kind": "scalar",
+          "value": "\"0,0,1,1,1,1,TIMER_1, 0\"",
+          "line": 590
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].FunctionBlocks.FunctionBlockWrapper[0].FunctionBlock.POUBody.FBProgramData.FBR[2]",
+      "instructions": [],
+      "graphic": [
+        {
+          "name": "[0]",
+          "kind": "scalar",
+          "value": "\"5,0,1,1,0,3\"",
+          "line": 597
+        },
+        {
+          "name": "[1]",
+          "kind": "scalar",
+          "value": "\"4,0,1,1,0,3\"",
+          "line": 598
+        },
+        {
+          "name": "[2]",
+          "kind": "scalar",
+          "value": "\"3,0,1,1,0,3\"",
+          "line": 599
+        },
+        {
+          "name": "[3]",
+          "kind": "scalar",
+          "value": "\"2,0,1,1,0,3\"",
+          "line": 600
+        },
+        {
+          "name": "[4]",
+          "kind": "scalar",
+          "value": "\"1,0,1,1,0,3\"",
+          "line": 601
+        },
+        {
+          "name": "[5]",
+          "kind": "scalar",
+          "value": "\"6,0,1,1,1,2,OUT, 0\"",
+          "line": 602
+        },
+        {
+          "name": "[6]",
+          "kind": "scalar",
+          "value": "\"0,0,1,1,1,1,TIMER_1, 0\"",
+          "line": 603
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].FunctionBlocks.FunctionBlockWrapper[0].FunctionBlock.POUBody.FBProgramData.FBR[3]",
+      "instructions": [],
+      "graphic": [
+        {
+          "name": "[0]",
+          "kind": "scalar",
+          "value": "\"5,0,1,1,0,3\"",
+          "line": 610
+        },
+        {
+          "name": "[1]",
+          "kind": "scalar",
+          "value": "\"4,0,1,1,0,3\"",
+          "line": 611
+        },
+        {
+          "name": "[2]",
+          "kind": "scalar",
+          "value": "\"3,0,1,1,0,3\"",
+          "line": 612
+        },
+        {
+          "name": "[3]",
+          "kind": "scalar",
+          "value": "\"2,0,1,1,0,3\"",
+          "line": 613
+        },
+        {
+          "name": "[4]",
+          "kind": "scalar",
+          "value": "\"1,0,1,1,0,3\"",
+          "line": 614
+        },
+        {
+          "name": "[5]",
+          "kind": "scalar",
+          "value": "\"6,0,1,1,1,2,ON, 0\"",
+          "line": 615
+        },
+        {
+          "name": "[6]",
+          "kind": "scalar",
+          "value": "\"0,0,1,1,1,1,TIMER_2, 0\"",
+          "line": 616
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].FunctionBlocks.FunctionBlockWrapper[0].FunctionBlock.POUBody.FBProgramData.FBR[4]",
+      "instructions": [],
+      "graphic": [
+        {
+          "name": "[0]",
+          "kind": "scalar",
+          "value": "\"5,0,1,1,0,3\"",
+          "line": 623
+        },
+        {
+          "name": "[1]",
+          "kind": "scalar",
+          "value": "\"4,0,1,1,0,3\"",
+          "line": 624
+        },
+        {
+          "name": "[2]",
+          "kind": "scalar",
+          "value": "\"3,0,1,1,0,3\"",
+          "line": 625
+        },
+        {
+          "name": "[3]",
+          "kind": "scalar",
+          "value": "\"2,0,1,1,0,3\"",
+          "line": 626
+        },
+        {
+          "name": "[4]",
+          "kind": "scalar",
+          "value": "\"1,0,1,1,1,1,IN, 0\"",
+          "line": 627
+        },
+        {
+          "name": "[5]",
+          "kind": "scalar",
+          "value": "\"6,0,1,0,2,5,SET, 0,OUT, 0\"",
+          "line": 628
+        },
+        {
+          "name": "[6]",
+          "kind": "scalar",
+          "value": "\"0,0,1,1,1,1,EN, 0\"",
+          "line": 629
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].FunctionBlocks.FunctionBlockWrapper[0].FunctionBlock.POUBody.FBProgramData.FBR[5]",
+      "instructions": [],
+      "graphic": [
+        {
+          "name": "[0]",
+          "kind": "scalar",
+          "value": "\"5,0,1,1,0,3\"",
+          "line": 636
+        },
+        {
+          "name": "[1]",
+          "kind": "scalar",
+          "value": "\"4,0,1,1,0,3\"",
+          "line": 637
+        },
+        {
+          "name": "[2]",
+          "kind": "scalar",
+          "value": "\"3,0,1,1,0,3\"",
+          "line": 638
+        },
+        {
+          "name": "[3]",
+          "kind": "scalar",
+          "value": "\"2,0,1,1,0,3\"",
+          "line": 639
+        },
+        {
+          "name": "[4]",
+          "kind": "scalar",
+          "value": "\"1,0,1,1,0,3\"",
+          "line": 640
+        },
+        {
+          "name": "[5]",
+          "kind": "scalar",
+          "value": "\"6,0,1,0,2,5,RSET, 0,OUT, 0\"",
+          "line": 641
+        },
+        {
+          "name": "[6]",
+          "kind": "scalar",
+          "value": "\"0,0,1,1,1,1,EN, 8\"",
+          "line": 642
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[0]",
+      "instructions": [
+        {
+          "line": 716,
+          "text": "LD L1_Key_start",
+          "parsed": {
+            "source": "LD L1_Key_start",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_Key_start"
+            ]
+          }
+        },
+        {
+          "line": 717,
+          "text": "UP(521)",
+          "parsed": {
+            "source": "UP(521)",
+            "mnemonic": "UP",
+            "function": "521",
+            "operands": []
+          }
+        },
+        {
+          "line": 718,
+          "text": "SET ON",
+          "parsed": {
+            "source": "SET ON",
+            "mnemonic": "SET",
+            "operands": [
+              "ON"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[1]",
+      "instructions": [
+        {
+          "line": 732,
+          "text": "LD L1_Key_stop",
+          "parsed": {
+            "source": "LD L1_Key_stop",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_Key_stop"
+            ]
+          }
+        },
+        {
+          "line": 733,
+          "text": "AND ON",
+          "parsed": {
+            "source": "AND ON",
+            "mnemonic": "AND",
+            "operands": [
+              "ON"
+            ]
+          }
+        },
+        {
+          "line": 734,
+          "text": "UP(521)",
+          "parsed": {
+            "source": "UP(521)",
+            "mnemonic": "UP",
+            "function": "521",
+            "operands": []
+          }
+        },
+        {
+          "line": 735,
+          "text": "RSET ON",
+          "parsed": {
+            "source": "RSET ON",
+            "mnemonic": "RSET",
+            "operands": [
+              "ON"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[2]",
+      "instructions": [
+        {
+          "line": 749,
+          "text": "LDNOT L1_out_powerON",
+          "parsed": {
+            "source": "LDNOT L1_out_powerON",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_out_powerON"
+            ]
+          }
+        },
+        {
+          "line": 750,
+          "text": "LD L1_DOWN",
+          "parsed": {
+            "source": "LD L1_DOWN",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_DOWN"
+            ]
+          }
+        },
+        {
+          "line": 751,
+          "text": "OR L1_UP",
+          "parsed": {
+            "source": "OR L1_UP",
+            "mnemonic": "OR",
+            "operands": [
+              "L1_UP"
+            ]
+          }
+        },
+        {
+          "line": 752,
+          "text": "ANDLD",
+          "parsed": {
+            "source": "ANDLD",
+            "mnemonic": "ANDLD",
+            "operands": []
+          }
+        },
+        {
+          "line": 753,
+          "text": "AND ON",
+          "parsed": {
+            "source": "AND ON",
+            "mnemonic": "AND",
+            "operands": [
+              "ON"
+            ]
+          }
+        },
+        {
+          "line": 754,
+          "text": "UP(521)",
+          "parsed": {
+            "source": "UP(521)",
+            "mnemonic": "UP",
+            "function": "521",
+            "operands": []
+          }
+        },
+        {
+          "line": 755,
+          "text": "SET L1_out_powerON",
+          "parsed": {
+            "source": "SET L1_out_powerON",
+            "mnemonic": "SET",
+            "operands": [
+              "L1_out_powerON"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[3]",
+      "instructions": [
+        {
+          "line": 769,
+          "text": "LDNOT L1_DOWN",
+          "parsed": {
+            "source": "LDNOT L1_DOWN",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_DOWN"
+            ]
+          }
+        },
+        {
+          "line": 770,
+          "text": "ANDNOT L1_UP",
+          "parsed": {
+            "source": "ANDNOT L1_UP",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "L1_UP"
+            ]
+          }
+        },
+        {
+          "line": 771,
+          "text": "AND L1_out_powerON",
+          "parsed": {
+            "source": "AND L1_out_powerON",
+            "mnemonic": "AND",
+            "operands": [
+              "L1_out_powerON"
+            ]
+          }
+        },
+        {
+          "line": 772,
+          "text": "TIM 0000 #100",
+          "parsed": {
+            "source": "TIM 0000 #100",
+            "mnemonic": "TIM",
+            "operands": [
+              "0000",
+              "#100"
+            ]
+          }
+        },
+        {
+          "line": 773,
+          "text": "AND T0000",
+          "parsed": {
+            "source": "AND T0000",
+            "mnemonic": "AND",
+            "operands": [
+              "T0000"
+            ]
+          }
+        },
+        {
+          "line": 774,
+          "text": "RSET L1_out_powerON",
+          "parsed": {
+            "source": "RSET L1_out_powerON",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_out_powerON"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[4]",
+      "instructions": [],
+      "graphic": [
+        {
+          "name": "[0]",
+          "kind": "scalar",
+          "value": "\"0\u00111\u00111\u00111\u00111\u0011LD\u0011ON\u00111\"",
+          "line": 788
+        },
+        {
+          "name": "[1]",
+          "kind": "scalar",
+          "value": "\"2\u00110\u00117\u00111\u00111\u0011FBCALL\u0011BLINK_L1\u00119\"",
+          "line": 790
+        },
+        {
+          "name": "[2]",
+          "kind": "scalar",
+          "value": "\"1\u00112\u00118\u00111\u00111\u0011FB_INPUT\u0011#100\u001110\"",
+          "line": 792
+        },
+        {
+          "name": "[3]",
+          "kind": "scalar",
+          "value": "\"4\u00112\u00118\u00111\u00111\u0011FB_OUTPUT\u0011BLINK_1_OUT\u001111\"",
+          "line": 794
+        },
+        {
+          "name": "[4]",
+          "kind": "scalar",
+          "value": "\"1\u00113\u00118\u00111\u00111\u0011FB_INPUT\u0011#100\u001110\"",
+          "line": 796
+        },
+        {
+          "name": "[5]",
+          "kind": "scalar",
+          "value": "\"1\u00114\u00118\u00111\u00111\u0011FB_INPUT\u0011L1_out_powerON\u001110\"",
+          "line": 798
+        },
+        {
+          "name": "[6]",
+          "kind": "scalar",
+          "value": "\"1\u00111\u00113\"",
+          "line": 800
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[0].ProgramData.R[5]",
+      "instructions": [
+        {
+          "line": 811,
+          "text": "LD ON",
+          "parsed": {
+            "source": "LD ON",
+            "mnemonic": "LD",
+            "operands": [
+              "ON"
+            ]
+          }
+        },
+        {
+          "line": 812,
+          "text": "LD L1_out_powerON",
+          "parsed": {
+            "source": "LD L1_out_powerON",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_out_powerON"
+            ]
+          }
+        },
+        {
+          "line": 813,
+          "text": "LDNOT L1_out_powerON",
+          "parsed": {
+            "source": "LDNOT L1_out_powerON",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_out_powerON"
+            ]
+          }
+        },
+        {
+          "line": 814,
+          "text": "AND BLINK_1_OUT",
+          "parsed": {
+            "source": "AND BLINK_1_OUT",
+            "mnemonic": "AND",
+            "operands": [
+              "BLINK_1_OUT"
+            ]
+          }
+        },
+        {
+          "line": 815,
+          "text": "ORLD",
+          "parsed": {
+            "source": "ORLD",
+            "mnemonic": "ORLD",
+            "operands": []
+          }
+        },
+        {
+          "line": 816,
+          "text": "ANDLD",
+          "parsed": {
+            "source": "ANDLD",
+            "mnemonic": "ANDLD",
+            "operands": []
+          }
+        },
+        {
+          "line": 817,
+          "text": "OUT L1_Lamp_start",
+          "parsed": {
+            "source": "OUT L1_Lamp_start",
+            "mnemonic": "OUT",
+            "operands": [
+              "L1_Lamp_start"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[1].ProgramData.R[0]",
+      "instructions": [
+        {
+          "line": 853,
+          "text": "LD ON",
+          "parsed": {
+            "source": "LD ON",
+            "mnemonic": "LD",
+            "operands": [
+              "ON"
+            ]
+          }
+        },
+        {
+          "line": 854,
+          "text": "AND L1_out_powerON",
+          "parsed": {
+            "source": "AND L1_out_powerON",
+            "mnemonic": "AND",
+            "operands": [
+              "L1_out_powerON"
+            ]
+          }
+        },
+        {
+          "line": 855,
+          "text": "AND L1_UP",
+          "parsed": {
+            "source": "AND L1_UP",
+            "mnemonic": "AND",
+            "operands": [
+              "L1_UP"
+            ]
+          }
+        },
+        {
+          "line": 856,
+          "text": "ANDNOT L1_DOWN",
+          "parsed": {
+            "source": "ANDNOT L1_DOWN",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "L1_DOWN"
+            ]
+          }
+        },
+        {
+          "line": 857,
+          "text": "TIMH(015) 0006 #50",
+          "parsed": {
+            "source": "TIMH(015) 0006 #50",
+            "mnemonic": "TIMH",
+            "function": "015",
+            "operands": [
+              "0006",
+              "#50"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[1].ProgramData.R[1]",
+      "instructions": [
+        {
+          "line": 871,
+          "text": "LD T0006",
+          "parsed": {
+            "source": "LD T0006",
+            "mnemonic": "LD",
+            "operands": [
+              "T0006"
+            ]
+          }
+        },
+        {
+          "line": 872,
+          "text": "SET L1_out_Drag",
+          "parsed": {
+            "source": "SET L1_out_Drag",
+            "mnemonic": "SET",
+            "operands": [
+              "L1_out_Drag"
+            ]
+          }
+        },
+        {
+          "line": 873,
+          "text": "SET L1_out_Up",
+          "parsed": {
+            "source": "SET L1_out_Up",
+            "mnemonic": "SET",
+            "operands": [
+              "L1_out_Up"
+            ]
+          }
+        },
+        {
+          "line": 874,
+          "text": "SET UP",
+          "parsed": {
+            "source": "SET UP",
+            "mnemonic": "SET",
+            "operands": [
+              "UP"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[1].ProgramData.R[2]",
+      "instructions": [
+        {
+          "line": 888,
+          "text": "LD UP",
+          "parsed": {
+            "source": "LD UP",
+            "mnemonic": "LD",
+            "operands": [
+              "UP"
+            ]
+          }
+        },
+        {
+          "line": 889,
+          "text": "TIMH(015) 0003 #16",
+          "parsed": {
+            "source": "TIMH(015) 0003 #16",
+            "mnemonic": "TIMH",
+            "function": "015",
+            "operands": [
+              "0003",
+              "#16"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[1].ProgramData.R[3]",
+      "instructions": [
+        {
+          "line": 903,
+          "text": "LD UP",
+          "parsed": {
+            "source": "LD UP",
+            "mnemonic": "LD",
+            "operands": [
+              "UP"
+            ]
+          }
+        },
+        {
+          "line": 904,
+          "text": "OUT TR0",
+          "parsed": {
+            "source": "OUT TR0",
+            "mnemonic": "OUT",
+            "operands": [
+              "TR0"
+            ]
+          }
+        },
+        {
+          "line": 905,
+          "text": "ANDNOT L1_UP",
+          "parsed": {
+            "source": "ANDNOT L1_UP",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "L1_UP"
+            ]
+          }
+        },
+        {
+          "line": 906,
+          "text": "OUT TR1",
+          "parsed": {
+            "source": "OUT TR1",
+            "mnemonic": "OUT",
+            "operands": [
+              "TR1"
+            ]
+          }
+        },
+        {
+          "line": 907,
+          "text": "AND T0003",
+          "parsed": {
+            "source": "AND T0003",
+            "mnemonic": "AND",
+            "operands": [
+              "T0003"
+            ]
+          }
+        },
+        {
+          "line": 908,
+          "text": "ANDNOT L1_in_P_limit",
+          "parsed": {
+            "source": "ANDNOT L1_in_P_limit",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "L1_in_P_limit"
+            ]
+          }
+        },
+        {
+          "line": 909,
+          "text": "SET UP_stop",
+          "parsed": {
+            "source": "SET UP_stop",
+            "mnemonic": "SET",
+            "operands": [
+              "UP_stop"
+            ]
+          }
+        },
+        {
+          "line": 910,
+          "text": "RSET UP",
+          "parsed": {
+            "source": "RSET UP",
+            "mnemonic": "RSET",
+            "operands": [
+              "UP"
+            ]
+          }
+        },
+        {
+          "line": 911,
+          "text": "LD TR1",
+          "parsed": {
+            "source": "LD TR1",
+            "mnemonic": "LD",
+            "operands": [
+              "TR1"
+            ]
+          }
+        },
+        {
+          "line": 912,
+          "text": "ANDNOT T0003",
+          "parsed": {
+            "source": "ANDNOT T0003",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "T0003"
+            ]
+          }
+        },
+        {
+          "line": 913,
+          "text": "LD TR0",
+          "parsed": {
+            "source": "LD TR0",
+            "mnemonic": "LD",
+            "operands": [
+              "TR0"
+            ]
+          }
+        },
+        {
+          "line": 914,
+          "text": "AND L1_in_P_limit",
+          "parsed": {
+            "source": "AND L1_in_P_limit",
+            "mnemonic": "AND",
+            "operands": [
+              "L1_in_P_limit"
+            ]
+          }
+        },
+        {
+          "line": 915,
+          "text": "ORLD",
+          "parsed": {
+            "source": "ORLD",
+            "mnemonic": "ORLD",
+            "operands": []
+          }
+        },
+        {
+          "line": 916,
+          "text": "RSET L1_out_Up",
+          "parsed": {
+            "source": "RSET L1_out_Up",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_out_Up"
+            ]
+          }
+        },
+        {
+          "line": 917,
+          "text": "RSET L1_out_Drag",
+          "parsed": {
+            "source": "RSET L1_out_Drag",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_out_Drag"
+            ]
+          }
+        },
+        {
+          "line": 918,
+          "text": "RSET UP",
+          "parsed": {
+            "source": "RSET UP",
+            "mnemonic": "RSET",
+            "operands": [
+              "UP"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[1].ProgramData.R[4]",
+      "instructions": [
+        {
+          "line": 932,
+          "text": "LD UP_stop",
+          "parsed": {
+            "source": "LD UP_stop",
+            "mnemonic": "LD",
+            "operands": [
+              "UP_stop"
+            ]
+          }
+        },
+        {
+          "line": 933,
+          "text": "RSET L1_out_Up",
+          "parsed": {
+            "source": "RSET L1_out_Up",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_out_Up"
+            ]
+          }
+        },
+        {
+          "line": 934,
+          "text": "SET L1_out_Down",
+          "parsed": {
+            "source": "SET L1_out_Down",
+            "mnemonic": "SET",
+            "operands": [
+              "L1_out_Down"
+            ]
+          }
+        },
+        {
+          "line": 935,
+          "text": "TIMH(015) 0001 #14",
+          "parsed": {
+            "source": "TIMH(015) 0001 #14",
+            "mnemonic": "TIMH",
+            "function": "015",
+            "operands": [
+              "0001",
+              "#14"
+            ]
+          }
+        },
+        {
+          "line": 936,
+          "text": "AND T0001",
+          "parsed": {
+            "source": "AND T0001",
+            "mnemonic": "AND",
+            "operands": [
+              "T0001"
+            ]
+          }
+        },
+        {
+          "line": 937,
+          "text": "RSET L1_out_Down",
+          "parsed": {
+            "source": "RSET L1_out_Down",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_out_Down"
+            ]
+          }
+        },
+        {
+          "line": 938,
+          "text": "RSET L1_out_Drag",
+          "parsed": {
+            "source": "RSET L1_out_Drag",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_out_Drag"
+            ]
+          }
+        },
+        {
+          "line": 939,
+          "text": "RSET UP_stop",
+          "parsed": {
+            "source": "RSET UP_stop",
+            "mnemonic": "RSET",
+            "operands": [
+              "UP_stop"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[2].ProgramData.R[0]",
+      "instructions": [
+        {
+          "line": 975,
+          "text": "LD ON",
+          "parsed": {
+            "source": "LD ON",
+            "mnemonic": "LD",
+            "operands": [
+              "ON"
+            ]
+          }
+        },
+        {
+          "line": 976,
+          "text": "AND L1_out_powerON",
+          "parsed": {
+            "source": "AND L1_out_powerON",
+            "mnemonic": "AND",
+            "operands": [
+              "L1_out_powerON"
+            ]
+          }
+        },
+        {
+          "line": 977,
+          "text": "ANDNOT L1_UP",
+          "parsed": {
+            "source": "ANDNOT L1_UP",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "L1_UP"
+            ]
+          }
+        },
+        {
+          "line": 978,
+          "text": "AND L1_DOWN",
+          "parsed": {
+            "source": "AND L1_DOWN",
+            "mnemonic": "AND",
+            "operands": [
+              "L1_DOWN"
+            ]
+          }
+        },
+        {
+          "line": 979,
+          "text": "TIMH(015) 0005 #50",
+          "parsed": {
+            "source": "TIMH(015) 0005 #50",
+            "mnemonic": "TIMH",
+            "function": "015",
+            "operands": [
+              "0005",
+              "#50"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[2].ProgramData.R[1]",
+      "instructions": [
+        {
+          "line": 993,
+          "text": "LD T0005",
+          "parsed": {
+            "source": "LD T0005",
+            "mnemonic": "LD",
+            "operands": [
+              "T0005"
+            ]
+          }
+        },
+        {
+          "line": 994,
+          "text": "SET L1_out_Drag",
+          "parsed": {
+            "source": "SET L1_out_Drag",
+            "mnemonic": "SET",
+            "operands": [
+              "L1_out_Drag"
+            ]
+          }
+        },
+        {
+          "line": 995,
+          "text": "SET L1_out_Down",
+          "parsed": {
+            "source": "SET L1_out_Down",
+            "mnemonic": "SET",
+            "operands": [
+              "L1_out_Down"
+            ]
+          }
+        },
+        {
+          "line": 996,
+          "text": "SET DOWN",
+          "parsed": {
+            "source": "SET DOWN",
+            "mnemonic": "SET",
+            "operands": [
+              "DOWN"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[2].ProgramData.R[2]",
+      "instructions": [
+        {
+          "line": 1010,
+          "text": "LD DOWN",
+          "parsed": {
+            "source": "LD DOWN",
+            "mnemonic": "LD",
+            "operands": [
+              "DOWN"
+            ]
+          }
+        },
+        {
+          "line": 1011,
+          "text": "TIMH(015) 0004 #8",
+          "parsed": {
+            "source": "TIMH(015) 0004 #8",
+            "mnemonic": "TIMH",
+            "function": "015",
+            "operands": [
+              "0004",
+              "#8"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[2].ProgramData.R[3]",
+      "instructions": [
+        {
+          "line": 1025,
+          "text": "LD DOWN",
+          "parsed": {
+            "source": "LD DOWN",
+            "mnemonic": "LD",
+            "operands": [
+              "DOWN"
+            ]
+          }
+        },
+        {
+          "line": 1026,
+          "text": "OUT TR0",
+          "parsed": {
+            "source": "OUT TR0",
+            "mnemonic": "OUT",
+            "operands": [
+              "TR0"
+            ]
+          }
+        },
+        {
+          "line": 1027,
+          "text": "ANDNOT L1_DOWN",
+          "parsed": {
+            "source": "ANDNOT L1_DOWN",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "L1_DOWN"
+            ]
+          }
+        },
+        {
+          "line": 1028,
+          "text": "OUT TR1",
+          "parsed": {
+            "source": "OUT TR1",
+            "mnemonic": "OUT",
+            "operands": [
+              "TR1"
+            ]
+          }
+        },
+        {
+          "line": 1029,
+          "text": "AND T0004",
+          "parsed": {
+            "source": "AND T0004",
+            "mnemonic": "AND",
+            "operands": [
+              "T0004"
+            ]
+          }
+        },
+        {
+          "line": 1030,
+          "text": "ANDNOT L1_in_N_limit",
+          "parsed": {
+            "source": "ANDNOT L1_in_N_limit",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "L1_in_N_limit"
+            ]
+          }
+        },
+        {
+          "line": 1031,
+          "text": "SET DOWN_stop",
+          "parsed": {
+            "source": "SET DOWN_stop",
+            "mnemonic": "SET",
+            "operands": [
+              "DOWN_stop"
+            ]
+          }
+        },
+        {
+          "line": 1032,
+          "text": "RSET DOWN",
+          "parsed": {
+            "source": "RSET DOWN",
+            "mnemonic": "RSET",
+            "operands": [
+              "DOWN"
+            ]
+          }
+        },
+        {
+          "line": 1033,
+          "text": "LD TR1",
+          "parsed": {
+            "source": "LD TR1",
+            "mnemonic": "LD",
+            "operands": [
+              "TR1"
+            ]
+          }
+        },
+        {
+          "line": 1034,
+          "text": "ANDNOT T0004",
+          "parsed": {
+            "source": "ANDNOT T0004",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "T0004"
+            ]
+          }
+        },
+        {
+          "line": 1035,
+          "text": "LD TR0",
+          "parsed": {
+            "source": "LD TR0",
+            "mnemonic": "LD",
+            "operands": [
+              "TR0"
+            ]
+          }
+        },
+        {
+          "line": 1036,
+          "text": "AND L1_in_N_limit",
+          "parsed": {
+            "source": "AND L1_in_N_limit",
+            "mnemonic": "AND",
+            "operands": [
+              "L1_in_N_limit"
+            ]
+          }
+        },
+        {
+          "line": 1037,
+          "text": "ORLD",
+          "parsed": {
+            "source": "ORLD",
+            "mnemonic": "ORLD",
+            "operands": []
+          }
+        },
+        {
+          "line": 1038,
+          "text": "RSET L1_out_Down",
+          "parsed": {
+            "source": "RSET L1_out_Down",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_out_Down"
+            ]
+          }
+        },
+        {
+          "line": 1039,
+          "text": "RSET L1_out_Drag",
+          "parsed": {
+            "source": "RSET L1_out_Drag",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_out_Drag"
+            ]
+          }
+        },
+        {
+          "line": 1040,
+          "text": "RSET DOWN",
+          "parsed": {
+            "source": "RSET DOWN",
+            "mnemonic": "RSET",
+            "operands": [
+              "DOWN"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[2].ProgramData.R[4]",
+      "instructions": [
+        {
+          "line": 1054,
+          "text": "LD DOWN_stop",
+          "parsed": {
+            "source": "LD DOWN_stop",
+            "mnemonic": "LD",
+            "operands": [
+              "DOWN_stop"
+            ]
+          }
+        },
+        {
+          "line": 1055,
+          "text": "RSET L1_out_Down",
+          "parsed": {
+            "source": "RSET L1_out_Down",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_out_Down"
+            ]
+          }
+        },
+        {
+          "line": 1056,
+          "text": "SET L1_out_Up",
+          "parsed": {
+            "source": "SET L1_out_Up",
+            "mnemonic": "SET",
+            "operands": [
+              "L1_out_Up"
+            ]
+          }
+        },
+        {
+          "line": 1057,
+          "text": "TIMH(015) 0002 #20",
+          "parsed": {
+            "source": "TIMH(015) 0002 #20",
+            "mnemonic": "TIMH",
+            "function": "015",
+            "operands": [
+              "0002",
+              "#20"
+            ]
+          }
+        },
+        {
+          "line": 1058,
+          "text": "AND T0002",
+          "parsed": {
+            "source": "AND T0002",
+            "mnemonic": "AND",
+            "operands": [
+              "T0002"
+            ]
+          }
+        },
+        {
+          "line": 1059,
+          "text": "RSET L1_out_Up",
+          "parsed": {
+            "source": "RSET L1_out_Up",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_out_Up"
+            ]
+          }
+        },
+        {
+          "line": 1060,
+          "text": "RSET L1_out_Drag",
+          "parsed": {
+            "source": "RSET L1_out_Drag",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_out_Drag"
+            ]
+          }
+        },
+        {
+          "line": 1061,
+          "text": "RSET DOWN_stop",
+          "parsed": {
+            "source": "RSET DOWN_stop",
+            "mnemonic": "RSET",
+            "operands": [
+              "DOWN_stop"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[0].Sections.Sec[3].ProgramData.R[0]",
+      "instructions": [
+        {
+          "line": 1097,
+          "text": "END(001)",
+          "parsed": {
+            "source": "END(001)",
+            "mnemonic": "END",
+            "function": "001",
+            "operands": []
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+      "instructions": [
+        {
+          "line": 1232,
+          "text": "LD L1_Key_lev1",
+          "parsed": {
+            "source": "LD L1_Key_lev1",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_Key_lev1"
+            ]
+          }
+        },
+        {
+          "line": 1233,
+          "text": "LDNOT L1_in_Floor_2",
+          "parsed": {
+            "source": "LDNOT L1_in_Floor_2",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_in_Floor_2"
+            ]
+          }
+        },
+        {
+          "line": 1234,
+          "text": "ORNOT L1_in_Floor_3",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_3",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_3"
+            ]
+          }
+        },
+        {
+          "line": 1235,
+          "text": "ORNOT L1_in_Floor_4",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_4",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_4"
+            ]
+          }
+        },
+        {
+          "line": 1236,
+          "text": "ORNOT L1_in_Floor_6",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_6",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_6"
+            ]
+          }
+        },
+        {
+          "line": 1237,
+          "text": "ORNOT L1_in_Floor_5",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_5",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_5"
+            ]
+          }
+        },
+        {
+          "line": 1238,
+          "text": "ANDLD",
+          "parsed": {
+            "source": "ANDLD",
+            "mnemonic": "ANDLD",
+            "operands": []
+          }
+        },
+        {
+          "line": 1239,
+          "text": "SET W5.10",
+          "parsed": {
+            "source": "SET W5.10",
+            "mnemonic": "SET",
+            "operands": [
+              "W5.10"
+            ]
+          }
+        },
+        {
+          "line": 1240,
+          "text": "SET L1_Lamp_lev1",
+          "parsed": {
+            "source": "SET L1_Lamp_lev1",
+            "mnemonic": "SET",
+            "operands": [
+              "L1_Lamp_lev1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[1]",
+      "instructions": [
+        {
+          "line": 1254,
+          "text": "LDNOT L1_in_Floor_1",
+          "parsed": {
+            "source": "LDNOT L1_in_Floor_1",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_in_Floor_1"
+            ]
+          }
+        },
+        {
+          "line": 1255,
+          "text": "RSET W5.10",
+          "parsed": {
+            "source": "RSET W5.10",
+            "mnemonic": "RSET",
+            "operands": [
+              "W5.10"
+            ]
+          }
+        },
+        {
+          "line": 1256,
+          "text": "RSET L1_Lamp_lev1",
+          "parsed": {
+            "source": "RSET L1_Lamp_lev1",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_Lamp_lev1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+      "instructions": [
+        {
+          "line": 1270,
+          "text": "LD L1_Key_lev6",
+          "parsed": {
+            "source": "LD L1_Key_lev6",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_Key_lev6"
+            ]
+          }
+        },
+        {
+          "line": 1271,
+          "text": "LDNOT L1_in_Floor_5",
+          "parsed": {
+            "source": "LDNOT L1_in_Floor_5",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_in_Floor_5"
+            ]
+          }
+        },
+        {
+          "line": 1272,
+          "text": "ORNOT L1_in_Floor_4",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_4",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_4"
+            ]
+          }
+        },
+        {
+          "line": 1273,
+          "text": "ORNOT L1_in_Floor_3",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_3",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_3"
+            ]
+          }
+        },
+        {
+          "line": 1274,
+          "text": "ORNOT L1_in_Floor_2",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_2",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_2"
+            ]
+          }
+        },
+        {
+          "line": 1275,
+          "text": "ORNOT L1_in_Floor_1",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_1",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_1"
+            ]
+          }
+        },
+        {
+          "line": 1276,
+          "text": "ANDLD",
+          "parsed": {
+            "source": "ANDLD",
+            "mnemonic": "ANDLD",
+            "operands": []
+          }
+        },
+        {
+          "line": 1277,
+          "text": "SET W6.10",
+          "parsed": {
+            "source": "SET W6.10",
+            "mnemonic": "SET",
+            "operands": [
+              "W6.10"
+            ]
+          }
+        },
+        {
+          "line": 1278,
+          "text": "SET L1_Lamp_lev6",
+          "parsed": {
+            "source": "SET L1_Lamp_lev6",
+            "mnemonic": "SET",
+            "operands": [
+              "L1_Lamp_lev6"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[3]",
+      "instructions": [
+        {
+          "line": 1292,
+          "text": "LDNOT L1_in_Floor_6",
+          "parsed": {
+            "source": "LDNOT L1_in_Floor_6",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_in_Floor_6"
+            ]
+          }
+        },
+        {
+          "line": 1293,
+          "text": "RSET W6.10",
+          "parsed": {
+            "source": "RSET W6.10",
+            "mnemonic": "RSET",
+            "operands": [
+              "W6.10"
+            ]
+          }
+        },
+        {
+          "line": 1294,
+          "text": "RSET L1_Lamp_lev6",
+          "parsed": {
+            "source": "RSET L1_Lamp_lev6",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_Lamp_lev6"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[4]",
+      "instructions": [
+        {
+          "line": 1308,
+          "text": "LD L1_in_N_limit",
+          "parsed": {
+            "source": "LD L1_in_N_limit",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_in_N_limit"
+            ]
+          }
+        },
+        {
+          "line": 1309,
+          "text": "RSET W5.11",
+          "parsed": {
+            "source": "RSET W5.11",
+            "mnemonic": "RSET",
+            "operands": [
+              "W5.11"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[5]",
+      "instructions": [
+        {
+          "line": 1323,
+          "text": "LD L1_in_P_limit",
+          "parsed": {
+            "source": "LD L1_in_P_limit",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_in_P_limit"
+            ]
+          }
+        },
+        {
+          "line": 1324,
+          "text": "RSET W6.11",
+          "parsed": {
+            "source": "RSET W6.11",
+            "mnemonic": "RSET",
+            "operands": [
+              "W6.11"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[6]",
+      "instructions": [
+        {
+          "line": 1338,
+          "text": "LD L1_Key_lev2",
+          "parsed": {
+            "source": "LD L1_Key_lev2",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_Key_lev2"
+            ]
+          }
+        },
+        {
+          "line": 1339,
+          "text": "LDNOT L1_in_Floor_5",
+          "parsed": {
+            "source": "LDNOT L1_in_Floor_5",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_in_Floor_5"
+            ]
+          }
+        },
+        {
+          "line": 1340,
+          "text": "ORNOT L1_in_Floor_4",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_4",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_4"
+            ]
+          }
+        },
+        {
+          "line": 1341,
+          "text": "ORNOT L1_in_Floor_3",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_3",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_3"
+            ]
+          }
+        },
+        {
+          "line": 1342,
+          "text": "ORNOT L1_in_Floor_6",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_6",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_6"
+            ]
+          }
+        },
+        {
+          "line": 1343,
+          "text": "ANDLD",
+          "parsed": {
+            "source": "ANDLD",
+            "mnemonic": "ANDLD",
+            "operands": []
+          }
+        },
+        {
+          "line": 1344,
+          "text": "SET W5.00",
+          "parsed": {
+            "source": "SET W5.00",
+            "mnemonic": "SET",
+            "operands": [
+              "W5.00"
+            ]
+          }
+        },
+        {
+          "line": 1345,
+          "text": "SET W7.02",
+          "parsed": {
+            "source": "SET W7.02",
+            "mnemonic": "SET",
+            "operands": [
+              "W7.02"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[7]",
+      "instructions": [
+        {
+          "line": 1359,
+          "text": "LD L1_Key_lev2",
+          "parsed": {
+            "source": "LD L1_Key_lev2",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_Key_lev2"
+            ]
+          }
+        },
+        {
+          "line": 1360,
+          "text": "ANDNOT L1_in_Floor_1",
+          "parsed": {
+            "source": "ANDNOT L1_in_Floor_1",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "L1_in_Floor_1"
+            ]
+          }
+        },
+        {
+          "line": 1361,
+          "text": "SET W6.13",
+          "parsed": {
+            "source": "SET W6.13",
+            "mnemonic": "SET",
+            "operands": [
+              "W6.13"
+            ]
+          }
+        },
+        {
+          "line": 1362,
+          "text": "SET W7.03",
+          "parsed": {
+            "source": "SET W7.03",
+            "mnemonic": "SET",
+            "operands": [
+              "W7.03"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[8]",
+      "instructions": [
+        {
+          "line": 1376,
+          "text": "LD L1_Key_lev5",
+          "parsed": {
+            "source": "LD L1_Key_lev5",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_Key_lev5"
+            ]
+          }
+        },
+        {
+          "line": 1377,
+          "text": "LDNOT L1_in_Floor_3",
+          "parsed": {
+            "source": "LDNOT L1_in_Floor_3",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_in_Floor_3"
+            ]
+          }
+        },
+        {
+          "line": 1378,
+          "text": "ORNOT L1_in_Floor_2",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_2",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_2"
+            ]
+          }
+        },
+        {
+          "line": 1379,
+          "text": "ORNOT L1_in_Floor_1",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_1",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_1"
+            ]
+          }
+        },
+        {
+          "line": 1380,
+          "text": "ORNOT L1_in_Floor_4",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_4",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_4"
+            ]
+          }
+        },
+        {
+          "line": 1381,
+          "text": "ANDLD",
+          "parsed": {
+            "source": "ANDLD",
+            "mnemonic": "ANDLD",
+            "operands": []
+          }
+        },
+        {
+          "line": 1382,
+          "text": "SET W6.00",
+          "parsed": {
+            "source": "SET W6.00",
+            "mnemonic": "SET",
+            "operands": [
+              "W6.00"
+            ]
+          }
+        },
+        {
+          "line": 1383,
+          "text": "SET W7.08",
+          "parsed": {
+            "source": "SET W7.08",
+            "mnemonic": "SET",
+            "operands": [
+              "W7.08"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[9]",
+      "instructions": [
+        {
+          "line": 1397,
+          "text": "LD L1_Key_lev5",
+          "parsed": {
+            "source": "LD L1_Key_lev5",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_Key_lev5"
+            ]
+          }
+        },
+        {
+          "line": 1398,
+          "text": "ANDNOT L1_in_Floor_6",
+          "parsed": {
+            "source": "ANDNOT L1_in_Floor_6",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "L1_in_Floor_6"
+            ]
+          }
+        },
+        {
+          "line": 1399,
+          "text": "SET W5.13",
+          "parsed": {
+            "source": "SET W5.13",
+            "mnemonic": "SET",
+            "operands": [
+              "W5.13"
+            ]
+          }
+        },
+        {
+          "line": 1400,
+          "text": "SET W7.09",
+          "parsed": {
+            "source": "SET W7.09",
+            "mnemonic": "SET",
+            "operands": [
+              "W7.09"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[10]",
+      "instructions": [
+        {
+          "line": 1414,
+          "text": "LD W5.00",
+          "parsed": {
+            "source": "LD W5.00",
+            "mnemonic": "LD",
+            "operands": [
+              "W5.00"
+            ]
+          }
+        },
+        {
+          "line": 1415,
+          "text": "OR W5.10",
+          "parsed": {
+            "source": "OR W5.10",
+            "mnemonic": "OR",
+            "operands": [
+              "W5.10"
+            ]
+          }
+        },
+        {
+          "line": 1416,
+          "text": "OR W5.11",
+          "parsed": {
+            "source": "OR W5.11",
+            "mnemonic": "OR",
+            "operands": [
+              "W5.11"
+            ]
+          }
+        },
+        {
+          "line": 1417,
+          "text": "OR W5.12",
+          "parsed": {
+            "source": "OR W5.12",
+            "mnemonic": "OR",
+            "operands": [
+              "W5.12"
+            ]
+          }
+        },
+        {
+          "line": 1418,
+          "text": "OR W5.13",
+          "parsed": {
+            "source": "OR W5.13",
+            "mnemonic": "OR",
+            "operands": [
+              "W5.13"
+            ]
+          }
+        },
+        {
+          "line": 1419,
+          "text": "OR W5.14",
+          "parsed": {
+            "source": "OR W5.14",
+            "mnemonic": "OR",
+            "operands": [
+              "W5.14"
+            ]
+          }
+        },
+        {
+          "line": 1420,
+          "text": "ANDNOT L1_in_N_limit",
+          "parsed": {
+            "source": "ANDNOT L1_in_N_limit",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "L1_in_N_limit"
+            ]
+          }
+        },
+        {
+          "line": 1421,
+          "text": "ANDNOT L1_UP",
+          "parsed": {
+            "source": "ANDNOT L1_UP",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "L1_UP"
+            ]
+          }
+        },
+        {
+          "line": 1422,
+          "text": "OUT L1_DOWN",
+          "parsed": {
+            "source": "OUT L1_DOWN",
+            "mnemonic": "OUT",
+            "operands": [
+              "L1_DOWN"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[11]",
+      "instructions": [
+        {
+          "line": 1436,
+          "text": "LD W6.00",
+          "parsed": {
+            "source": "LD W6.00",
+            "mnemonic": "LD",
+            "operands": [
+              "W6.00"
+            ]
+          }
+        },
+        {
+          "line": 1437,
+          "text": "OR W6.10",
+          "parsed": {
+            "source": "OR W6.10",
+            "mnemonic": "OR",
+            "operands": [
+              "W6.10"
+            ]
+          }
+        },
+        {
+          "line": 1438,
+          "text": "OR W6.11",
+          "parsed": {
+            "source": "OR W6.11",
+            "mnemonic": "OR",
+            "operands": [
+              "W6.11"
+            ]
+          }
+        },
+        {
+          "line": 1439,
+          "text": "OR W6.12",
+          "parsed": {
+            "source": "OR W6.12",
+            "mnemonic": "OR",
+            "operands": [
+              "W6.12"
+            ]
+          }
+        },
+        {
+          "line": 1440,
+          "text": "OR W6.13",
+          "parsed": {
+            "source": "OR W6.13",
+            "mnemonic": "OR",
+            "operands": [
+              "W6.13"
+            ]
+          }
+        },
+        {
+          "line": 1441,
+          "text": "OR W6.14",
+          "parsed": {
+            "source": "OR W6.14",
+            "mnemonic": "OR",
+            "operands": [
+              "W6.14"
+            ]
+          }
+        },
+        {
+          "line": 1442,
+          "text": "ANDNOT L1_in_P_limit",
+          "parsed": {
+            "source": "ANDNOT L1_in_P_limit",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "L1_in_P_limit"
+            ]
+          }
+        },
+        {
+          "line": 1443,
+          "text": "ANDNOT L1_DOWN",
+          "parsed": {
+            "source": "ANDNOT L1_DOWN",
+            "mnemonic": "ANDNOT",
+            "operands": [
+              "L1_DOWN"
+            ]
+          }
+        },
+        {
+          "line": 1444,
+          "text": "OUT L1_UP",
+          "parsed": {
+            "source": "OUT L1_UP",
+            "mnemonic": "OUT",
+            "operands": [
+              "L1_UP"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[12]",
+      "instructions": [
+        {
+          "line": 1458,
+          "text": "LDNOT L1_in_Floor_2",
+          "parsed": {
+            "source": "LDNOT L1_in_Floor_2",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_in_Floor_2"
+            ]
+          }
+        },
+        {
+          "line": 1459,
+          "text": "RSET W5.00",
+          "parsed": {
+            "source": "RSET W5.00",
+            "mnemonic": "RSET",
+            "operands": [
+              "W5.00"
+            ]
+          }
+        },
+        {
+          "line": 1460,
+          "text": "RSET W6.13",
+          "parsed": {
+            "source": "RSET W6.13",
+            "mnemonic": "RSET",
+            "operands": [
+              "W6.13"
+            ]
+          }
+        },
+        {
+          "line": 1461,
+          "text": "RSET W7.02",
+          "parsed": {
+            "source": "RSET W7.02",
+            "mnemonic": "RSET",
+            "operands": [
+              "W7.02"
+            ]
+          }
+        },
+        {
+          "line": 1462,
+          "text": "RSET W7.03",
+          "parsed": {
+            "source": "RSET W7.03",
+            "mnemonic": "RSET",
+            "operands": [
+              "W7.03"
+            ]
+          }
+        },
+        {
+          "line": 1463,
+          "text": "RSET L1_Lamp_lev2",
+          "parsed": {
+            "source": "RSET L1_Lamp_lev2",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_Lamp_lev2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[13]",
+      "instructions": [
+        {
+          "line": 1477,
+          "text": "LDNOT L1_in_Floor_5",
+          "parsed": {
+            "source": "LDNOT L1_in_Floor_5",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_in_Floor_5"
+            ]
+          }
+        },
+        {
+          "line": 1478,
+          "text": "RSET W6.00",
+          "parsed": {
+            "source": "RSET W6.00",
+            "mnemonic": "RSET",
+            "operands": [
+              "W6.00"
+            ]
+          }
+        },
+        {
+          "line": 1479,
+          "text": "RSET W5.13",
+          "parsed": {
+            "source": "RSET W5.13",
+            "mnemonic": "RSET",
+            "operands": [
+              "W5.13"
+            ]
+          }
+        },
+        {
+          "line": 1480,
+          "text": "RSET W7.08",
+          "parsed": {
+            "source": "RSET W7.08",
+            "mnemonic": "RSET",
+            "operands": [
+              "W7.08"
+            ]
+          }
+        },
+        {
+          "line": 1481,
+          "text": "RSET W7.09",
+          "parsed": {
+            "source": "RSET W7.09",
+            "mnemonic": "RSET",
+            "operands": [
+              "W7.09"
+            ]
+          }
+        },
+        {
+          "line": 1482,
+          "text": "RSET L1_Lamp_lev5",
+          "parsed": {
+            "source": "RSET L1_Lamp_lev5",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_Lamp_lev5"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[14]",
+      "instructions": [
+        {
+          "line": 1496,
+          "text": "LD L1_Key_lev3",
+          "parsed": {
+            "source": "LD L1_Key_lev3",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_Key_lev3"
+            ]
+          }
+        },
+        {
+          "line": 1497,
+          "text": "LDNOT L1_in_Floor_4",
+          "parsed": {
+            "source": "LDNOT L1_in_Floor_4",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_in_Floor_4"
+            ]
+          }
+        },
+        {
+          "line": 1498,
+          "text": "ORNOT L1_in_Floor_5",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_5",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_5"
+            ]
+          }
+        },
+        {
+          "line": 1499,
+          "text": "ORNOT L1_in_Floor_6",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_6",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_6"
+            ]
+          }
+        },
+        {
+          "line": 1500,
+          "text": "ANDLD",
+          "parsed": {
+            "source": "ANDLD",
+            "mnemonic": "ANDLD",
+            "operands": []
+          }
+        },
+        {
+          "line": 1501,
+          "text": "SET W5.12",
+          "parsed": {
+            "source": "SET W5.12",
+            "mnemonic": "SET",
+            "operands": [
+              "W5.12"
+            ]
+          }
+        },
+        {
+          "line": 1502,
+          "text": "SET W7.04",
+          "parsed": {
+            "source": "SET W7.04",
+            "mnemonic": "SET",
+            "operands": [
+              "W7.04"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[15]",
+      "instructions": [
+        {
+          "line": 1516,
+          "text": "LD L1_Key_lev3",
+          "parsed": {
+            "source": "LD L1_Key_lev3",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_Key_lev3"
+            ]
+          }
+        },
+        {
+          "line": 1517,
+          "text": "LDNOT L1_in_Floor_1",
+          "parsed": {
+            "source": "LDNOT L1_in_Floor_1",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_in_Floor_1"
+            ]
+          }
+        },
+        {
+          "line": 1518,
+          "text": "ORNOT L1_in_Floor_2",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_2",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_2"
+            ]
+          }
+        },
+        {
+          "line": 1519,
+          "text": "ANDLD",
+          "parsed": {
+            "source": "ANDLD",
+            "mnemonic": "ANDLD",
+            "operands": []
+          }
+        },
+        {
+          "line": 1520,
+          "text": "SET W6.14",
+          "parsed": {
+            "source": "SET W6.14",
+            "mnemonic": "SET",
+            "operands": [
+              "W6.14"
+            ]
+          }
+        },
+        {
+          "line": 1521,
+          "text": "SET W7.05",
+          "parsed": {
+            "source": "SET W7.05",
+            "mnemonic": "SET",
+            "operands": [
+              "W7.05"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[16]",
+      "instructions": [
+        {
+          "line": 1535,
+          "text": "LDNOT L1_in_Floor_3",
+          "parsed": {
+            "source": "LDNOT L1_in_Floor_3",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_in_Floor_3"
+            ]
+          }
+        },
+        {
+          "line": 1536,
+          "text": "RSET W5.12",
+          "parsed": {
+            "source": "RSET W5.12",
+            "mnemonic": "RSET",
+            "operands": [
+              "W5.12"
+            ]
+          }
+        },
+        {
+          "line": 1537,
+          "text": "RSET W6.14",
+          "parsed": {
+            "source": "RSET W6.14",
+            "mnemonic": "RSET",
+            "operands": [
+              "W6.14"
+            ]
+          }
+        },
+        {
+          "line": 1538,
+          "text": "RSET W7.04",
+          "parsed": {
+            "source": "RSET W7.04",
+            "mnemonic": "RSET",
+            "operands": [
+              "W7.04"
+            ]
+          }
+        },
+        {
+          "line": 1539,
+          "text": "RSET W7.05",
+          "parsed": {
+            "source": "RSET W7.05",
+            "mnemonic": "RSET",
+            "operands": [
+              "W7.05"
+            ]
+          }
+        },
+        {
+          "line": 1540,
+          "text": "RSET L1_Lamp_lev3",
+          "parsed": {
+            "source": "RSET L1_Lamp_lev3",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_Lamp_lev3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[17]",
+      "instructions": [
+        {
+          "line": 1554,
+          "text": "LD L1_Key_lev4",
+          "parsed": {
+            "source": "LD L1_Key_lev4",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_Key_lev4"
+            ]
+          }
+        },
+        {
+          "line": 1555,
+          "text": "LDNOT L1_in_Floor_1",
+          "parsed": {
+            "source": "LDNOT L1_in_Floor_1",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_in_Floor_1"
+            ]
+          }
+        },
+        {
+          "line": 1556,
+          "text": "ORNOT L1_in_Floor_2",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_2",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_2"
+            ]
+          }
+        },
+        {
+          "line": 1557,
+          "text": "ORNOT L1_in_Floor_3",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_3",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_3"
+            ]
+          }
+        },
+        {
+          "line": 1558,
+          "text": "ANDLD",
+          "parsed": {
+            "source": "ANDLD",
+            "mnemonic": "ANDLD",
+            "operands": []
+          }
+        },
+        {
+          "line": 1559,
+          "text": "SET W6.12",
+          "parsed": {
+            "source": "SET W6.12",
+            "mnemonic": "SET",
+            "operands": [
+              "W6.12"
+            ]
+          }
+        },
+        {
+          "line": 1560,
+          "text": "SET W7.06",
+          "parsed": {
+            "source": "SET W7.06",
+            "mnemonic": "SET",
+            "operands": [
+              "W7.06"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[18]",
+      "instructions": [
+        {
+          "line": 1574,
+          "text": "LD L1_Key_lev4",
+          "parsed": {
+            "source": "LD L1_Key_lev4",
+            "mnemonic": "LD",
+            "operands": [
+              "L1_Key_lev4"
+            ]
+          }
+        },
+        {
+          "line": 1575,
+          "text": "LDNOT L1_in_Floor_5",
+          "parsed": {
+            "source": "LDNOT L1_in_Floor_5",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_in_Floor_5"
+            ]
+          }
+        },
+        {
+          "line": 1576,
+          "text": "ORNOT L1_in_Floor_6",
+          "parsed": {
+            "source": "ORNOT L1_in_Floor_6",
+            "mnemonic": "ORNOT",
+            "operands": [
+              "L1_in_Floor_6"
+            ]
+          }
+        },
+        {
+          "line": 1577,
+          "text": "ANDLD",
+          "parsed": {
+            "source": "ANDLD",
+            "mnemonic": "ANDLD",
+            "operands": []
+          }
+        },
+        {
+          "line": 1578,
+          "text": "SET W5.14",
+          "parsed": {
+            "source": "SET W5.14",
+            "mnemonic": "SET",
+            "operands": [
+              "W5.14"
+            ]
+          }
+        },
+        {
+          "line": 1579,
+          "text": "SET W7.07",
+          "parsed": {
+            "source": "SET W7.07",
+            "mnemonic": "SET",
+            "operands": [
+              "W7.07"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[19]",
+      "instructions": [
+        {
+          "line": 1593,
+          "text": "LDNOT L1_in_Floor_4",
+          "parsed": {
+            "source": "LDNOT L1_in_Floor_4",
+            "mnemonic": "LDNOT",
+            "operands": [
+              "L1_in_Floor_4"
+            ]
+          }
+        },
+        {
+          "line": 1594,
+          "text": "RSET W6.12",
+          "parsed": {
+            "source": "RSET W6.12",
+            "mnemonic": "RSET",
+            "operands": [
+              "W6.12"
+            ]
+          }
+        },
+        {
+          "line": 1595,
+          "text": "RSET W5.14",
+          "parsed": {
+            "source": "RSET W5.14",
+            "mnemonic": "RSET",
+            "operands": [
+              "W5.14"
+            ]
+          }
+        },
+        {
+          "line": 1596,
+          "text": "RSET W7.06",
+          "parsed": {
+            "source": "RSET W7.06",
+            "mnemonic": "RSET",
+            "operands": [
+              "W7.06"
+            ]
+          }
+        },
+        {
+          "line": 1597,
+          "text": "RSET W7.07",
+          "parsed": {
+            "source": "RSET W7.07",
+            "mnemonic": "RSET",
+            "operands": [
+              "W7.07"
+            ]
+          }
+        },
+        {
+          "line": 1598,
+          "text": "RSET L1_Lamp_lev4",
+          "parsed": {
+            "source": "RSET L1_Lamp_lev4",
+            "mnemonic": "RSET",
+            "operands": [
+              "L1_Lamp_lev4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[20]",
+      "instructions": [
+        {
+          "line": 1612,
+          "text": "LD W7.02",
+          "parsed": {
+            "source": "LD W7.02",
+            "mnemonic": "LD",
+            "operands": [
+              "W7.02"
+            ]
+          }
+        },
+        {
+          "line": 1613,
+          "text": "OR W7.03",
+          "parsed": {
+            "source": "OR W7.03",
+            "mnemonic": "OR",
+            "operands": [
+              "W7.03"
+            ]
+          }
+        },
+        {
+          "line": 1614,
+          "text": "SET L1_Lamp_lev2",
+          "parsed": {
+            "source": "SET L1_Lamp_lev2",
+            "mnemonic": "SET",
+            "operands": [
+              "L1_Lamp_lev2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[21]",
+      "instructions": [
+        {
+          "line": 1628,
+          "text": "LD W7.04",
+          "parsed": {
+            "source": "LD W7.04",
+            "mnemonic": "LD",
+            "operands": [
+              "W7.04"
+            ]
+          }
+        },
+        {
+          "line": 1629,
+          "text": "OR W7.05",
+          "parsed": {
+            "source": "OR W7.05",
+            "mnemonic": "OR",
+            "operands": [
+              "W7.05"
+            ]
+          }
+        },
+        {
+          "line": 1630,
+          "text": "SET L1_Lamp_lev3",
+          "parsed": {
+            "source": "SET L1_Lamp_lev3",
+            "mnemonic": "SET",
+            "operands": [
+              "L1_Lamp_lev3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[22]",
+      "instructions": [
+        {
+          "line": 1644,
+          "text": "LD W7.06",
+          "parsed": {
+            "source": "LD W7.06",
+            "mnemonic": "LD",
+            "operands": [
+              "W7.06"
+            ]
+          }
+        },
+        {
+          "line": 1645,
+          "text": "OR W7.07",
+          "parsed": {
+            "source": "OR W7.07",
+            "mnemonic": "OR",
+            "operands": [
+              "W7.07"
+            ]
+          }
+        },
+        {
+          "line": 1646,
+          "text": "SET L1_Lamp_lev4",
+          "parsed": {
+            "source": "SET L1_Lamp_lev4",
+            "mnemonic": "SET",
+            "operands": [
+              "L1_Lamp_lev4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[23]",
+      "instructions": [
+        {
+          "line": 1660,
+          "text": "LD W7.08",
+          "parsed": {
+            "source": "LD W7.08",
+            "mnemonic": "LD",
+            "operands": [
+              "W7.08"
+            ]
+          }
+        },
+        {
+          "line": 1661,
+          "text": "OR W7.09",
+          "parsed": {
+            "source": "OR W7.09",
+            "mnemonic": "OR",
+            "operands": [
+              "W7.09"
+            ]
+          }
+        },
+        {
+          "line": 1662,
+          "text": "SET L1_Lamp_lev5",
+          "parsed": {
+            "source": "SET L1_Lamp_lev5",
+            "mnemonic": "SET",
+            "operands": [
+              "L1_Lamp_lev5"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Resource[0].Programs.Program[1].Sections.Sec[2].ProgramData.R[0]",
+      "instructions": [
+        {
+          "line": 1698,
+          "text": "END(001)",
+          "parsed": {
+            "source": "END(001)",
+            "mnemonic": "END",
+            "function": "001",
+            "operands": []
+          }
+        }
+      ]
+    }
+  ],
+  "mnemonics": {
+    "AND": 15,
+    "ANDLD": 10,
+    "ANDNOT": 15,
+    "END(001)": 2,
+    "LD": 37,
+    "LDNOT": 17,
+    "OR": 15,
+    "ORLD": 3,
+    "ORNOT": 20,
+    "OUT": 7,
+    "RSET": 44,
+    "SET": 36,
+    "TIM": 1,
+    "TIMH(015)": 6,
+    "UP(521)": 3
+  },
+  "warnings": [
+    "Native executable encoding and CPU configuration have not been verified; this is source inspection, not a deployable artifact."
+  ]
+}

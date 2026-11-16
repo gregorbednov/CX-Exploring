@@ -1,0 +1,4 @@
+2026-11-14 16:06:10 INFO  ExportCJ1Functions.java> Exported ??0InstructionInst@@QAE@XZ at 1216a25a  
+2026-11-14 16:06:10 INFO  ExportCJ1Functions.java> Exported ?EncodeOperands@InstructionInst@@QAEXPAVPLC_KBase@@PAVCStringArray@@W4ePROG_TYPE@OMRONCXPKBASECOMPLib@@@Z at 1216dc87  
+2026-11-14 16:06:15 INFO  ExportCJ1Functions.java> Exported ?OperandEncode@CInstruction@@QAEIPAVPLC_KBase@@PAVInstructionInst@@PAVCString@@HW4ePROG_TYPE@OMRONCXPKBASECOMPLib@@@Z at 12032d70  
+2026-11-14 16:06:16 INFO  ExportCJ1Functions.java> Exported ?NormaliseAddressAsBit@PLC_KBase@@QAEHABVCString@@AAV2@@Z at 12012840  

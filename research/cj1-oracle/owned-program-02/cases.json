@@ -1,0 +1,36 @@
+[
+  {
+    "mnemonic": "NOP",
+    "programInstructions": [
+      {
+        "operands": [],
+        "mnemonic": "END"
+      }
+    ],
+    "operands": [],
+    "id": "end"
+  },
+  {
+    "mnemonic": "NOP",
+    "programInstructions": [
+      {
+        "operands": [
+          "W0.00"
+        ],
+        "mnemonic": "LD"
+      },
+      {
+        "operands": [
+          "W0.01"
+        ],
+        "mnemonic": "OUT"
+      },
+      {
+        "operands": [],
+        "mnemonic": "END"
+      }
+    ],
+    "operands": [],
+    "id": "direct"
+  }
+]

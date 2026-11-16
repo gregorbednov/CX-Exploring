@@ -1,0 +1,2 @@
+2026-11-15 00:36:00 INFO  ExportCJ1Functions.java> Exported ?GetSLForSectionSeperator@PLC_KBase@@QAEHAAVCString@@AAVCStringArray@@PAW4IsotopeType@@@Z at 121cb520  
+2026-11-15 00:36:00 INFO  ExportCJ1Functions.java> Exported ?HasDownloadableProgramName@PLC_KBase@@QAEHXZ at 121cb4e1  

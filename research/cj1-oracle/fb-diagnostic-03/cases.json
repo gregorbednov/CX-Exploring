@@ -1,0 +1,51 @@
+[
+  {
+    "id": "default",
+    "mnemonic": "NOP",
+    "operands": [],
+    "programInstructions": [
+      {
+        "operands": [],
+        "mnemonic": "END"
+      }
+    ],
+    "programCII": true,
+    "programFile": true,
+    "memorySettings": {
+      "bases": [
+        {
+          "size": 1024,
+          "address": "T3072"
+        },
+        {
+          "size": 1024,
+          "address": "C3072"
+        },
+        {
+          "size": 0,
+          "address": "DIFF8191"
+        },
+        {
+          "size": 896,
+          "address": "H512"
+        },
+        {
+          "size": 128,
+          "address": "H1408"
+        }
+      ],
+      "stack": {
+        "address": "AC0",
+        "firstSize": 64,
+        "totalSize": 1536
+      },
+      "definition": true
+    },
+    "headerOptions": {
+      "extendedTIMHold": false,
+      "copyProhibited": false,
+      "independentIRDR": false,
+      "overwriteProhibited": false
+    }
+  }
+]

@@ -1,0 +1,6 @@
+2026-11-16 03:52:42 INFO  ExportCJ1Functions.java> Exported ?SetBaseRegister@PLC_KBase@@QAEHHPAVCString@@H@Z at 121ce5b2  
+2026-11-16 03:52:43 INFO  ExportCJ1Functions.java> Exported ?SetStackRegister@PLC_KBase@@QAEHPAVCString@@HH@Z at 121ce6f1  
+2026-11-16 03:52:43 INFO  ExportCJ1Functions.java> Exported ?GetBaseRegister@PLC_KBase@@QAEHHPAVCString@@PAH@Z at 121ce6a1  
+2026-11-16 03:52:43 INFO  ExportCJ1Functions.java> Exported ?GetBaseRegisterAddressAndSize@PLC_KBase@@QAEHHAAH0@Z at 121d0137  
+2026-11-16 03:52:43 INFO  ExportCJ1Functions.java> Exported ?IsAutoAllocationMemoryEnabled@PLC_KBase@@QBEHXZ at 12012b20  
+2026-11-16 03:52:43 INFO  ExportCJ1Functions.java> Exported ?SetAutoAllocationMemoryEnabled@PLC_KBase@@QAEXH@Z at 12012b40  

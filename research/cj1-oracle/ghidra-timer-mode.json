@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "engine": "ghidra",
+  "engineVersion": "12.1.4",
+  "sourceSHA256": "a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141",
+  "language": "x86:LE:32:default",
+  "imageBase": "12000000",
+  "status": "research-only; CPU encoding unverified",
+  "analysisMode": "selected-functions; no whole-program auto-analysis",
+  "limitations": "Types and calling conventions may be incomplete; compare assembly before assigning semantics.",
+  "functions": [
+    {
+      "requestedAddress": "121cf6b3",
+      "entry": "121cf6b3",
+      "name": "?SetTimerCounterModeBcd@PLC_KBase@@QAEXXZ",
+      "signature": "undefined ?SetTimerCounterModeBcd@PLC_KBase@@QAEXXZ(void)",
+      "instructions": [
+        {
+          "address": "121cf6b3",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "121cf6b4",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "121cf6b6",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "121cf6b7",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "121cf6ba",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "121cf6bd",
+          "text": "MOV dword ptr [EAX + 0x2a0],0x1"
+        },
+        {
+          "address": "121cf6c7",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "121cf6c9",
+          "text": "POP EBP"
+        },
+        {
+          "address": "121cf6ca",
+          "text": "RET"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __fastcall _SetTimerCounterModeBcd_PLC_KBase__QAEXXZ(int param_1)\r\n\r\n{\r\n                    /* 0x1cf6b3  604  ?SetTimerCounterModeBcd@PLC_KBase@@QAEXXZ */\r\n  *(undefined4 *)(param_1 + 0x2a0) \u003d 1;\r\n  return;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "121cf6cb",
+      "entry": "121cf6cb",
+      "name": "?SetTimerCounterModeHex@PLC_KBase@@QAEXXZ",
+      "signature": "undefined ?SetTimerCounterModeHex@PLC_KBase@@QAEXXZ(void)",
+      "instructions": [
+        {
+          "address": "121cf6cb",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "121cf6cc",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "121cf6ce",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "121cf6cf",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "121cf6d2",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "121cf6d5",
+          "text": "MOV dword ptr [EAX + 0x2a0],0x0"
+        },
+        {
+          "address": "121cf6df",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "121cf6e1",
+          "text": "POP EBP"
+        },
+        {
+          "address": "121cf6e2",
+          "text": "RET"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __fastcall _SetTimerCounterModeHex_PLC_KBase__QAEXXZ(int param_1)\r\n\r\n{\r\n                    /* 0x1cf6cb  605  ?SetTimerCounterModeHex@PLC_KBase@@QAEXXZ */\r\n  *(undefined4 *)(param_1 + 0x2a0) \u003d 0;\r\n  return;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "120125e0",
+      "entry": "120125e0",
+      "name": "?IsTimerCounterModeBcd@PLC_KBase@@QAEHXZ",
+      "signature": "undefined ?IsTimerCounterModeBcd@PLC_KBase@@QAEHXZ(void)",
+      "instructions": [
+        {
+          "address": "120125e0",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "120125e1",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "120125e3",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "120125e4",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "120125e7",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "120125ea",
+          "text": "MOV EAX,dword ptr [EAX + 0x2a0]"
+        },
+        {
+          "address": "120125f0",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "120125f2",
+          "text": "POP EBP"
+        },
+        {
+          "address": "120125f3",
+          "text": "RET"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nundefined4 __fastcall _IsTimerCounterModeBcd_PLC_KBase__QAEHXZ(int param_1)\r\n\r\n{\r\n                    /* 0x125e0  477  ?IsTimerCounterModeBcd@PLC_KBase@@QAEHXZ */\r\n  return *(undefined4 *)(param_1 + 0x2a0);\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "12012600",
+      "entry": "12012600",
+      "name": "?IsTimerCounterModeBin@PLC_KBase@@QAEHXZ",
+      "signature": "undefined ?IsTimerCounterModeBin@PLC_KBase@@QAEHXZ(void)",
+      "instructions": [
+        {
+          "address": "12012600",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "12012601",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "12012603",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12012604",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "12012607",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "1201260a",
+          "text": "XOR ECX,ECX"
+        },
+        {
+          "address": "1201260c",
+          "text": "CMP dword ptr [EAX + 0x2a0],0x0"
+        },
+        {
+          "address": "12012613",
+          "text": "SETZ CL"
+        },
+        {
+          "address": "12012616",
+          "text": "MOV EAX,ECX"
+        },
+        {
+          "address": "12012618",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "1201261a",
+          "text": "POP EBP"
+        },
+        {
+          "address": "1201261b",
+          "text": "RET"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nbool __fastcall _IsTimerCounterModeBin_PLC_KBase__QAEHXZ(int param_1)\r\n\r\n{\r\n                    /* 0x12600  478  ?IsTimerCounterModeBin@PLC_KBase@@QAEHXZ */\r\n  return *(int *)(param_1 + 0x2a0) \u003d\u003d 0;\r\n}\r\n\r\n"
+    }
+  ]
+}

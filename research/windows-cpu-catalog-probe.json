@@ -1,0 +1,68 @@
+﻿[
+    {
+        "InitialiseResult":  1,
+        "Device":  "CJ1M",
+        "Instructions":  [
+                             {
+                                 "Instruction":  "LD",
+                                 "Operands":  0
+                             },
+                             {
+                                 "Instruction":  "OUT",
+                                 "Operands":  0
+                             },
+                             {
+                                 "Instruction":  "END(001)",
+                                 "Operands":  0
+                             },
+                             {
+                                 "Instruction":  "TIMH(015)",
+                                 "Operands":  2
+                             },
+                             {
+                                 "Instruction":  "UP(521)",
+                                 "Operands":  0
+                             },
+                             {
+                                 "Instruction":  "MOV(021)",
+                                 "Operands":  2
+                             }
+                         ],
+        "TRBits":  16,
+        "StackSize":  16,
+        "CPU":  "CPU21"
+    },
+    {
+        "InitialiseResult":  1,
+        "Device":  "CJ1H-H",
+        "Instructions":  [
+                             {
+                                 "Instruction":  "LD",
+                                 "Operands":  0
+                             },
+                             {
+                                 "Instruction":  "OUT",
+                                 "Operands":  0
+                             },
+                             {
+                                 "Instruction":  "END(001)",
+                                 "Operands":  0
+                             },
+                             {
+                                 "Instruction":  "TIMH(015)",
+                                 "Operands":  2
+                             },
+                             {
+                                 "Instruction":  "UP(521)",
+                                 "Operands":  0
+                             },
+                             {
+                                 "Instruction":  "MOV(021)",
+                                 "Operands":  2
+                             }
+                         ],
+        "TRBits":  16,
+        "StackSize":  16,
+        "CPU":  "CPU65"
+    }
+]

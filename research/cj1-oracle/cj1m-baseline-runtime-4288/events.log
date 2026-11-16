@@ -1,0 +1,4 @@
+CJ1_ORACLE {"schemaVersion":1,"sequence":0,"kind":"module","pid":4288,"thread":8228,"name":"CX-Pdata.dll","base":"0x12000000","path":"C:\\Program Files (x86)\\OMRON\\CX-One\\CX-Programmer\\CX-Pdata.dll","size":3268608,"arch":"ia32","expectedSHA256":"a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141"}
+CJ1_ORACLE {"schemaVersion":1,"sequence":1,"kind":"ready","pid":4288,"thread":8228,"hooks":["FindPLCAndInitialise","DoFunctionCheck","EncodeFunction","GetProgramBinary","InstructionInst::Serialize","CompileMultipleProgramsAndProduceBinaryFile"]}
+CJ1_ORACLE {"schemaVersion":1,"sequence":2,"kind":"observer-started","pid":4288,"thread":8228,"waitingFor":"CX-Pdata.dll"}
+CJ1_ORACLE {"schemaVersion":1,"sequence":3,"kind":"capture-ended","pid":4288,"thread":8228,"totalBytes":0,"droppedEvents":0}

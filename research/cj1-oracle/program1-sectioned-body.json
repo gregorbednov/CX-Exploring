@@ -1,0 +1,1634 @@
+{
+  "schemaVersion": 1,
+  "format": "cj1-sectioned-program-containers",
+  "sourceSHA256": "b819ef1bbc3e7179dccb021b382410b807e164d4fd5c1c07ac14e356ff4dcef0",
+  "program": "Resource[0].Programs.Program[1]",
+  "model": "CJ1M CPU21",
+  "timerCounterMode": "bcd",
+  "body": {
+    "words": [
+      2990539008,
+      1631641261,
+      1698750125,
+      3791912970,
+      3794010132,
+      3802398739,
+      3802398738,
+      3802398736,
+      3802398737,
+      3810525184,
+      4031111258,
+      4030988340,
+      3794010133,
+      4033208410,
+      4033085492,
+      3791912975,
+      3794010129,
+      3802398738,
+      3802398739,
+      3802398740,
+      3802398741,
+      3810525184,
+      4031111274,
+      4030988337,
+      3794010128,
+      4033208426,
+      4033085489,
+      3791912982,
+      4033208411,
+      3791912983,
+      4033208427,
+      3791912972,
+      3794010129,
+      3802398738,
+      3802398739,
+      3802398736,
+      3810525184,
+      4031111248,
+      4031111282,
+      3791912972,
+      3798204437,
+      4031111277,
+      4031111283,
+      3791912973,
+      3794010131,
+      3802398740,
+      3802398741,
+      3802398738,
+      3810525184,
+      4031111264,
+      4031111288,
+      3791912973,
+      3798204432,
+      4031111261,
+      4031111289,
+      3792035920,
+      3800424538,
+      3800424539,
+      3800424540,
+      3800424541,
+      3800424542,
+      3798204438,
+      3798327297,
+      4194689024,
+      3792035936,
+      3800424554,
+      3800424555,
+      3800424556,
+      3800424557,
+      3800424558,
+      3798204439,
+      3798327296,
+      4194689025,
+      3794010132,
+      4033208400,
+      4033208429,
+      4033208434,
+      4033208435,
+      4033085490,
+      3794010129,
+      4033208416,
+      4033208413,
+      4033208440,
+      4033208441,
+      4033085491,
+      3791912974,
+      3794010130,
+      3802398737,
+      3802398736,
+      3810525184,
+      4031111260,
+      4031111284,
+      3791912974,
+      3794010133,
+      3802398740,
+      3810525184,
+      4031111278,
+      4031111285,
+      3794010131,
+      4033208412,
+      4033208430,
+      4033208436,
+      4033208437,
+      4033085488,
+      3791912971,
+      3794010133,
+      3802398740,
+      3802398739,
+      3810525184,
+      4031111276,
+      4031111286,
+      3791912971,
+      3794010129,
+      3802398736,
+      3810525184,
+      4031111262,
+      4031111287,
+      3794010130,
+      4033208428,
+      4033208414,
+      4033208438,
+      4033208439,
+      4033085493,
+      3792035954,
+      3800424563,
+      4030988338,
+      3792035956,
+      3800424565,
+      4030988336,
+      3792035958,
+      3800424567,
+      4030988341,
+      3792035960,
+      3800424569,
+      4030988339,
+      2990539008,
+      1631641261,
+      1698750125,
+      3145728001
+    ],
+    "spans": [
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1232,
+        "offsetWords": 3,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1233,
+        "offsetWords": 4,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1234,
+        "offsetWords": 5,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1235,
+        "offsetWords": 6,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1236,
+        "offsetWords": 7,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1237,
+        "offsetWords": 8,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1238,
+        "offsetWords": 9,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1239,
+        "offsetWords": 10,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1240,
+        "offsetWords": 11,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[1]",
+        "line": 1254,
+        "offsetWords": 12,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[1]",
+        "line": 1255,
+        "offsetWords": 13,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[1]",
+        "line": 1256,
+        "offsetWords": 14,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1270,
+        "offsetWords": 15,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1271,
+        "offsetWords": 16,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1272,
+        "offsetWords": 17,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1273,
+        "offsetWords": 18,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1274,
+        "offsetWords": 19,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1275,
+        "offsetWords": 20,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1276,
+        "offsetWords": 21,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1277,
+        "offsetWords": 22,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1278,
+        "offsetWords": 23,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[3]",
+        "line": 1292,
+        "offsetWords": 24,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[3]",
+        "line": 1293,
+        "offsetWords": 25,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[3]",
+        "line": 1294,
+        "offsetWords": 26,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[4]",
+        "line": 1308,
+        "offsetWords": 27,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[4]",
+        "line": 1309,
+        "offsetWords": 28,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[5]",
+        "line": 1323,
+        "offsetWords": 29,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[5]",
+        "line": 1324,
+        "offsetWords": 30,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[6]",
+        "line": 1338,
+        "offsetWords": 31,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[6]",
+        "line": 1339,
+        "offsetWords": 32,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[6]",
+        "line": 1340,
+        "offsetWords": 33,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[6]",
+        "line": 1341,
+        "offsetWords": 34,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[6]",
+        "line": 1342,
+        "offsetWords": 35,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[6]",
+        "line": 1343,
+        "offsetWords": 36,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[6]",
+        "line": 1344,
+        "offsetWords": 37,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[6]",
+        "line": 1345,
+        "offsetWords": 38,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[7]",
+        "line": 1359,
+        "offsetWords": 39,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[7]",
+        "line": 1360,
+        "offsetWords": 40,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[7]",
+        "line": 1361,
+        "offsetWords": 41,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[7]",
+        "line": 1362,
+        "offsetWords": 42,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[8]",
+        "line": 1376,
+        "offsetWords": 43,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[8]",
+        "line": 1377,
+        "offsetWords": 44,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[8]",
+        "line": 1378,
+        "offsetWords": 45,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[8]",
+        "line": 1379,
+        "offsetWords": 46,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[8]",
+        "line": 1380,
+        "offsetWords": 47,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[8]",
+        "line": 1381,
+        "offsetWords": 48,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[8]",
+        "line": 1382,
+        "offsetWords": 49,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[8]",
+        "line": 1383,
+        "offsetWords": 50,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[9]",
+        "line": 1397,
+        "offsetWords": 51,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[9]",
+        "line": 1398,
+        "offsetWords": 52,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[9]",
+        "line": 1399,
+        "offsetWords": 53,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[9]",
+        "line": 1400,
+        "offsetWords": 54,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[10]",
+        "line": 1414,
+        "offsetWords": 55,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[10]",
+        "line": 1415,
+        "offsetWords": 56,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[10]",
+        "line": 1416,
+        "offsetWords": 57,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[10]",
+        "line": 1417,
+        "offsetWords": 58,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[10]",
+        "line": 1418,
+        "offsetWords": 59,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[10]",
+        "line": 1419,
+        "offsetWords": 60,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[10]",
+        "line": 1420,
+        "offsetWords": 61,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[10]",
+        "line": 1421,
+        "offsetWords": 62,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[10]",
+        "line": 1422,
+        "offsetWords": 63,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[11]",
+        "line": 1436,
+        "offsetWords": 64,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[11]",
+        "line": 1437,
+        "offsetWords": 65,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[11]",
+        "line": 1438,
+        "offsetWords": 66,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[11]",
+        "line": 1439,
+        "offsetWords": 67,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[11]",
+        "line": 1440,
+        "offsetWords": 68,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[11]",
+        "line": 1441,
+        "offsetWords": 69,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[11]",
+        "line": 1442,
+        "offsetWords": 70,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[11]",
+        "line": 1443,
+        "offsetWords": 71,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[11]",
+        "line": 1444,
+        "offsetWords": 72,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[12]",
+        "line": 1458,
+        "offsetWords": 73,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[12]",
+        "line": 1459,
+        "offsetWords": 74,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[12]",
+        "line": 1460,
+        "offsetWords": 75,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[12]",
+        "line": 1461,
+        "offsetWords": 76,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[12]",
+        "line": 1462,
+        "offsetWords": 77,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[12]",
+        "line": 1463,
+        "offsetWords": 78,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[13]",
+        "line": 1477,
+        "offsetWords": 79,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[13]",
+        "line": 1478,
+        "offsetWords": 80,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[13]",
+        "line": 1479,
+        "offsetWords": 81,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[13]",
+        "line": 1480,
+        "offsetWords": 82,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[13]",
+        "line": 1481,
+        "offsetWords": 83,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[13]",
+        "line": 1482,
+        "offsetWords": 84,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[14]",
+        "line": 1496,
+        "offsetWords": 85,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[14]",
+        "line": 1497,
+        "offsetWords": 86,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[14]",
+        "line": 1498,
+        "offsetWords": 87,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[14]",
+        "line": 1499,
+        "offsetWords": 88,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[14]",
+        "line": 1500,
+        "offsetWords": 89,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[14]",
+        "line": 1501,
+        "offsetWords": 90,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[14]",
+        "line": 1502,
+        "offsetWords": 91,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[15]",
+        "line": 1516,
+        "offsetWords": 92,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[15]",
+        "line": 1517,
+        "offsetWords": 93,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[15]",
+        "line": 1518,
+        "offsetWords": 94,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[15]",
+        "line": 1519,
+        "offsetWords": 95,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[15]",
+        "line": 1520,
+        "offsetWords": 96,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[15]",
+        "line": 1521,
+        "offsetWords": 97,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[16]",
+        "line": 1535,
+        "offsetWords": 98,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[16]",
+        "line": 1536,
+        "offsetWords": 99,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[16]",
+        "line": 1537,
+        "offsetWords": 100,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[16]",
+        "line": 1538,
+        "offsetWords": 101,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[16]",
+        "line": 1539,
+        "offsetWords": 102,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[16]",
+        "line": 1540,
+        "offsetWords": 103,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[17]",
+        "line": 1554,
+        "offsetWords": 104,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[17]",
+        "line": 1555,
+        "offsetWords": 105,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[17]",
+        "line": 1556,
+        "offsetWords": 106,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[17]",
+        "line": 1557,
+        "offsetWords": 107,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[17]",
+        "line": 1558,
+        "offsetWords": 108,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[17]",
+        "line": 1559,
+        "offsetWords": 109,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[17]",
+        "line": 1560,
+        "offsetWords": 110,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[18]",
+        "line": 1574,
+        "offsetWords": 111,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[18]",
+        "line": 1575,
+        "offsetWords": 112,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[18]",
+        "line": 1576,
+        "offsetWords": 113,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[18]",
+        "line": 1577,
+        "offsetWords": 114,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[18]",
+        "line": 1578,
+        "offsetWords": 115,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[18]",
+        "line": 1579,
+        "offsetWords": 116,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[19]",
+        "line": 1593,
+        "offsetWords": 117,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[19]",
+        "line": 1594,
+        "offsetWords": 118,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[19]",
+        "line": 1595,
+        "offsetWords": 119,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[19]",
+        "line": 1596,
+        "offsetWords": 120,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[19]",
+        "line": 1597,
+        "offsetWords": 121,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[19]",
+        "line": 1598,
+        "offsetWords": 122,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[20]",
+        "line": 1612,
+        "offsetWords": 123,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[20]",
+        "line": 1613,
+        "offsetWords": 124,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[20]",
+        "line": 1614,
+        "offsetWords": 125,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[21]",
+        "line": 1628,
+        "offsetWords": 126,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[21]",
+        "line": 1629,
+        "offsetWords": 127,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[21]",
+        "line": 1630,
+        "offsetWords": 128,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[22]",
+        "line": 1644,
+        "offsetWords": 129,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[22]",
+        "line": 1645,
+        "offsetWords": 130,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[22]",
+        "line": 1646,
+        "offsetWords": 131,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[23]",
+        "line": 1660,
+        "offsetWords": 132,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[23]",
+        "line": 1661,
+        "offsetWords": 133,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[23]",
+        "line": 1662,
+        "offsetWords": 134,
+        "lengthWords": 1
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[2].ProgramData.R[0]",
+        "line": 1698,
+        "offsetWords": 138,
+        "lengthWords": 1
+      }
+    ],
+    "warnings": [],
+    "maxLogicDepth": 2,
+    "hasEnd": true,
+    "bindings": [
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1232,
+        "operand": 0,
+        "name": "L1_Key_lev1",
+        "address": "0.10",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1142
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1233,
+        "operand": 0,
+        "name": "L1_in_Floor_2",
+        "address": "1.04",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1169
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1234,
+        "operand": 0,
+        "name": "L1_in_Floor_3",
+        "address": "1.03",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1170
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1235,
+        "operand": 0,
+        "name": "L1_in_Floor_4",
+        "address": "1.02",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1171
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1236,
+        "operand": 0,
+        "name": "L1_in_Floor_6",
+        "address": "1.00",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1173
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1237,
+        "operand": 0,
+        "name": "L1_in_Floor_5",
+        "address": "1.01",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1172
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[0]",
+        "line": 1240,
+        "operand": 0,
+        "name": "L1_Lamp_lev1",
+        "address": "3.04",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1160
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[1]",
+        "line": 1254,
+        "operand": 0,
+        "name": "L1_in_Floor_1",
+        "address": "1.05",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1168
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[1]",
+        "line": 1256,
+        "operand": 0,
+        "name": "L1_Lamp_lev1",
+        "address": "3.04",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1160
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1270,
+        "operand": 0,
+        "name": "L1_Key_lev6",
+        "address": "0.15",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1157
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1271,
+        "operand": 0,
+        "name": "L1_in_Floor_5",
+        "address": "1.01",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1172
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1272,
+        "operand": 0,
+        "name": "L1_in_Floor_4",
+        "address": "1.02",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1171
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1273,
+        "operand": 0,
+        "name": "L1_in_Floor_3",
+        "address": "1.03",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1170
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1274,
+        "operand": 0,
+        "name": "L1_in_Floor_2",
+        "address": "1.04",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1169
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1275,
+        "operand": 0,
+        "name": "L1_in_Floor_1",
+        "address": "1.05",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1168
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[2]",
+        "line": 1278,
+        "operand": 0,
+        "name": "L1_Lamp_lev6",
+        "address": "3.01",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1165
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[3]",
+        "line": 1292,
+        "operand": 0,
+        "name": "L1_in_Floor_6",
+        "address": "1.00",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1173
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[3]",
+        "line": 1294,
+        "operand": 0,
+        "name": "L1_Lamp_lev6",
+        "address": "3.01",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1165
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[4]",
+        "line": 1308,
+        "operand": 0,
+        "name": "L1_in_N_limit",
+        "address": "1.06",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1174
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[5]",
+        "line": 1323,
+        "operand": 0,
+        "name": "L1_in_P_limit",
+        "address": "1.07",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1175
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[6]",
+        "line": 1338,
+        "operand": 0,
+        "name": "L1_Key_lev2",
+        "address": "0.12",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1145
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[6]",
+        "line": 1339,
+        "operand": 0,
+        "name": "L1_in_Floor_5",
+        "address": "1.01",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1172
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[6]",
+        "line": 1340,
+        "operand": 0,
+        "name": "L1_in_Floor_4",
+        "address": "1.02",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1171
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[6]",
+        "line": 1341,
+        "operand": 0,
+        "name": "L1_in_Floor_3",
+        "address": "1.03",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1170
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[6]",
+        "line": 1342,
+        "operand": 0,
+        "name": "L1_in_Floor_6",
+        "address": "1.00",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1173
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[7]",
+        "line": 1359,
+        "operand": 0,
+        "name": "L1_Key_lev2",
+        "address": "0.12",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1145
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[7]",
+        "line": 1360,
+        "operand": 0,
+        "name": "L1_in_Floor_1",
+        "address": "1.05",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1168
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[8]",
+        "line": 1376,
+        "operand": 0,
+        "name": "L1_Key_lev5",
+        "address": "0.13",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1154
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[8]",
+        "line": 1377,
+        "operand": 0,
+        "name": "L1_in_Floor_3",
+        "address": "1.03",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1170
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[8]",
+        "line": 1378,
+        "operand": 0,
+        "name": "L1_in_Floor_2",
+        "address": "1.04",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1169
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[8]",
+        "line": 1379,
+        "operand": 0,
+        "name": "L1_in_Floor_1",
+        "address": "1.05",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1168
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[8]",
+        "line": 1380,
+        "operand": 0,
+        "name": "L1_in_Floor_4",
+        "address": "1.02",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1171
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[9]",
+        "line": 1397,
+        "operand": 0,
+        "name": "L1_Key_lev5",
+        "address": "0.13",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1154
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[9]",
+        "line": 1398,
+        "operand": 0,
+        "name": "L1_in_Floor_6",
+        "address": "1.00",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1173
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[10]",
+        "line": 1420,
+        "operand": 0,
+        "name": "L1_in_N_limit",
+        "address": "1.06",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1174
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[10]",
+        "line": 1421,
+        "operand": 0,
+        "name": "L1_UP",
+        "address": "W0.01",
+        "dataType": "BOOL",
+        "scope": "Resource[0]",
+        "declarationLine": 466
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[10]",
+        "line": 1422,
+        "operand": 0,
+        "name": "L1_DOWN",
+        "address": "W0.00",
+        "dataType": "BOOL",
+        "scope": "Resource[0]",
+        "declarationLine": 465
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[11]",
+        "line": 1442,
+        "operand": 0,
+        "name": "L1_in_P_limit",
+        "address": "1.07",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1175
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[11]",
+        "line": 1443,
+        "operand": 0,
+        "name": "L1_DOWN",
+        "address": "W0.00",
+        "dataType": "BOOL",
+        "scope": "Resource[0]",
+        "declarationLine": 465
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[11]",
+        "line": 1444,
+        "operand": 0,
+        "name": "L1_UP",
+        "address": "W0.01",
+        "dataType": "BOOL",
+        "scope": "Resource[0]",
+        "declarationLine": 466
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[12]",
+        "line": 1458,
+        "operand": 0,
+        "name": "L1_in_Floor_2",
+        "address": "1.04",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1169
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[12]",
+        "line": 1463,
+        "operand": 0,
+        "name": "L1_Lamp_lev2",
+        "address": "3.02",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1161
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[13]",
+        "line": 1477,
+        "operand": 0,
+        "name": "L1_in_Floor_5",
+        "address": "1.01",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1172
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[13]",
+        "line": 1482,
+        "operand": 0,
+        "name": "L1_Lamp_lev5",
+        "address": "3.03",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1164
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[14]",
+        "line": 1496,
+        "operand": 0,
+        "name": "L1_Key_lev3",
+        "address": "0.14",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1148
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[14]",
+        "line": 1497,
+        "operand": 0,
+        "name": "L1_in_Floor_4",
+        "address": "1.02",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1171
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[14]",
+        "line": 1498,
+        "operand": 0,
+        "name": "L1_in_Floor_5",
+        "address": "1.01",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1172
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[14]",
+        "line": 1499,
+        "operand": 0,
+        "name": "L1_in_Floor_6",
+        "address": "1.00",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1173
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[15]",
+        "line": 1516,
+        "operand": 0,
+        "name": "L1_Key_lev3",
+        "address": "0.14",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1148
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[15]",
+        "line": 1517,
+        "operand": 0,
+        "name": "L1_in_Floor_1",
+        "address": "1.05",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1168
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[15]",
+        "line": 1518,
+        "operand": 0,
+        "name": "L1_in_Floor_2",
+        "address": "1.04",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1169
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[16]",
+        "line": 1535,
+        "operand": 0,
+        "name": "L1_in_Floor_3",
+        "address": "1.03",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1170
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[16]",
+        "line": 1540,
+        "operand": 0,
+        "name": "L1_Lamp_lev3",
+        "address": "3.00",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1162
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[17]",
+        "line": 1554,
+        "operand": 0,
+        "name": "L1_Key_lev4",
+        "address": "0.11",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1151
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[17]",
+        "line": 1555,
+        "operand": 0,
+        "name": "L1_in_Floor_1",
+        "address": "1.05",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1168
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[17]",
+        "line": 1556,
+        "operand": 0,
+        "name": "L1_in_Floor_2",
+        "address": "1.04",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1169
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[17]",
+        "line": 1557,
+        "operand": 0,
+        "name": "L1_in_Floor_3",
+        "address": "1.03",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1170
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[18]",
+        "line": 1574,
+        "operand": 0,
+        "name": "L1_Key_lev4",
+        "address": "0.11",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1151
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[18]",
+        "line": 1575,
+        "operand": 0,
+        "name": "L1_in_Floor_5",
+        "address": "1.01",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1172
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[18]",
+        "line": 1576,
+        "operand": 0,
+        "name": "L1_in_Floor_6",
+        "address": "1.00",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1173
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[19]",
+        "line": 1593,
+        "operand": 0,
+        "name": "L1_in_Floor_4",
+        "address": "1.02",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1171
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[19]",
+        "line": 1598,
+        "operand": 0,
+        "name": "L1_Lamp_lev4",
+        "address": "3.05",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1163
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[20]",
+        "line": 1614,
+        "operand": 0,
+        "name": "L1_Lamp_lev2",
+        "address": "3.02",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1161
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[21]",
+        "line": 1630,
+        "operand": 0,
+        "name": "L1_Lamp_lev3",
+        "address": "3.00",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1162
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[22]",
+        "line": 1646,
+        "operand": 0,
+        "name": "L1_Lamp_lev4",
+        "address": "3.05",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1163
+      },
+      {
+        "rung": "Resource[0].Programs.Program[1].Sections.Sec[1].ProgramData.R[23]",
+        "line": 1662,
+        "operand": 0,
+        "name": "L1_Lamp_lev5",
+        "address": "3.03",
+        "dataType": "BOOL",
+        "scope": "Resource[0].Programs.Program[1]",
+        "declarationLine": 1164
+      }
+    ],
+    "generated": [
+      {
+        "kind": "section-separator",
+        "section": "Resource[0].Programs.Program[1].Sections.Sec[1]",
+        "offsetWords": 0,
+        "lengthWords": 3
+      },
+      {
+        "kind": "section-separator",
+        "section": "Resource[0].Programs.Program[1].Sections.Sec[2]",
+        "offsetWords": 135,
+        "lengthWords": 3
+      }
+    ]
+  },
+  "codeHex": "b24001006140dead6540deade204000ae2240014e2a40013e2a40012e2a40010e2a40011e3200000f045e05af0440034e2240015f065e05af0640034e204000fe2240011e2a40012e2a40013e2a40014e2a40015e3200000f045e06af0440031e2240010f065e06af0640031e2040016f065e05be2040017f065e06be204000ce2240011e2a40012e2a40013e2a40010e3200000f045e050f045e072e204000ce2640015f045e06df045e073e204000de2240013e2a40014e2a40015e2a40012e3200000f045e060f045e078e204000de2640010f045e05df045e079e205e050e285e05ae285e05be285e05ce285e05de285e05ee2640016e265e001fa05e000e205e060e285e06ae285e06be285e06ce285e06de285e06ee2640017e265e000fa05e001e2240014f065e050f065e06df065e072f065e073f0640032e2240011f065e060f065e05df065e078f065e079f0640033e204000ee2240012e2a40011e2a40010e3200000f045e05cf045e074e204000ee2240015e2a40014e3200000f045e06ef045e075e2240013f065e05cf065e06ef065e074f065e075f0640030e204000be2240015e2a40014e2a40013e3200000f045e06cf045e076e204000be2240011e2a40010e3200000f045e05ef045e077e2240012f065e06cf065e05ef065e076f065e077f0640035e205e072e285e073f0440032e205e074e285e075f0440030e205e076e285e077f0440035e205e078e285e079f0440033b24001006140dead6540deadbb800001",
+  "fullProjectCompiled": false,
+  "nativeTaskCompiled": false,
+  "hardwareQualified": false
+}

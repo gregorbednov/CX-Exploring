@@ -1,0 +1,14 @@
+[
+  {
+    "cpu": "cj1m",
+    "cases": 14,
+    "originalSHA256": "b819ef1bbc3e7179dccb021b382410b807e164d4fd5c1c07ac14e356ff4dcef0",
+    "caseHashesVerified": true
+  },
+  {
+    "cpu": "cj1h",
+    "cases": 14,
+    "originalSHA256": "4a1c46b3b36696a0f957759d7087ff7f562d154f08ea0d33c5dbbac53fdb236c",
+    "caseHashesVerified": true
+  }
+]

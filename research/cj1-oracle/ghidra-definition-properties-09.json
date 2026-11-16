@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "engine": "ghidra",
+  "engineVersion": "12.1.4",
+  "sourceSHA256": "a32ada50d87bc39697ca7c57337b8e64b14e59bca54d54791929cbe7db678141",
+  "language": "x86:LE:32:default",
+  "imageBase": "12000000",
+  "status": "research-only; CPU encoding unverified",
+  "analysisMode": "selected-functions; no whole-program auto-analysis",
+  "limitations": "Types and calling conventions may be incomplete; compare assembly before assigning semantics.",
+  "functions": [
+    {
+      "requestedAddress": "12012e60",
+      "entry": "12012e60",
+      "name": "?SetFBNum@PLC_Program@@QAEXH@Z",
+      "signature": "undefined ?SetFBNum@PLC_Program@@QAEXH@Z(void)",
+      "instructions": [
+        {
+          "address": "12012e60",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "12012e61",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "12012e63",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12012e64",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "12012e67",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "12012e6a",
+          "text": "MOV ECX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "12012e6d",
+          "text": "MOV dword ptr [EAX + 0xe4],ECX"
+        },
+        {
+          "address": "12012e73",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "12012e75",
+          "text": "POP EBP"
+        },
+        {
+          "address": "12012e76",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __thiscall _SetFBNum_PLC_Program__QAEXH_Z(int param_1,undefined4 param_2)\r\n\r\n{\r\n                    /* 0x12e60  566  ?SetFBNum@PLC_Program@@QAEXH@Z */\r\n  *(undefined4 *)(param_1 + 0xe4) \u003d param_2;\r\n  return;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "1221eb8f",
+      "entry": "1221eb8f",
+      "name": "?SetFBBaseBodyNum@PLC_Program@@QAEXH@Z",
+      "signature": "undefined ?SetFBBaseBodyNum@PLC_Program@@QAEXH@Z(void)",
+      "instructions": [
+        {
+          "address": "1221eb8f",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "1221eb90",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "1221eb92",
+          "text": "SUB ESP,0x8"
+        },
+        {
+          "address": "1221eb95",
+          "text": "MOV dword ptr [EBP + -0x8],ECX"
+        },
+        {
+          "address": "1221eb98",
+          "text": "MOV EAX,dword ptr [EBP + -0x8]"
+        },
+        {
+          "address": "1221eb9b",
+          "text": "MOV ECX,dword ptr [EAX + 0x8]"
+        },
+        {
+          "address": "1221eb9e",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "1221eba1",
+          "text": "MOV EDX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "1221eba4",
+          "text": "AND EDX,0x10"
+        },
+        {
+          "address": "1221eba7",
+          "text": "TEST EDX,EDX"
+        },
+        {
+          "address": "1221eba9",
+          "text": "JZ 0x1221ebb7"
+        },
+        {
+          "address": "1221ebab",
+          "text": "MOV EAX,dword ptr [EBP + -0x8]"
+        },
+        {
+          "address": "1221ebae",
+          "text": "MOV ECX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "1221ebb1",
+          "text": "MOV dword ptr [EAX + 0xe8],ECX"
+        },
+        {
+          "address": "1221ebb7",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "1221ebb9",
+          "text": "POP EBP"
+        },
+        {
+          "address": "1221ebba",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __thiscall _SetFBBaseBodyNum_PLC_Program__QAEXH_Z(int param_1,undefined4 param_2)\r\n\r\n{\r\n                    /* 0x21eb8f  565  ?SetFBBaseBodyNum@PLC_Program@@QAEXH@Z */\r\n  if ((*(uint *)(param_1 + 8) \u0026 0x10) !\u003d 0) {\r\n    *(undefined4 *)(param_1 + 0xe8) \u003d param_2;\r\n  }\r\n  return;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "1221b323",
+      "entry": "1221b323",
+      "name": "?SetNumberOfFBinputs@PLC_Program@@QAEHH@Z",
+      "signature": "undefined ?SetNumberOfFBinputs@PLC_Program@@QAEHH@Z(void)",
+      "instructions": [
+        {
+          "address": "1221b323",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "1221b324",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "1221b326",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "1221b327",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "1221b32a",
+          "text": "CMP dword ptr [EBP + 0x8],0x41"
+        },
+        {
+          "address": "1221b32e",
+          "text": "JLE 0x1221b334"
+        },
+        {
+          "address": "1221b330",
+          "text": "XOR EAX,EAX"
+        },
+        {
+          "address": "1221b332",
+          "text": "JMP 0x1221b345"
+        },
+        {
+          "address": "1221b334",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "1221b337",
+          "text": "MOV ECX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "1221b33a",
+          "text": "MOV dword ptr [EAX + 0xec],ECX"
+        },
+        {
+          "address": "1221b340",
+          "text": "MOV EAX,0x1"
+        },
+        {
+          "address": "1221b345",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "1221b347",
+          "text": "POP EBP"
+        },
+        {
+          "address": "1221b348",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nbool __thiscall _SetNumberOfFBinputs_PLC_Program__QAEHH_Z(int param_1,int param_2)\r\n\r\n{\r\n                    /* 0x21b323  578  ?SetNumberOfFBinputs@PLC_Program@@QAEHH@Z */\r\n  if (param_2 \u003c 0x42) {\r\n    *(int *)(param_1 + 0xec) \u003d param_2;\r\n  }\r\n  return param_2 \u003c 0x42;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "1221b34b",
+      "entry": "1221b34b",
+      "name": "?SetNumberOfFBoutputs@PLC_Program@@QAEHH@Z",
+      "signature": "undefined ?SetNumberOfFBoutputs@PLC_Program@@QAEHH@Z(void)",
+      "instructions": [
+        {
+          "address": "1221b34b",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "1221b34c",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "1221b34e",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "1221b34f",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "1221b352",
+          "text": "CMP dword ptr [EBP + 0x8],0x41"
+        },
+        {
+          "address": "1221b356",
+          "text": "JLE 0x1221b35c"
+        },
+        {
+          "address": "1221b358",
+          "text": "XOR EAX,EAX"
+        },
+        {
+          "address": "1221b35a",
+          "text": "JMP 0x1221b36d"
+        },
+        {
+          "address": "1221b35c",
+          "text": "MOV EAX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "1221b35f",
+          "text": "MOV ECX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "1221b362",
+          "text": "MOV dword ptr [EAX + 0xf0],ECX"
+        },
+        {
+          "address": "1221b368",
+          "text": "MOV EAX,0x1"
+        },
+        {
+          "address": "1221b36d",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "1221b36f",
+          "text": "POP EBP"
+        },
+        {
+          "address": "1221b370",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nbool __thiscall _SetNumberOfFBoutputs_PLC_Program__QAEHH_Z(int param_1,int param_2)\r\n\r\n{\r\n                    /* 0x21b34b  579  ?SetNumberOfFBoutputs@PLC_Program@@QAEHH@Z */\r\n  if (param_2 \u003c 0x42) {\r\n    *(int *)(param_1 + 0xf0) \u003d param_2;\r\n  }\r\n  return param_2 \u003c 0x42;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "12012d80",
+      "entry": "12012d80",
+      "name": "?SetProgramName@PLC_Program@@QAEXABVCString@@@Z",
+      "signature": "undefined ?SetProgramName@PLC_Program@@QAEXABVCString@@@Z(void)",
+      "instructions": [
+        {
+          "address": "12012d80",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "12012d81",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "12012d83",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12012d84",
+          "text": "MOV dword ptr [EBP + -0x4],ECX"
+        },
+        {
+          "address": "12012d87",
+          "text": "MOV EAX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "12012d8a",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12012d8b",
+          "text": "MOV ECX,dword ptr [EBP + -0x4]"
+        },
+        {
+          "address": "12012d8e",
+          "text": "ADD ECX,0x250"
+        },
+        {
+          "address": "12012d94",
+          "text": "CALL 0x1224e2b4"
+        },
+        {
+          "address": "12012d99",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "12012d9b",
+          "text": "POP EBP"
+        },
+        {
+          "address": "12012d9c",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [
+        {
+          "site": "12012d94",
+          "target": "1224e2b4"
+        }
+      ],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __thiscall\r\n_SetProgramName_PLC_Program__QAEXABVCString___Z(undefined4 param_1,undefined4 param_2)\r\n\r\n{\r\n                    /* 0x12d80  590  ?SetProgramName@PLC_Program@@QAEXABVCString@@@Z */\r\n  func_0x1224e2b4(param_2,param_1);\r\n  return;\r\n}\r\n\r\n"
+    }
+  ]
+}

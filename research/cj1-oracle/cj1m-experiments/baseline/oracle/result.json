@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "case": "baseline",
+  "operator": "user",
+  "method": "manual PLC > Compile All PLC Programs; supplied output log",
+  "status": "source-check-accepted",
+  "cpu": "CJ1M CPU21",
+  "programCheckUnitVersion": "4.0",
+  "hardwareUnitVersion": null,
+  "errors": 0,
+  "warnings": 79,
+  "warningGroups": {
+    "unusedFBInstance": 1,
+    "duplicateOutputs": 78
+  },
+  "unusedFBInstance": "BLINK_L2",
+  "programs": [
+    "MotorDrive_LIFT_1",
+    "NewProgram1"
+  ],
+  "functionBlocks": [
+    "BLINK"
+  ],
+  "sourceSHA256": "07b842a8a2a9830f4778ee1ef4ed07111b5b508328adb1fec9055c388903a7c7",
+  "logSHA256": "34e054c93acbd7fd7333347c32a0d2d44c226a185f99eb158b93b89c0e461a40",
+  "executableUMCaptured": false,
+  "hardwareQualified": false,
+  "limitations": [
+    "Unit Ver.4.0 is the program-check option, not measured hardware firmware.",
+    "PLC Tools OCX warnings and CJ1M/CJ1H PLC Settings discrepancy remain unresolved.",
+    "No controller connection, transfer, execution or executable image comparison established."
+  ]
+}

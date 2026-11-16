@@ -1,0 +1,3381 @@
+{
+  "schemaVersion": 1,
+  "engine": "ghidra",
+  "engineVersion": "12.1.4",
+  "sourceSHA256": "e91f15b8613e56c8f326bc83ce07f5a24b177f5f70a4a445e4eadfa34b0a9eb4",
+  "language": "x86:LE:32:default",
+  "imageBase": "12400000",
+  "status": "research-only; CPU encoding unverified",
+  "analysisMode": "selected-functions; no whole-program auto-analysis",
+  "limitations": "Types and calling conventions may be incomplete; compare assembly before assigning semantics.",
+  "functions": [
+    {
+      "requestedAddress": "124895a0",
+      "entry": "124895a0",
+      "name": "FUN_124895a0",
+      "signature": "undefined FUN_124895a0(void)",
+      "instructions": [
+        {
+          "address": "124895a0",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "124895a1",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "124895a3",
+          "text": "PUSH -0x1"
+        },
+        {
+          "address": "124895a5",
+          "text": "PUSH 0x128a1ec0"
+        },
+        {
+          "address": "124895aa",
+          "text": "MOV EAX,FS:[0x0]"
+        },
+        {
+          "address": "124895b0",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "124895b1",
+          "text": "MOV dword ptr FS:[0x0],ESP"
+        },
+        {
+          "address": "124895b8",
+          "text": "SUB ESP,0x7c"
+        },
+        {
+          "address": "124895bb",
+          "text": "PUSH EBX"
+        },
+        {
+          "address": "124895bc",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "124895bd",
+          "text": "PUSH EDI"
+        },
+        {
+          "address": "124895be",
+          "text": "MOV EDI,ECX"
+        },
+        {
+          "address": "124895c0",
+          "text": "LEA ECX,[EBP + 0xffffff78]"
+        },
+        {
+          "address": "124895c6",
+          "text": "CALL 0x125f3270"
+        },
+        {
+          "address": "124895cb",
+          "text": "XOR EBX,EBX"
+        },
+        {
+          "address": "124895cd",
+          "text": "LEA ECX,[EBP + -0x80]"
+        },
+        {
+          "address": "124895d0",
+          "text": "MOV dword ptr [EBP + -0x4],EBX"
+        },
+        {
+          "address": "124895d3",
+          "text": "CALL 0x12489b20"
+        },
+        {
+          "address": "124895d8",
+          "text": "MOV dword ptr [EBP + 0xffffff78],0x12908e90"
+        },
+        {
+          "address": "124895e2",
+          "text": "MOV dword ptr [EBP + -0x80],0x12908e7c"
+        },
+        {
+          "address": "124895e9",
+          "text": "MOV dword ptr [EBP + -0x6c],EBX"
+        },
+        {
+          "address": "124895ec",
+          "text": "MOV dword ptr [EBP + -0x4],0x1"
+        },
+        {
+          "address": "124895f3",
+          "text": "MOV dword ptr [EBP + -0x14],EBX"
+        },
+        {
+          "address": "124895f6",
+          "text": "MOV dword ptr [EBP + -0x44],EBX"
+        },
+        {
+          "address": "124895f9",
+          "text": "MOV dword ptr [EBP + -0x18],EBX"
+        },
+        {
+          "address": "124895fc",
+          "text": "MOV dword ptr [EBP + -0x30],EBX"
+        },
+        {
+          "address": "124895ff",
+          "text": "MOV EAX,dword ptr [EDI + 0xdc]"
+        },
+        {
+          "address": "12489605",
+          "text": "MOV byte ptr [EBP + -0x4],0x2"
+        },
+        {
+          "address": "12489609",
+          "text": "CMP EAX,EBX"
+        },
+        {
+          "address": "1248960b",
+          "text": "MOV dword ptr [EBP + -0x1c],EBX"
+        },
+        {
+          "address": "1248960e",
+          "text": "MOV dword ptr [EBP + -0x20],EBX"
+        },
+        {
+          "address": "12489611",
+          "text": "MOV dword ptr [EBP + -0x10],EBX"
+        },
+        {
+          "address": "12489614",
+          "text": "MOV dword ptr [EBP + -0x40],EBX"
+        },
+        {
+          "address": "12489617",
+          "text": "MOV dword ptr [EBP + -0x34],EBX"
+        },
+        {
+          "address": "1248961a",
+          "text": "MOV dword ptr [EBP + -0x24],EBX"
+        },
+        {
+          "address": "1248961d",
+          "text": "MOV dword ptr [EBP + -0x3c],EBX"
+        },
+        {
+          "address": "12489620",
+          "text": "MOV dword ptr [EBP + -0x38],EBX"
+        },
+        {
+          "address": "12489623",
+          "text": "JNZ 0x1248962f"
+        },
+        {
+          "address": "12489625",
+          "text": "PUSH 0x80004003"
+        },
+        {
+          "address": "1248962a",
+          "text": "CALL 0x12893020"
+        },
+        {
+          "address": "1248962f",
+          "text": "MOV ESI,dword ptr [EDI + 0xdc]"
+        },
+        {
+          "address": "12489635",
+          "text": "LEA ECX,[EBP + -0x4c]"
+        },
+        {
+          "address": "12489638",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489639",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "1248963a",
+          "text": "MOV EAX,dword ptr [ESI]"
+        },
+        {
+          "address": "1248963c",
+          "text": "CALL dword ptr [EAX + 0x68]"
+        },
+        {
+          "address": "1248963f",
+          "text": "CMP EAX,EBX"
+        },
+        {
+          "address": "12489641",
+          "text": "JGE 0x1248964f"
+        },
+        {
+          "address": "12489643",
+          "text": "PUSH 0x129cae40"
+        },
+        {
+          "address": "12489648",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "12489649",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "1248964a",
+          "text": "CALL 0x1289302e"
+        },
+        {
+          "address": "1248964f",
+          "text": "MOV EAX,dword ptr [EBP + -0x4c]"
+        },
+        {
+          "address": "12489652",
+          "text": "CMP EAX,EBX"
+        },
+        {
+          "address": "12489654",
+          "text": "JZ 0x124897c5"
+        },
+        {
+          "address": "1248965a",
+          "text": "MOV dword ptr [EBP + -0x28],EBX"
+        },
+        {
+          "address": "1248965d",
+          "text": "JLE 0x124897c5"
+        },
+        {
+          "address": "12489663",
+          "text": "CMP dword ptr [EDI + 0xdc],EBX"
+        },
+        {
+          "address": "12489669",
+          "text": "JNZ 0x12489675"
+        },
+        {
+          "address": "1248966b",
+          "text": "PUSH 0x80004003"
+        },
+        {
+          "address": "12489670",
+          "text": "CALL 0x12893020"
+        },
+        {
+          "address": "12489675",
+          "text": "LEA EAX,[EBP + -0x50]"
+        },
+        {
+          "address": "12489678",
+          "text": "LEA ECX,[EBP + -0x38]"
+        },
+        {
+          "address": "1248967b",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "1248967c",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "1248967d",
+          "text": "LEA EAX,[EBP + -0x24]"
+        },
+        {
+          "address": "12489680",
+          "text": "LEA ECX,[EBP + -0x3c]"
+        },
+        {
+          "address": "12489683",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489684",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489685",
+          "text": "LEA EAX,[EBP + -0x34]"
+        },
+        {
+          "address": "12489688",
+          "text": "LEA ECX,[EBP + -0x40]"
+        },
+        {
+          "address": "1248968b",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "1248968c",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "1248968d",
+          "text": "LEA EAX,[EBP + -0x20]"
+        },
+        {
+          "address": "12489690",
+          "text": "MOV ESI,dword ptr [EDI + 0xdc]"
+        },
+        {
+          "address": "12489696",
+          "text": "LEA ECX,[EBP + -0x1c]"
+        },
+        {
+          "address": "12489699",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "1248969a",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "1248969b",
+          "text": "LEA EAX,[EBP + -0x18]"
+        },
+        {
+          "address": "1248969e",
+          "text": "MOV EDX,dword ptr [ESI]"
+        },
+        {
+          "address": "124896a0",
+          "text": "LEA ECX,[EBP + -0x30]"
+        },
+        {
+          "address": "124896a3",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "124896a4",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "124896a5",
+          "text": "LEA EAX,[EBP + -0x44]"
+        },
+        {
+          "address": "124896a8",
+          "text": "LEA ECX,[EBP + -0x10]"
+        },
+        {
+          "address": "124896ab",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "124896ac",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "124896ad",
+          "text": "MOV ECX,dword ptr [EBP + -0x28]"
+        },
+        {
+          "address": "124896b0",
+          "text": "LEA EAX,[EBP + -0x14]"
+        },
+        {
+          "address": "124896b3",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "124896b4",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "124896b5",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "124896b6",
+          "text": "CALL dword ptr [EDX + 0x1b0]"
+        },
+        {
+          "address": "124896bc",
+          "text": "CMP EAX,EBX"
+        },
+        {
+          "address": "124896be",
+          "text": "JGE 0x124896cc"
+        },
+        {
+          "address": "124896c0",
+          "text": "PUSH 0x129cae40"
+        },
+        {
+          "address": "124896c5",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "124896c6",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "124896c7",
+          "text": "CALL 0x1289302e"
+        },
+        {
+          "address": "124896cc",
+          "text": "CMP dword ptr [EBP + -0x34],EBX"
+        },
+        {
+          "address": "124896cf",
+          "text": "JNZ 0x1248978f"
+        },
+        {
+          "address": "124896d5",
+          "text": "MOV EAX,dword ptr [EBP + -0x10]"
+        },
+        {
+          "address": "124896d8",
+          "text": "CMP EAX,0x3"
+        },
+        {
+          "address": "124896db",
+          "text": "JZ 0x1248975b"
+        },
+        {
+          "address": "124896dd",
+          "text": "CMP EAX,0x4"
+        },
+        {
+          "address": "124896e0",
+          "text": "JNZ 0x124896e9"
+        },
+        {
+          "address": "124896e2",
+          "text": "MOV dword ptr [EBP + -0x10],0x3"
+        },
+        {
+          "address": "124896e9",
+          "text": "MOV EDX,dword ptr [EBP + -0x30]"
+        },
+        {
+          "address": "124896ec",
+          "text": "LEA ECX,[EBP + -0x48]"
+        },
+        {
+          "address": "124896ef",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "124896f0",
+          "text": "CALL 0x1285b9d8"
+        },
+        {
+          "address": "124896f5",
+          "text": "LEA ECX,[EBP + -0x68]"
+        },
+        {
+          "address": "124896f8",
+          "text": "MOV byte ptr [EBP + -0x4],0x3"
+        },
+        {
+          "address": "124896fc",
+          "text": "CALL 0x1240dd70"
+        },
+        {
+          "address": "12489701",
+          "text": "LEA EAX,[EBP + -0x48]"
+        },
+        {
+          "address": "12489704",
+          "text": "LEA ECX,[EBP + -0x68]"
+        },
+        {
+          "address": "12489707",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489708",
+          "text": "MOV byte ptr [EBP + -0x4],0x4"
+        },
+        {
+          "address": "1248970c",
+          "text": "CALL 0x1240f2e0"
+        },
+        {
+          "address": "12489711",
+          "text": "PUSH 0x44"
+        },
+        {
+          "address": "12489713",
+          "text": "CALL 0x1285af94"
+        },
+        {
+          "address": "12489718",
+          "text": "ADD ESP,0x4"
+        },
+        {
+          "address": "1248971b",
+          "text": "MOV dword ptr [EBP + -0x54],EAX"
+        },
+        {
+          "address": "1248971e",
+          "text": "CMP EAX,EBX"
+        },
+        {
+          "address": "12489720",
+          "text": "MOV byte ptr [EBP + -0x4],0x5"
+        },
+        {
+          "address": "12489724",
+          "text": "JZ 0x12489764"
+        },
+        {
+          "address": "12489726",
+          "text": "MOV ECX,dword ptr [EBP + -0x38]"
+        },
+        {
+          "address": "12489729",
+          "text": "MOV EDX,dword ptr [EBP + -0x24]"
+        },
+        {
+          "address": "1248972c",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "1248972d",
+          "text": "MOV ECX,dword ptr [EBP + -0x3c]"
+        },
+        {
+          "address": "12489730",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "12489731",
+          "text": "MOV EDX,dword ptr [EBP + -0x40]"
+        },
+        {
+          "address": "12489734",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489735",
+          "text": "MOV ECX,dword ptr [EBP + -0x20]"
+        },
+        {
+          "address": "12489738",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "12489739",
+          "text": "MOV EDX,dword ptr [EBP + -0x1c]"
+        },
+        {
+          "address": "1248973c",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "1248973d",
+          "text": "MOV ECX,dword ptr [EBP + -0x18]"
+        },
+        {
+          "address": "12489740",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "12489741",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489742",
+          "text": "MOV ECX,dword ptr [EBP + -0x44]"
+        },
+        {
+          "address": "12489745",
+          "text": "LEA EDX,[EBP + -0x68]"
+        },
+        {
+          "address": "12489748",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "12489749",
+          "text": "MOV EDX,dword ptr [EBP + -0x14]"
+        },
+        {
+          "address": "1248974c",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "1248974d",
+          "text": "MOV ECX,dword ptr [EBP + -0x10]"
+        },
+        {
+          "address": "12489750",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "12489751",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489752",
+          "text": "MOV ECX,EAX"
+        },
+        {
+          "address": "12489754",
+          "text": "CALL 0x1248a3b0"
+        },
+        {
+          "address": "12489759",
+          "text": "JMP 0x12489766"
+        },
+        {
+          "address": "1248975b",
+          "text": "MOV dword ptr [EBP + -0x10],0x4"
+        },
+        {
+          "address": "12489762",
+          "text": "JMP 0x124896e9"
+        },
+        {
+          "address": "12489764",
+          "text": "XOR EAX,EAX"
+        },
+        {
+          "address": "12489766",
+          "text": "MOV EDX,dword ptr [EBP + -0x78]"
+        },
+        {
+          "address": "12489769",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "1248976a",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "1248976b",
+          "text": "LEA ECX,[EBP + -0x80]"
+        },
+        {
+          "address": "1248976e",
+          "text": "MOV byte ptr [EBP + -0x4],0x4"
+        },
+        {
+          "address": "12489772",
+          "text": "CALL 0x1285af70"
+        },
+        {
+          "address": "12489777",
+          "text": "LEA ECX,[EBP + -0x68]"
+        },
+        {
+          "address": "1248977a",
+          "text": "MOV byte ptr [EBP + -0x4],0x3"
+        },
+        {
+          "address": "1248977e",
+          "text": "CALL 0x1240ddb0"
+        },
+        {
+          "address": "12489783",
+          "text": "LEA ECX,[EBP + -0x48]"
+        },
+        {
+          "address": "12489786",
+          "text": "MOV byte ptr [EBP + -0x4],0x2"
+        },
+        {
+          "address": "1248978a",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "1248978f",
+          "text": "MOV EAX,dword ptr [EBP + -0x14]"
+        },
+        {
+          "address": "12489792",
+          "text": "MOV ESI,dword ptr [0x12b241a0]"
+        },
+        {
+          "address": "12489798",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489799",
+          "text": "CALL ESI"
+        },
+        {
+          "address": "1248979b",
+          "text": "MOV ECX,dword ptr [EBP + -0x18]"
+        },
+        {
+          "address": "1248979e",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "1248979f",
+          "text": "CALL ESI"
+        },
+        {
+          "address": "124897a1",
+          "text": "MOV EDX,dword ptr [EBP + -0x1c]"
+        },
+        {
+          "address": "124897a4",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "124897a5",
+          "text": "CALL ESI"
+        },
+        {
+          "address": "124897a7",
+          "text": "MOV EAX,dword ptr [EBP + -0x20]"
+        },
+        {
+          "address": "124897aa",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "124897ab",
+          "text": "CALL ESI"
+        },
+        {
+          "address": "124897ad",
+          "text": "MOV ECX,dword ptr [EBP + -0x24]"
+        },
+        {
+          "address": "124897b0",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "124897b1",
+          "text": "CALL ESI"
+        },
+        {
+          "address": "124897b3",
+          "text": "MOV EAX,dword ptr [EBP + -0x28]"
+        },
+        {
+          "address": "124897b6",
+          "text": "MOV ECX,dword ptr [EBP + -0x4c]"
+        },
+        {
+          "address": "124897b9",
+          "text": "INC EAX"
+        },
+        {
+          "address": "124897ba",
+          "text": "CMP EAX,ECX"
+        },
+        {
+          "address": "124897bc",
+          "text": "MOV dword ptr [EBP + -0x28],EAX"
+        },
+        {
+          "address": "124897bf",
+          "text": "JL 0x12489663"
+        },
+        {
+          "address": "124897c5",
+          "text": "LEA EDX,[EBP + 0xffffff78]"
+        },
+        {
+          "address": "124897cb",
+          "text": "LEA ECX,[EDI + -0x54]"
+        },
+        {
+          "address": "124897ce",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "124897cf",
+          "text": "CALL 0x1248dd10"
+        },
+        {
+          "address": "124897d4",
+          "text": "MOV ESI,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "124897d7",
+          "text": "PUSH EBX"
+        },
+        {
+          "address": "124897d8",
+          "text": "LEA EAX,[EBP + 0xffffff78]"
+        },
+        {
+          "address": "124897de",
+          "text": "PUSH 0x129e10ec"
+        },
+        {
+          "address": "124897e3",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "124897e4",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "124897e5",
+          "text": "MOV ECX,EDI"
+        },
+        {
+          "address": "124897e7",
+          "text": "CALL 0x125f7000"
+        },
+        {
+          "address": "124897ec",
+          "text": "LEA ECX,[EBP + -0x2c]"
+        },
+        {
+          "address": "124897ef",
+          "text": "CALL 0x1285af3a"
+        },
+        {
+          "address": "124897f4",
+          "text": "MOV dword ptr [EBP + -0x48],EBX"
+        },
+        {
+          "address": "124897f7",
+          "text": "MOV EAX,dword ptr [EDI + 0xdc]"
+        },
+        {
+          "address": "124897fd",
+          "text": "MOV byte ptr [EBP + -0x4],0x7"
+        },
+        {
+          "address": "12489801",
+          "text": "CMP EAX,EBX"
+        },
+        {
+          "address": "12489803",
+          "text": "JNZ 0x1248980f"
+        },
+        {
+          "address": "12489805",
+          "text": "PUSH 0x80004003"
+        },
+        {
+          "address": "1248980a",
+          "text": "CALL 0x12893020"
+        },
+        {
+          "address": "1248980f",
+          "text": "MOV ECX,dword ptr [EDI + 0xdc]"
+        },
+        {
+          "address": "12489815",
+          "text": "LEA EDX,[EBP + -0x4c]"
+        },
+        {
+          "address": "12489818",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "12489819",
+          "text": "CALL 0x124899f0"
+        },
+        {
+          "address": "1248981e",
+          "text": "MOV EAX,dword ptr [EAX]"
+        },
+        {
+          "address": "12489820",
+          "text": "CMP EAX,EBX"
+        },
+        {
+          "address": "12489822",
+          "text": "JZ 0x12489828"
+        },
+        {
+          "address": "12489824",
+          "text": "MOV EAX,dword ptr [EAX]"
+        },
+        {
+          "address": "12489826",
+          "text": "JMP 0x1248982a"
+        },
+        {
+          "address": "12489828",
+          "text": "XOR EAX,EAX"
+        },
+        {
+          "address": "1248982a",
+          "text": "MOV ECX,dword ptr [EBP + -0x4c]"
+        },
+        {
+          "address": "1248982d",
+          "text": "MOV EBX,EAX"
+        },
+        {
+          "address": "1248982f",
+          "text": "TEST ECX,ECX"
+        },
+        {
+          "address": "12489831",
+          "text": "MOV dword ptr [EBP + -0x48],EBX"
+        },
+        {
+          "address": "12489834",
+          "text": "JZ 0x12489842"
+        },
+        {
+          "address": "12489836",
+          "text": "CALL 0x124899a0"
+        },
+        {
+          "address": "1248983b",
+          "text": "MOV dword ptr [EBP + -0x4c],0x0"
+        },
+        {
+          "address": "12489842",
+          "text": "TEST EBX,EBX"
+        },
+        {
+          "address": "12489844",
+          "text": "JNZ 0x1248984a"
+        },
+        {
+          "address": "12489846",
+          "text": "XOR EAX,EAX"
+        },
+        {
+          "address": "12489848",
+          "text": "JMP 0x1248986e"
+        },
+        {
+          "address": "1248984a",
+          "text": "PUSH EBX"
+        },
+        {
+          "address": "1248984b",
+          "text": "CALL dword ptr [0x12b22adc]"
+        },
+        {
+          "address": "12489851",
+          "text": "LEA ESI,[EAX + EAX*0x1 + 0x2]"
+        },
+        {
+          "address": "12489855",
+          "text": "MOV EAX,ESI"
+        },
+        {
+          "address": "12489857",
+          "text": "ADD EAX,0x3"
+        },
+        {
+          "address": "1248985a",
+          "text": "AND AL,0xfc"
+        },
+        {
+          "address": "1248985c",
+          "text": "CALL 0x1285c960"
+        },
+        {
+          "address": "12489861",
+          "text": "MOV EAX,ESP"
+        },
+        {
+          "address": "12489863",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "12489864",
+          "text": "PUSH EBX"
+        },
+        {
+          "address": "12489865",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489866",
+          "text": "CALL 0x1285b1b6"
+        },
+        {
+          "address": "1248986b",
+          "text": "MOV ESI,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "1248986e",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "1248986f",
+          "text": "LEA ECX,[EBP + -0x2c]"
+        },
+        {
+          "address": "12489872",
+          "text": "CALL 0x1285af34"
+        },
+        {
+          "address": "12489877",
+          "text": "LEA EAX,[EBP + -0x2c]"
+        },
+        {
+          "address": "1248987a",
+          "text": "PUSH 0x129e10e0"
+        },
+        {
+          "address": "1248987f",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489880",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "12489881",
+          "text": "MOV ECX,EDI"
+        },
+        {
+          "address": "12489883",
+          "text": "CALL 0x125f6b00"
+        },
+        {
+          "address": "12489888",
+          "text": "MOV ECX,dword ptr [EBP + -0x78]"
+        },
+        {
+          "address": "1248988b",
+          "text": "PUSH 0x129e10d4"
+        },
+        {
+          "address": "12489890",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489891",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "12489892",
+          "text": "MOV ECX,EDI"
+        },
+        {
+          "address": "12489894",
+          "text": "CALL 0x125f6a20"
+        },
+        {
+          "address": "12489899",
+          "text": "MOV EAX,dword ptr [EBP + -0x78]"
+        },
+        {
+          "address": "1248989c",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "1248989e",
+          "text": "JZ 0x12489932"
+        },
+        {
+          "address": "124898a4",
+          "text": "MOV BL,0x8"
+        },
+        {
+          "address": "124898a6",
+          "text": "MOV EDX,dword ptr [EBP + -0x7c]"
+        },
+        {
+          "address": "124898a9",
+          "text": "MOV ESI,dword ptr [EDX + EAX*0x4 + -0x4]"
+        },
+        {
+          "address": "124898ad",
+          "text": "TEST ESI,ESI"
+        },
+        {
+          "address": "124898af",
+          "text": "MOV dword ptr [EBP + 0x8],ESI"
+        },
+        {
+          "address": "124898b2",
+          "text": "JZ 0x12489918"
+        },
+        {
+          "address": "124898b4",
+          "text": "MOV dword ptr [ESI],0x12908e74"
+        },
+        {
+          "address": "124898ba",
+          "text": "LEA ECX,[ESI + 0x3c]"
+        },
+        {
+          "address": "124898bd",
+          "text": "MOV byte ptr [EBP + -0x4],0xd"
+        },
+        {
+          "address": "124898c1",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "124898c6",
+          "text": "LEA ECX,[ESI + 0x30]"
+        },
+        {
+          "address": "124898c9",
+          "text": "MOV byte ptr [EBP + -0x4],0xc"
+        },
+        {
+          "address": "124898cd",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "124898d2",
+          "text": "LEA ECX,[ESI + 0x2c]"
+        },
+        {
+          "address": "124898d5",
+          "text": "MOV byte ptr [EBP + -0x4],0xb"
+        },
+        {
+          "address": "124898d9",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "124898de",
+          "text": "LEA ECX,[ESI + 0x28]"
+        },
+        {
+          "address": "124898e1",
+          "text": "MOV byte ptr [EBP + -0x4],0xa"
+        },
+        {
+          "address": "124898e5",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "124898ea",
+          "text": "LEA ECX,[ESI + 0x14]"
+        },
+        {
+          "address": "124898ed",
+          "text": "MOV byte ptr [EBP + -0x4],0x9"
+        },
+        {
+          "address": "124898f1",
+          "text": "CALL 0x1240ddb0"
+        },
+        {
+          "address": "124898f6",
+          "text": "LEA ECX,[ESI + 0xc]"
+        },
+        {
+          "address": "124898f9",
+          "text": "MOV byte ptr [EBP + -0x4],BL"
+        },
+        {
+          "address": "124898fc",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "12489901",
+          "text": "MOV ECX,ESI"
+        },
+        {
+          "address": "12489903",
+          "text": "MOV byte ptr [EBP + -0x4],0x7"
+        },
+        {
+          "address": "12489907",
+          "text": "CALL 0x125f3280"
+        },
+        {
+          "address": "1248990c",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "1248990d",
+          "text": "CALL 0x1285af58"
+        },
+        {
+          "address": "12489912",
+          "text": "MOV EAX,dword ptr [EBP + -0x78]"
+        },
+        {
+          "address": "12489915",
+          "text": "ADD ESP,0x4"
+        },
+        {
+          "address": "12489918",
+          "text": "DEC EAX"
+        },
+        {
+          "address": "12489919",
+          "text": "PUSH 0x1"
+        },
+        {
+          "address": "1248991b",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "1248991c",
+          "text": "LEA ECX,[EBP + -0x80]"
+        },
+        {
+          "address": "1248991f",
+          "text": "CALL 0x1285af76"
+        },
+        {
+          "address": "12489924",
+          "text": "MOV EAX,dword ptr [EBP + -0x78]"
+        },
+        {
+          "address": "12489927",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "12489929",
+          "text": "JNZ 0x124898a6"
+        },
+        {
+          "address": "1248992f",
+          "text": "MOV EBX,dword ptr [EBP + -0x48]"
+        },
+        {
+          "address": "12489932",
+          "text": "MOV ESI,dword ptr [0x12b241a0]"
+        },
+        {
+          "address": "12489938",
+          "text": "PUSH EBX"
+        },
+        {
+          "address": "12489939",
+          "text": "CALL ESI"
+        },
+        {
+          "address": "1248993b",
+          "text": "LEA ECX,[EBP + -0x2c]"
+        },
+        {
+          "address": "1248993e",
+          "text": "MOV byte ptr [EBP + -0x4],0x2"
+        },
+        {
+          "address": "12489942",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "12489947",
+          "text": "MOV EAX,dword ptr [EBP + -0x30]"
+        },
+        {
+          "address": "1248994a",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "1248994b",
+          "text": "CALL ESI"
+        },
+        {
+          "address": "1248994d",
+          "text": "LEA ECX,[EBP + 0xffffff78]"
+        },
+        {
+          "address": "12489953",
+          "text": "LEA EDX,[EBP + -0x80]"
+        },
+        {
+          "address": "12489956",
+          "text": "NEG ECX"
+        },
+        {
+          "address": "12489958",
+          "text": "SBB ECX,ECX"
+        },
+        {
+          "address": "1248995a",
+          "text": "MOV dword ptr [EBP + -0x4],0xe"
+        },
+        {
+          "address": "12489961",
+          "text": "AND ECX,EDX"
+        },
+        {
+          "address": "12489963",
+          "text": "CALL 0x1285af8e"
+        },
+        {
+          "address": "12489968",
+          "text": "LEA ECX,[EBP + 0xffffff78]"
+        },
+        {
+          "address": "1248996e",
+          "text": "MOV dword ptr [EBP + -0x4],0xffffffff"
+        },
+        {
+          "address": "12489975",
+          "text": "CALL 0x125f3280"
+        },
+        {
+          "address": "1248997a",
+          "text": "MOV ECX,dword ptr [EBP + -0xc]"
+        },
+        {
+          "address": "1248997d",
+          "text": "LEA ESP,[EBP + 0xffffff6c]"
+        },
+        {
+          "address": "12489983",
+          "text": "MOV dword ptr FS:[0x0],ECX"
+        },
+        {
+          "address": "1248998a",
+          "text": "POP EDI"
+        },
+        {
+          "address": "1248998b",
+          "text": "POP ESI"
+        },
+        {
+          "address": "1248998c",
+          "text": "POP EBX"
+        },
+        {
+          "address": "1248998d",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "1248998f",
+          "text": "POP EBP"
+        },
+        {
+          "address": "12489990",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [
+        {
+          "site": "124895c6",
+          "target": "125f3270"
+        },
+        {
+          "site": "124895d3",
+          "target": "12489b20"
+        },
+        {
+          "site": "1248962a",
+          "target": "12893020"
+        },
+        {
+          "site": "1248964a",
+          "target": "1289302e"
+        },
+        {
+          "site": "12489670",
+          "target": "12893020"
+        },
+        {
+          "site": "124896c7",
+          "target": "1289302e"
+        },
+        {
+          "site": "124896f0",
+          "target": "1285b9d8"
+        },
+        {
+          "site": "124896fc",
+          "target": "1240dd70"
+        },
+        {
+          "site": "1248970c",
+          "target": "1240f2e0"
+        },
+        {
+          "site": "12489713",
+          "target": "1285af94"
+        },
+        {
+          "site": "12489754",
+          "target": "1248a3b0"
+        },
+        {
+          "site": "12489772",
+          "target": "1285af70"
+        },
+        {
+          "site": "1248977e",
+          "target": "1240ddb0"
+        },
+        {
+          "site": "1248978a",
+          "target": "1285af46"
+        },
+        {
+          "site": "124897cf",
+          "target": "1248dd10"
+        },
+        {
+          "site": "124897e7",
+          "target": "125f7000"
+        },
+        {
+          "site": "124897ef",
+          "target": "1285af3a"
+        },
+        {
+          "site": "1248980a",
+          "target": "12893020"
+        },
+        {
+          "site": "12489819",
+          "target": "124899f0"
+        },
+        {
+          "site": "12489836",
+          "target": "124899a0"
+        },
+        {
+          "site": "1248985c",
+          "target": "1285c960"
+        },
+        {
+          "site": "12489866",
+          "target": "1285b1b6"
+        },
+        {
+          "site": "12489872",
+          "target": "1285af34"
+        },
+        {
+          "site": "12489883",
+          "target": "125f6b00"
+        },
+        {
+          "site": "12489894",
+          "target": "125f6a20"
+        },
+        {
+          "site": "124898c1",
+          "target": "1285af46"
+        },
+        {
+          "site": "124898cd",
+          "target": "1285af46"
+        },
+        {
+          "site": "124898d9",
+          "target": "1285af46"
+        },
+        {
+          "site": "124898e5",
+          "target": "1285af46"
+        },
+        {
+          "site": "124898f1",
+          "target": "1240ddb0"
+        },
+        {
+          "site": "124898fc",
+          "target": "1285af46"
+        },
+        {
+          "site": "12489907",
+          "target": "125f3280"
+        },
+        {
+          "site": "1248990d",
+          "target": "1285af58"
+        },
+        {
+          "site": "1248991f",
+          "target": "1285af76"
+        },
+        {
+          "site": "12489942",
+          "target": "1285af46"
+        },
+        {
+          "site": "12489963",
+          "target": "1285af8e"
+        },
+        {
+          "site": "12489975",
+          "target": "125f3280"
+        }
+      ],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nvoid __thiscall FUN_124895a0(int param_1,undefined4 param_2)\r\n\r\n{\r\n  undefined4 *puVar1;\r\n  int *piVar2;\r\n  undefined4 ***pppuVar3;\r\n  int iVar4;\r\n  undefined4 *unaff_FS_OFFSET;\r\n  undefined4 ***pppuStack_bc;\r\n  undefined4 ***pppuStack_b8;\r\n  int *piStack_b4;\r\n  undefined **ppuStack_b0;\r\n  undefined4 *puStack_ac;\r\n  undefined4 **ppuStack_a8;\r\n  undefined4 ***pppuStack_a4;\r\n  int *piStack_a0;\r\n  int *piStack_9c;\r\n  undefined *apuStack_8c [2];\r\n  undefined *puStack_84;\r\n  int iStack_80;\r\n  undefined4 *puStack_7c;\r\n  undefined4 uStack_70;\r\n  undefined1 auStack_6c [20];\r\n  int iStack_58;\r\n  undefined1 auStack_54 [4];\r\n  int iStack_50;\r\n  undefined4 **ppuStack_4c;\r\n  undefined4 uStack_48;\r\n  undefined4 ***pppuStack_44;\r\n  undefined4 uStack_40;\r\n  undefined4 uStack_3c;\r\n  int iStack_38;\r\n  undefined4 uStack_34;\r\n  undefined1 auStack_30 [4];\r\n  int iStack_2c;\r\n  undefined4 uStack_28;\r\n  undefined4 ***pppuStack_24;\r\n  undefined4 uStack_20;\r\n  undefined4 uStack_1c;\r\n  undefined4 uStack_18;\r\n  int iStack_14;\r\n  undefined4 uStack_10;\r\n  undefined *puStack_c;\r\n  undefined4 uStack_8;\r\n  \r\n  uStack_8 \u003d 0xffffffff;\r\n  puStack_c \u003d \u0026UNK_128a1ec0;\r\n  uStack_10 \u003d *unaff_FS_OFFSET;\r\n  *unaff_FS_OFFSET \u003d \u0026uStack_10;\r\n  piStack_9c \u003d (int *)0x124895cb;\r\n  func_0x125f3270();\r\n  uStack_8 \u003d 0;\r\n  piStack_9c \u003d (int *)0x124895d8;\r\n  func_0x12489b20();\r\n  apuStack_8c[0] \u003d \u0026UNK_12908e90;\r\n  puStack_84 \u003d \u0026UNK_12908e7c;\r\n  uStack_70 \u003d 0;\r\n  uStack_18 \u003d 0;\r\n  uStack_48 \u003d 0;\r\n  uStack_1c \u003d 0;\r\n  uStack_34 \u003d 0;\r\n  uStack_8 \u003d 2;\r\n  uStack_20 \u003d 0;\r\n  pppuStack_24 \u003d (undefined4 ****)0x0;\r\n  iStack_14 \u003d 0;\r\n  pppuStack_44 \u003d (undefined4 ****)0x0;\r\n  iStack_38 \u003d 0;\r\n  uStack_28 \u003d 0;\r\n  uStack_40 \u003d 0;\r\n  uStack_3c \u003d 0;\r\n  if (*(int *)(param_1 + 0xdc) \u003d\u003d 0) {\r\n    piStack_9c \u003d (int *)0x80004003;\r\n    piStack_a0 \u003d (int *)0x1248962f;\r\n    func_0x12893020();\r\n  }\r\n  piVar2 \u003d *(int **)(param_1 + 0xdc);\r\n  piStack_9c \u003d \u0026iStack_50;\r\n  pppuStack_a4 \u003d (undefined4 ***)0x1248963f;\r\n  piStack_a0 \u003d piVar2;\r\n  puVar1 \u003d (undefined4 *)(**(code **)(*piVar2 + 0x68))();\r\n  if ((int)puVar1 \u003c 0) {\r\n    pppuStack_a4 \u003d (undefined4 ***)0x129cae40;\r\n    ppuStack_b0 \u003d (undefined **)0x1248964f;\r\n    puStack_ac \u003d puVar1;\r\n    ppuStack_a8 \u003d (undefined4 **)piVar2;\r\n    func_0x1289302e();\r\n  }\r\n  if ((iStack_50 !\u003d 0) \u0026\u0026 (iStack_2c \u003d 0, 0 \u003c iStack_50)) {\r\n    do {\r\n      if (*(int *)(param_1 + 0xdc) \u003d\u003d 0) {\r\n        pppuStack_a4 \u003d (undefined4 ***)0x80004003;\r\n        ppuStack_a8 \u003d (undefined4 **)0x12489675;\r\n        func_0x12893020();\r\n      }\r\n      pppuStack_a4 \u003d (undefined4 ***)auStack_54;\r\n      ppuStack_a8 \u003d (undefined4 **)\u0026uStack_3c;\r\n      puStack_ac \u003d \u0026uStack_28;\r\n      ppuStack_b0 \u003d (undefined **)\u0026uStack_40;\r\n      piStack_b4 \u003d \u0026iStack_38;\r\n      pppuStack_b8 \u003d \u0026pppuStack_44;\r\n      pppuStack_bc \u003d \u0026pppuStack_24;\r\n      piVar2 \u003d *(int **)(param_1 + 0xdc);\r\n      puVar1 \u003d (undefined4 *)\r\n               (**(code **)(*piVar2 + 0x1b0))\r\n                         (piVar2,iStack_2c,\u0026uStack_18,\u0026iStack_14,\u0026uStack_48,\u0026uStack_34,\u0026uStack_1c,\r\n                          \u0026uStack_20);\r\n      if ((int)puVar1 \u003c 0) {\r\n        pppuStack_a4 \u003d (undefined4 ***)0x129cae40;\r\n        ppuStack_b0 \u003d (undefined **)0x124896cc;\r\n        puStack_ac \u003d puVar1;\r\n        ppuStack_a8 \u003d (undefined4 **)piVar2;\r\n        func_0x1289302e();\r\n      }\r\n      if (iStack_38 \u003d\u003d 0) {\r\n        if (iStack_14 \u003d\u003d 3) {\r\n          iStack_14 \u003d 4;\r\n        }\r\n        else if (iStack_14 \u003d\u003d 4) {\r\n          iStack_14 \u003d 3;\r\n        }\r\n        pppuStack_a4 \u003d (undefined4 ***)uStack_34;\r\n        ppuStack_a8 \u003d (undefined4 **)0x124896f5;\r\n        func_0x1285b9d8();\r\n        uStack_8._0_1_ \u003d 3;\r\n        ppuStack_a8 \u003d (undefined4 **)0x12489701;\r\n        func_0x1240dd70();\r\n        ppuStack_a8 \u003d \u0026ppuStack_4c;\r\n        uStack_8._0_1_ \u003d 4;\r\n        puStack_ac \u003d (undefined4 *)0x12489711;\r\n        func_0x1240f2e0();\r\n        puStack_ac \u003d (undefined4 *)0x44;\r\n        ppuStack_b0 \u003d (undefined **)0x12489718;\r\n        iStack_58 \u003d func_0x1285af94();\r\n        uStack_8._0_1_ \u003d 5;\r\n        if (iStack_58 \u003d\u003d 0) {\r\n          puStack_ac \u003d (undefined4 *)0x0;\r\n        }\r\n        else {\r\n          puStack_ac \u003d (undefined4 *)uStack_3c;\r\n          ppuStack_b0 \u003d (undefined **)uStack_28;\r\n          piStack_b4 \u003d (int *)uStack_40;\r\n          pppuStack_b8 \u003d pppuStack_44;\r\n          pppuStack_bc \u003d pppuStack_24;\r\n          puStack_ac \u003d (undefined4 *)\r\n                       func_0x1248a3b0(iStack_14,uStack_18,uStack_48,auStack_6c,uStack_1c,uStack_20)\r\n          ;\r\n        }\r\n        ppuStack_b0 \u003d (undefined **)puStack_7c;\r\n        uStack_8._0_1_ \u003d 4;\r\n        piStack_b4 \u003d (int *)0x12489777;\r\n        func_0x1285af70();\r\n        uStack_8._0_1_ \u003d 3;\r\n        piStack_b4 \u003d (int *)0x12489783;\r\n        func_0x1240ddb0();\r\n        uStack_8 \u003d CONCAT31(uStack_8._1_3_,2);\r\n        piStack_b4 \u003d (int *)0x1248978f;\r\n        func_0x1285af46();\r\n      }\r\n      pppuStack_a4 \u003d (undefined4 ***)uStack_18;\r\n      ppuStack_a8 \u003d (undefined4 **)0x1248979b;\r\n      SysFreeString();\r\n      pppuStack_a4 \u003d (undefined4 ***)uStack_1c;\r\n      ppuStack_a8 \u003d (undefined4 **)0x124897a1;\r\n      SysFreeString();\r\n      pppuStack_a4 \u003d (undefined4 ***)uStack_20;\r\n      ppuStack_a8 \u003d (undefined4 **)0x124897a7;\r\n      SysFreeString();\r\n      pppuStack_a4 \u003d pppuStack_24;\r\n      ppuStack_a8 \u003d (undefined4 **)0x124897ad;\r\n      SysFreeString();\r\n      pppuStack_a4 \u003d (undefined4 ***)uStack_28;\r\n      ppuStack_a8 \u003d (undefined4 **)0x124897b3;\r\n      SysFreeString();\r\n      iStack_2c \u003d iStack_2c + 1;\r\n    } while (iStack_2c \u003c iStack_50);\r\n  }\r\n  pppuStack_a4 \u003d (undefined4 ***)apuStack_8c;\r\n  ppuStack_a8 \u003d (undefined4 **)0x124897d4;\r\n  func_0x1248dd10();\r\n  ppuStack_a8 \u003d (undefined4 **)0x0;\r\n  ppuStack_b0 \u003d apuStack_8c;\r\n  puStack_ac \u003d (undefined4 *)0x129e10ec;\r\n  piStack_b4 \u003d (int *)param_2;\r\n  pppuStack_b8 \u003d (undefined4 ***)0x124897ec;\r\n  func_0x125f7000();\r\n  pppuStack_b8 \u003d (undefined4 ***)0x124897f4;\r\n  func_0x1285af3a();\r\n  ppuStack_4c \u003d (undefined4 **)0x0;\r\n  uStack_8 \u003d CONCAT31(uStack_8._1_3_,7);\r\n  if (*(int *)(param_1 + 0xdc) \u003d\u003d 0) {\r\n    pppuStack_b8 \u003d (undefined4 ***)0x80004003;\r\n    pppuStack_bc \u003d (undefined4 ***)0x1248980f;\r\n    func_0x12893020();\r\n  }\r\n  pppuStack_b8 \u003d (undefined4 ***)\u0026iStack_50;\r\n  pppuStack_bc \u003d (undefined4 ***)0x1248981e;\r\n  piVar2 \u003d (int *)func_0x124899f0();\r\n  if ((int *)*piVar2 \u003d\u003d (int *)0x0) {\r\n    pppuVar3 \u003d (undefined4 ***)0x0;\r\n  }\r\n  else {\r\n    pppuVar3 \u003d *(undefined4 ****)*piVar2;\r\n  }\r\n  ppuStack_4c \u003d pppuVar3;\r\n  if (iStack_50 !\u003d 0) {\r\n    pppuStack_bc \u003d (undefined4 ***)0x1248983b;\r\n    func_0x124899a0();\r\n    iStack_50 \u003d 0;\r\n  }\r\n  if (pppuVar3 \u003d\u003d (undefined4 ***)0x0) {\r\n    pppuStack_bc \u003d (undefined4 ***)0x0;\r\n  }\r\n  else {\r\n    pppuStack_bc \u003d pppuVar3;\r\n    iVar4 \u003d lstrlenW();\r\n    func_0x1285c960();\r\n    pppuStack_bc \u003d (undefined4 ***)func_0x1285b1b6(\u0026pppuStack_bc,pppuVar3,iVar4 * 2 + 2);\r\n  }\r\n  func_0x1285af34();\r\n  func_0x125f6b00(param_2,auStack_30,0x129e10e0);\r\n  func_0x125f6a20(param_2,puStack_7c,0x129e10d4);\r\n  while (puStack_7c !\u003d (undefined4 *)0x0) {\r\n    puVar1 \u003d *(undefined4 **)(iStack_80 + -4 + (int)puStack_7c * 4);\r\n    if (puVar1 !\u003d (undefined4 *)0x0) {\r\n      *puVar1 \u003d \u0026UNK_12908e74;\r\n      uStack_8._1_3_ \u003d (undefined3)((uint)uStack_8 \u003e\u003e 8);\r\n      uStack_8._0_1_ \u003d 0xd;\r\n      func_0x1285af46();\r\n      uStack_8._0_1_ \u003d 0xc;\r\n      func_0x1285af46();\r\n      uStack_8._0_1_ \u003d 0xb;\r\n      func_0x1285af46();\r\n      uStack_8._0_1_ \u003d 10;\r\n      func_0x1285af46();\r\n      uStack_8._0_1_ \u003d 9;\r\n      func_0x1240ddb0();\r\n      uStack_8._0_1_ \u003d 8;\r\n      func_0x1285af46();\r\n      uStack_8 \u003d CONCAT31(uStack_8._1_3_,7);\r\n      func_0x125f3280();\r\n      func_0x1285af58(puVar1);\r\n    }\r\n    func_0x1285af76((int)puStack_7c + -1,1);\r\n    pppuVar3 \u003d (undefined4 ***)ppuStack_4c;\r\n  }\r\n  SysFreeString(pppuVar3);\r\n  uStack_8 \u003d CONCAT31(uStack_8._1_3_,2);\r\n  func_0x1285af46();\r\n  SysFreeString(uStack_34);\r\n  uStack_8 \u003d 0xe;\r\n  func_0x1285af8e();\r\n  uStack_8 \u003d 0xffffffff;\r\n  func_0x125f3280();\r\n  *unaff_FS_OFFSET \u003d uStack_10;\r\n  return;\r\n}\r\n\r\n"
+    },
+    {
+      "requestedAddress": "12489b40",
+      "entry": "12489b40",
+      "name": "FUN_12489b40",
+      "signature": "undefined FUN_12489b40(void)",
+      "instructions": [
+        {
+          "address": "12489b40",
+          "text": "PUSH EBP"
+        },
+        {
+          "address": "12489b41",
+          "text": "MOV EBP,ESP"
+        },
+        {
+          "address": "12489b43",
+          "text": "PUSH -0x1"
+        },
+        {
+          "address": "12489b45",
+          "text": "PUSH 0x128a1fcd"
+        },
+        {
+          "address": "12489b4a",
+          "text": "MOV EAX,FS:[0x0]"
+        },
+        {
+          "address": "12489b50",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489b51",
+          "text": "MOV dword ptr FS:[0x0],ESP"
+        },
+        {
+          "address": "12489b58",
+          "text": "SUB ESP,0x4c"
+        },
+        {
+          "address": "12489b5b",
+          "text": "PUSH EBX"
+        },
+        {
+          "address": "12489b5c",
+          "text": "MOV EBX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "12489b5f",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "12489b60",
+          "text": "PUSH EDI"
+        },
+        {
+          "address": "12489b61",
+          "text": "PUSH 0x1"
+        },
+        {
+          "address": "12489b63",
+          "text": "PUSH 0x0"
+        },
+        {
+          "address": "12489b65",
+          "text": "PUSH 0x0"
+        },
+        {
+          "address": "12489b67",
+          "text": "PUSH 0x0"
+        },
+        {
+          "address": "12489b69",
+          "text": "LEA EAX,[EBP + -0x30]"
+        },
+        {
+          "address": "12489b6c",
+          "text": "PUSH 0x129e10d4"
+        },
+        {
+          "address": "12489b71",
+          "text": "MOV EDI,ECX"
+        },
+        {
+          "address": "12489b73",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489b74",
+          "text": "PUSH EBX"
+        },
+        {
+          "address": "12489b75",
+          "text": "MOV dword ptr [EBP + -0x18],EDI"
+        },
+        {
+          "address": "12489b78",
+          "text": "CALL 0x125f47f0"
+        },
+        {
+          "address": "12489b7d",
+          "text": "MOV EAX,dword ptr [EBP + -0x30]"
+        },
+        {
+          "address": "12489b80",
+          "text": "MOV byte ptr [EDI + 0xec],0x1"
+        },
+        {
+          "address": "12489b87",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "12489b89",
+          "text": "JZ 0x12489ef5"
+        },
+        {
+          "address": "12489b8f",
+          "text": "LEA ECX,[EBP + -0x58]"
+        },
+        {
+          "address": "12489b92",
+          "text": "MOV ESI,EAX"
+        },
+        {
+          "address": "12489b94",
+          "text": "CALL 0x125f3270"
+        },
+        {
+          "address": "12489b99",
+          "text": "LEA ECX,[EBP + -0x50]"
+        },
+        {
+          "address": "12489b9c",
+          "text": "MOV dword ptr [EBP + -0x4],0x0"
+        },
+        {
+          "address": "12489ba3",
+          "text": "CALL 0x12489b20"
+        },
+        {
+          "address": "12489ba8",
+          "text": "MOV dword ptr [EBP + -0x58],0x12908e90"
+        },
+        {
+          "address": "12489baf",
+          "text": "MOV dword ptr [EBP + -0x50],0x12908e7c"
+        },
+        {
+          "address": "12489bb6",
+          "text": "MOV dword ptr [EBP + -0x3c],ESI"
+        },
+        {
+          "address": "12489bb9",
+          "text": "MOV EAX,dword ptr [EDI + 0xdc]"
+        },
+        {
+          "address": "12489bbf",
+          "text": "MOV dword ptr [EBP + -0x4],0x1"
+        },
+        {
+          "address": "12489bc6",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "12489bc8",
+          "text": "JNZ 0x12489bd4"
+        },
+        {
+          "address": "12489bca",
+          "text": "PUSH 0x80004003"
+        },
+        {
+          "address": "12489bcf",
+          "text": "CALL 0x12893020"
+        },
+        {
+          "address": "12489bd4",
+          "text": "MOV ESI,dword ptr [EDI + 0xdc]"
+        },
+        {
+          "address": "12489bda",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "12489bdb",
+          "text": "MOV ECX,dword ptr [ESI]"
+        },
+        {
+          "address": "12489bdd",
+          "text": "CALL dword ptr [ECX + 0x10c]"
+        },
+        {
+          "address": "12489be3",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "12489be5",
+          "text": "JGE 0x12489bf3"
+        },
+        {
+          "address": "12489be7",
+          "text": "PUSH 0x129cae40"
+        },
+        {
+          "address": "12489bec",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "12489bed",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489bee",
+          "text": "CALL 0x1289302e"
+        },
+        {
+          "address": "12489bf3",
+          "text": "PUSH 0x0"
+        },
+        {
+          "address": "12489bf5",
+          "text": "LEA EDX,[EBP + -0x58]"
+        },
+        {
+          "address": "12489bf8",
+          "text": "PUSH 0x129e10ec"
+        },
+        {
+          "address": "12489bfd",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "12489bfe",
+          "text": "PUSH EBX"
+        },
+        {
+          "address": "12489bff",
+          "text": "MOV ECX,EDI"
+        },
+        {
+          "address": "12489c01",
+          "text": "CALL 0x125f5420"
+        },
+        {
+          "address": "12489c06",
+          "text": "MOV BL,AL"
+        },
+        {
+          "address": "12489c08",
+          "text": "TEST BL,BL"
+        },
+        {
+          "address": "12489c0a",
+          "text": "MOV byte ptr [EBP + -0xd],BL"
+        },
+        {
+          "address": "12489c0d",
+          "text": "JZ 0x12489ec3"
+        },
+        {
+          "address": "12489c13",
+          "text": "MOV EAX,dword ptr [EBP + -0x48]"
+        },
+        {
+          "address": "12489c16",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "12489c18",
+          "text": "JZ 0x12489ec3"
+        },
+        {
+          "address": "12489c1e",
+          "text": "MOV EAX,dword ptr [EBP + -0x4c]"
+        },
+        {
+          "address": "12489c21",
+          "text": "MOV ESI,dword ptr [EAX]"
+        },
+        {
+          "address": "12489c23",
+          "text": "MOV EAX,dword ptr [ESI + 0x8]"
+        },
+        {
+          "address": "12489c26",
+          "text": "CMP EAX,0x3"
+        },
+        {
+          "address": "12489c29",
+          "text": "JZ 0x12489c30"
+        },
+        {
+          "address": "12489c2b",
+          "text": "CMP EAX,0x4"
+        },
+        {
+          "address": "12489c2e",
+          "text": "JNZ 0x12489c4d"
+        },
+        {
+          "address": "12489c30",
+          "text": "MOV EAX,dword ptr [ESI + 0x8]"
+        },
+        {
+          "address": "12489c33",
+          "text": "CMP EAX,0x3"
+        },
+        {
+          "address": "12489c36",
+          "text": "JNZ 0x12489c41"
+        },
+        {
+          "address": "12489c38",
+          "text": "MOV dword ptr [ESI + 0x8],0x4"
+        },
+        {
+          "address": "12489c3f",
+          "text": "JMP 0x12489c4d"
+        },
+        {
+          "address": "12489c41",
+          "text": "CMP EAX,0x4"
+        },
+        {
+          "address": "12489c44",
+          "text": "JNZ 0x12489c4d"
+        },
+        {
+          "address": "12489c46",
+          "text": "MOV dword ptr [ESI + 0x8],0x3"
+        },
+        {
+          "address": "12489c4d",
+          "text": "LEA EAX,[ESI + 0xc]"
+        },
+        {
+          "address": "12489c50",
+          "text": "LEA ECX,[EDI + -0x54]"
+        },
+        {
+          "address": "12489c53",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489c54",
+          "text": "CALL 0x1248e200"
+        },
+        {
+          "address": "12489c59",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "12489c5b",
+          "text": "JNZ 0x12489e43"
+        },
+        {
+          "address": "12489c61",
+          "text": "LEA ECX,[EBP + -0x1c]"
+        },
+        {
+          "address": "12489c64",
+          "text": "CALL 0x1285af3a"
+        },
+        {
+          "address": "12489c69",
+          "text": "LEA ECX,[EBP + -0x1c]"
+        },
+        {
+          "address": "12489c6c",
+          "text": "MOV byte ptr [EBP + -0x4],0x2"
+        },
+        {
+          "address": "12489c70",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489c71",
+          "text": "LEA ECX,[ESI + 0x14]"
+        },
+        {
+          "address": "12489c74",
+          "text": "CALL 0x1240f570"
+        },
+        {
+          "address": "12489c79",
+          "text": "MOV EDX,dword ptr [EBP + -0x1c]"
+        },
+        {
+          "address": "12489c7c",
+          "text": "PUSH -0x1"
+        },
+        {
+          "address": "12489c7e",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "12489c7f",
+          "text": "CALL 0x12426530"
+        },
+        {
+          "address": "12489c84",
+          "text": "ADD ESP,0x8"
+        },
+        {
+          "address": "12489c87",
+          "text": "MOV dword ptr [EBP + -0x34],EAX"
+        },
+        {
+          "address": "12489c8a",
+          "text": "MOV EBX,dword ptr [ESI + 0x3c]"
+        },
+        {
+          "address": "12489c8d",
+          "text": "MOV byte ptr [EBP + -0x4],0x3"
+        },
+        {
+          "address": "12489c91",
+          "text": "TEST EBX,EBX"
+        },
+        {
+          "address": "12489c93",
+          "text": "JNZ 0x12489c9a"
+        },
+        {
+          "address": "12489c95",
+          "text": "MOV dword ptr [EBP + -0x20],EBX"
+        },
+        {
+          "address": "12489c98",
+          "text": "JMP 0x12489cbe"
+        },
+        {
+          "address": "12489c9a",
+          "text": "PUSH EBX"
+        },
+        {
+          "address": "12489c9b",
+          "text": "CALL dword ptr [0x12b22ad4]"
+        },
+        {
+          "address": "12489ca1",
+          "text": "MOV EDI,EAX"
+        },
+        {
+          "address": "12489ca3",
+          "text": "INC EDI"
+        },
+        {
+          "address": "12489ca4",
+          "text": "LEA EAX,[EDI + EDI*0x1]"
+        },
+        {
+          "address": "12489ca7",
+          "text": "ADD EAX,0x3"
+        },
+        {
+          "address": "12489caa",
+          "text": "AND AL,0xfc"
+        },
+        {
+          "address": "12489cac",
+          "text": "CALL 0x1285c960"
+        },
+        {
+          "address": "12489cb1",
+          "text": "MOV EAX,ESP"
+        },
+        {
+          "address": "12489cb3",
+          "text": "PUSH EDI"
+        },
+        {
+          "address": "12489cb4",
+          "text": "PUSH EBX"
+        },
+        {
+          "address": "12489cb5",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489cb6",
+          "text": "CALL 0x1285b29a"
+        },
+        {
+          "address": "12489cbb",
+          "text": "MOV dword ptr [EBP + -0x20],EAX"
+        },
+        {
+          "address": "12489cbe",
+          "text": "MOV EAX,dword ptr [ESI + 0x30]"
+        },
+        {
+          "address": "12489cc1",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "12489cc3",
+          "text": "MOV dword ptr [EBP + -0x14],EAX"
+        },
+        {
+          "address": "12489cc6",
+          "text": "JNZ 0x12489cd3"
+        },
+        {
+          "address": "12489cc8",
+          "text": "MOV EBX,dword ptr [0x12b22ad4]"
+        },
+        {
+          "address": "12489cce",
+          "text": "MOV dword ptr [EBP + -0x24],EAX"
+        },
+        {
+          "address": "12489cd1",
+          "text": "JMP 0x12489cfc"
+        },
+        {
+          "address": "12489cd3",
+          "text": "MOV EBX,dword ptr [0x12b22ad4]"
+        },
+        {
+          "address": "12489cd9",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489cda",
+          "text": "CALL EBX"
+        },
+        {
+          "address": "12489cdc",
+          "text": "MOV EDI,EAX"
+        },
+        {
+          "address": "12489cde",
+          "text": "INC EDI"
+        },
+        {
+          "address": "12489cdf",
+          "text": "LEA EAX,[EDI + EDI*0x1]"
+        },
+        {
+          "address": "12489ce2",
+          "text": "ADD EAX,0x3"
+        },
+        {
+          "address": "12489ce5",
+          "text": "AND AL,0xfc"
+        },
+        {
+          "address": "12489ce7",
+          "text": "CALL 0x1285c960"
+        },
+        {
+          "address": "12489cec",
+          "text": "MOV ECX,dword ptr [EBP + -0x14]"
+        },
+        {
+          "address": "12489cef",
+          "text": "MOV EAX,ESP"
+        },
+        {
+          "address": "12489cf1",
+          "text": "PUSH EDI"
+        },
+        {
+          "address": "12489cf2",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489cf3",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489cf4",
+          "text": "CALL 0x1285b29a"
+        },
+        {
+          "address": "12489cf9",
+          "text": "MOV dword ptr [EBP + -0x24],EAX"
+        },
+        {
+          "address": "12489cfc",
+          "text": "MOV EAX,dword ptr [ESI + 0x2c]"
+        },
+        {
+          "address": "12489cff",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "12489d01",
+          "text": "MOV dword ptr [EBP + -0x14],EAX"
+        },
+        {
+          "address": "12489d04",
+          "text": "JNZ 0x12489d0b"
+        },
+        {
+          "address": "12489d06",
+          "text": "MOV dword ptr [EBP + -0x28],EAX"
+        },
+        {
+          "address": "12489d09",
+          "text": "JMP 0x12489d2e"
+        },
+        {
+          "address": "12489d0b",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489d0c",
+          "text": "CALL EBX"
+        },
+        {
+          "address": "12489d0e",
+          "text": "MOV EDI,EAX"
+        },
+        {
+          "address": "12489d10",
+          "text": "INC EDI"
+        },
+        {
+          "address": "12489d11",
+          "text": "LEA EAX,[EDI + EDI*0x1]"
+        },
+        {
+          "address": "12489d14",
+          "text": "ADD EAX,0x3"
+        },
+        {
+          "address": "12489d17",
+          "text": "AND AL,0xfc"
+        },
+        {
+          "address": "12489d19",
+          "text": "CALL 0x1285c960"
+        },
+        {
+          "address": "12489d1e",
+          "text": "MOV EDX,dword ptr [EBP + -0x14]"
+        },
+        {
+          "address": "12489d21",
+          "text": "MOV EAX,ESP"
+        },
+        {
+          "address": "12489d23",
+          "text": "PUSH EDI"
+        },
+        {
+          "address": "12489d24",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "12489d25",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489d26",
+          "text": "CALL 0x1285b29a"
+        },
+        {
+          "address": "12489d2b",
+          "text": "MOV dword ptr [EBP + -0x28],EAX"
+        },
+        {
+          "address": "12489d2e",
+          "text": "MOV EAX,dword ptr [ESI + 0x28]"
+        },
+        {
+          "address": "12489d31",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "12489d33",
+          "text": "MOV dword ptr [EBP + -0x14],EAX"
+        },
+        {
+          "address": "12489d36",
+          "text": "JNZ 0x12489d3d"
+        },
+        {
+          "address": "12489d38",
+          "text": "MOV dword ptr [EBP + -0x2c],EAX"
+        },
+        {
+          "address": "12489d3b",
+          "text": "JMP 0x12489d60"
+        },
+        {
+          "address": "12489d3d",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489d3e",
+          "text": "CALL EBX"
+        },
+        {
+          "address": "12489d40",
+          "text": "MOV EDI,EAX"
+        },
+        {
+          "address": "12489d42",
+          "text": "INC EDI"
+        },
+        {
+          "address": "12489d43",
+          "text": "LEA EAX,[EDI + EDI*0x1]"
+        },
+        {
+          "address": "12489d46",
+          "text": "ADD EAX,0x3"
+        },
+        {
+          "address": "12489d49",
+          "text": "AND AL,0xfc"
+        },
+        {
+          "address": "12489d4b",
+          "text": "CALL 0x1285c960"
+        },
+        {
+          "address": "12489d50",
+          "text": "MOV ECX,dword ptr [EBP + -0x14]"
+        },
+        {
+          "address": "12489d53",
+          "text": "MOV EAX,ESP"
+        },
+        {
+          "address": "12489d55",
+          "text": "PUSH EDI"
+        },
+        {
+          "address": "12489d56",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489d57",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489d58",
+          "text": "CALL 0x1285b29a"
+        },
+        {
+          "address": "12489d5d",
+          "text": "MOV dword ptr [EBP + -0x2c],EAX"
+        },
+        {
+          "address": "12489d60",
+          "text": "MOV EAX,dword ptr [ESI + 0xc]"
+        },
+        {
+          "address": "12489d63",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "12489d65",
+          "text": "MOV dword ptr [EBP + -0x14],EAX"
+        },
+        {
+          "address": "12489d68",
+          "text": "JNZ 0x12489d6e"
+        },
+        {
+          "address": "12489d6a",
+          "text": "XOR EBX,EBX"
+        },
+        {
+          "address": "12489d6c",
+          "text": "JMP 0x12489d90"
+        },
+        {
+          "address": "12489d6e",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489d6f",
+          "text": "CALL EBX"
+        },
+        {
+          "address": "12489d71",
+          "text": "MOV EDI,EAX"
+        },
+        {
+          "address": "12489d73",
+          "text": "INC EDI"
+        },
+        {
+          "address": "12489d74",
+          "text": "LEA EAX,[EDI + EDI*0x1]"
+        },
+        {
+          "address": "12489d77",
+          "text": "ADD EAX,0x3"
+        },
+        {
+          "address": "12489d7a",
+          "text": "AND AL,0xfc"
+        },
+        {
+          "address": "12489d7c",
+          "text": "CALL 0x1285c960"
+        },
+        {
+          "address": "12489d81",
+          "text": "MOV EDX,dword ptr [EBP + -0x14]"
+        },
+        {
+          "address": "12489d84",
+          "text": "MOV EAX,ESP"
+        },
+        {
+          "address": "12489d86",
+          "text": "PUSH EDI"
+        },
+        {
+          "address": "12489d87",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "12489d88",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489d89",
+          "text": "CALL 0x1285b29a"
+        },
+        {
+          "address": "12489d8e",
+          "text": "MOV EBX,EAX"
+        },
+        {
+          "address": "12489d90",
+          "text": "MOV EAX,dword ptr [ESI + 0x40]"
+        },
+        {
+          "address": "12489d93",
+          "text": "MOV EDX,dword ptr [EBP + -0x20]"
+        },
+        {
+          "address": "12489d96",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489d97",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489d98",
+          "text": "MOV ECX,ESP"
+        },
+        {
+          "address": "12489d9a",
+          "text": "MOV dword ptr [EBP + -0x14],ESP"
+        },
+        {
+          "address": "12489d9d",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "12489d9e",
+          "text": "CALL 0x12425ed0"
+        },
+        {
+          "address": "12489da3",
+          "text": "MOV EAX,dword ptr [ESI + 0x38]"
+        },
+        {
+          "address": "12489da6",
+          "text": "MOV ECX,dword ptr [ESI + 0x34]"
+        },
+        {
+          "address": "12489da9",
+          "text": "MOV EDX,dword ptr [EBP + -0x24]"
+        },
+        {
+          "address": "12489dac",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489dad",
+          "text": "PUSH 0x0"
+        },
+        {
+          "address": "12489daf",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489db0",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489db1",
+          "text": "MOV byte ptr [EBP + -0x4],0x4"
+        },
+        {
+          "address": "12489db5",
+          "text": "MOV ECX,ESP"
+        },
+        {
+          "address": "12489db7",
+          "text": "MOV dword ptr [EBP + -0x20],ESP"
+        },
+        {
+          "address": "12489dba",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "12489dbb",
+          "text": "CALL 0x12425ed0"
+        },
+        {
+          "address": "12489dc0",
+          "text": "MOV EAX,dword ptr [EBP + -0x28]"
+        },
+        {
+          "address": "12489dc3",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489dc4",
+          "text": "MOV ECX,ESP"
+        },
+        {
+          "address": "12489dc6",
+          "text": "MOV dword ptr [EBP + -0x24],ESP"
+        },
+        {
+          "address": "12489dc9",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489dca",
+          "text": "MOV byte ptr [EBP + -0x4],0x5"
+        },
+        {
+          "address": "12489dce",
+          "text": "CALL 0x12425ed0"
+        },
+        {
+          "address": "12489dd3",
+          "text": "MOV EDX,dword ptr [EBP + -0x2c]"
+        },
+        {
+          "address": "12489dd6",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489dd7",
+          "text": "MOV ECX,ESP"
+        },
+        {
+          "address": "12489dd9",
+          "text": "MOV dword ptr [EBP + -0x28],ESP"
+        },
+        {
+          "address": "12489ddc",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "12489ddd",
+          "text": "MOV byte ptr [EBP + -0x4],0x6"
+        },
+        {
+          "address": "12489de1",
+          "text": "CALL 0x12425ed0"
+        },
+        {
+          "address": "12489de6",
+          "text": "MOV EDI,dword ptr [EBP + -0x34]"
+        },
+        {
+          "address": "12489de9",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489dea",
+          "text": "MOV ECX,ESP"
+        },
+        {
+          "address": "12489dec",
+          "text": "MOV dword ptr [EBP + -0x2c],ESP"
+        },
+        {
+          "address": "12489def",
+          "text": "PUSH EDI"
+        },
+        {
+          "address": "12489df0",
+          "text": "MOV byte ptr [EBP + -0x4],0x7"
+        },
+        {
+          "address": "12489df4",
+          "text": "CALL 0x12425ed0"
+        },
+        {
+          "address": "12489df9",
+          "text": "MOV EAX,dword ptr [ESI + 0x10]"
+        },
+        {
+          "address": "12489dfc",
+          "text": "MOV byte ptr [EBP + -0x4],0x8"
+        },
+        {
+          "address": "12489e00",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489e01",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489e02",
+          "text": "MOV ECX,ESP"
+        },
+        {
+          "address": "12489e04",
+          "text": "MOV dword ptr [EBP + -0x38],ESP"
+        },
+        {
+          "address": "12489e07",
+          "text": "PUSH EBX"
+        },
+        {
+          "address": "12489e08",
+          "text": "CALL 0x12425ed0"
+        },
+        {
+          "address": "12489e0d",
+          "text": "MOV ECX,dword ptr [ESI + 0x8]"
+        },
+        {
+          "address": "12489e10",
+          "text": "MOV EDX,dword ptr [EBP + -0x18]"
+        },
+        {
+          "address": "12489e13",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489e14",
+          "text": "MOV byte ptr [EBP + -0x4],0x3"
+        },
+        {
+          "address": "12489e18",
+          "text": "LEA ECX,[EDX + 0xdc]"
+        },
+        {
+          "address": "12489e1e",
+          "text": "CALL 0x12823de0"
+        },
+        {
+          "address": "12489e23",
+          "text": "MOV ECX,EAX"
+        },
+        {
+          "address": "12489e25",
+          "text": "CALL 0x1248a0e0"
+        },
+        {
+          "address": "12489e2a",
+          "text": "PUSH EDI"
+        },
+        {
+          "address": "12489e2b",
+          "text": "CALL dword ptr [0x12b241a0]"
+        },
+        {
+          "address": "12489e31",
+          "text": "LEA ECX,[EBP + -0x1c]"
+        },
+        {
+          "address": "12489e34",
+          "text": "MOV byte ptr [EBP + -0x4],0x1"
+        },
+        {
+          "address": "12489e38",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "12489e3d",
+          "text": "MOV BL,byte ptr [EBP + -0xd]"
+        },
+        {
+          "address": "12489e40",
+          "text": "MOV EDI,dword ptr [EBP + -0x18]"
+        },
+        {
+          "address": "12489e43",
+          "text": "TEST ESI,ESI"
+        },
+        {
+          "address": "12489e45",
+          "text": "MOV dword ptr [EBP + -0x38],ESI"
+        },
+        {
+          "address": "12489e48",
+          "text": "JZ 0x12489eac"
+        },
+        {
+          "address": "12489e4a",
+          "text": "MOV dword ptr [ESI],0x12908e74"
+        },
+        {
+          "address": "12489e50",
+          "text": "LEA ECX,[ESI + 0x3c]"
+        },
+        {
+          "address": "12489e53",
+          "text": "MOV byte ptr [EBP + -0x4],0xf"
+        },
+        {
+          "address": "12489e57",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "12489e5c",
+          "text": "LEA ECX,[ESI + 0x30]"
+        },
+        {
+          "address": "12489e5f",
+          "text": "MOV byte ptr [EBP + -0x4],0xe"
+        },
+        {
+          "address": "12489e63",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "12489e68",
+          "text": "LEA ECX,[ESI + 0x2c]"
+        },
+        {
+          "address": "12489e6b",
+          "text": "MOV byte ptr [EBP + -0x4],0xd"
+        },
+        {
+          "address": "12489e6f",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "12489e74",
+          "text": "LEA ECX,[ESI + 0x28]"
+        },
+        {
+          "address": "12489e77",
+          "text": "MOV byte ptr [EBP + -0x4],0xc"
+        },
+        {
+          "address": "12489e7b",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "12489e80",
+          "text": "LEA ECX,[ESI + 0x14]"
+        },
+        {
+          "address": "12489e83",
+          "text": "MOV byte ptr [EBP + -0x4],0xb"
+        },
+        {
+          "address": "12489e87",
+          "text": "CALL 0x1240ddb0"
+        },
+        {
+          "address": "12489e8c",
+          "text": "LEA ECX,[ESI + 0xc]"
+        },
+        {
+          "address": "12489e8f",
+          "text": "MOV byte ptr [EBP + -0x4],0xa"
+        },
+        {
+          "address": "12489e93",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "12489e98",
+          "text": "MOV ECX,ESI"
+        },
+        {
+          "address": "12489e9a",
+          "text": "MOV byte ptr [EBP + -0x4],0x1"
+        },
+        {
+          "address": "12489e9e",
+          "text": "CALL 0x125f3280"
+        },
+        {
+          "address": "12489ea3",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "12489ea4",
+          "text": "CALL 0x1285af58"
+        },
+        {
+          "address": "12489ea9",
+          "text": "ADD ESP,0x4"
+        },
+        {
+          "address": "12489eac",
+          "text": "PUSH 0x1"
+        },
+        {
+          "address": "12489eae",
+          "text": "PUSH 0x0"
+        },
+        {
+          "address": "12489eb0",
+          "text": "LEA ECX,[EBP + -0x50]"
+        },
+        {
+          "address": "12489eb3",
+          "text": "CALL 0x1285af76"
+        },
+        {
+          "address": "12489eb8",
+          "text": "MOV EAX,dword ptr [EBP + -0x48]"
+        },
+        {
+          "address": "12489ebb",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "12489ebd",
+          "text": "JNZ 0x12489c1e"
+        },
+        {
+          "address": "12489ec3",
+          "text": "LEA ECX,[EBP + -0x58]"
+        },
+        {
+          "address": "12489ec6",
+          "text": "LEA EAX,[EBP + -0x50]"
+        },
+        {
+          "address": "12489ec9",
+          "text": "NEG ECX"
+        },
+        {
+          "address": "12489ecb",
+          "text": "SBB ECX,ECX"
+        },
+        {
+          "address": "12489ecd",
+          "text": "MOV dword ptr [EBP + -0x4],0x10"
+        },
+        {
+          "address": "12489ed4",
+          "text": "AND ECX,EAX"
+        },
+        {
+          "address": "12489ed6",
+          "text": "CALL 0x1285af8e"
+        },
+        {
+          "address": "12489edb",
+          "text": "LEA ECX,[EBP + -0x58]"
+        },
+        {
+          "address": "12489ede",
+          "text": "MOV dword ptr [EBP + -0x4],0xffffffff"
+        },
+        {
+          "address": "12489ee5",
+          "text": "CALL 0x125f3280"
+        },
+        {
+          "address": "12489eea",
+          "text": "TEST BL,BL"
+        },
+        {
+          "address": "12489eec",
+          "text": "JZ 0x1248a016"
+        },
+        {
+          "address": "12489ef2",
+          "text": "MOV EBX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "12489ef5",
+          "text": "LEA ECX,[EBP + 0x8]"
+        },
+        {
+          "address": "12489ef8",
+          "text": "CALL 0x1285af3a"
+        },
+        {
+          "address": "12489efd",
+          "text": "PUSH 0x12b127ac"
+        },
+        {
+          "address": "12489f02",
+          "text": "LEA ECX,[EBP + -0x2c]"
+        },
+        {
+          "address": "12489f05",
+          "text": "MOV dword ptr [EBP + -0x4],0x11"
+        },
+        {
+          "address": "12489f0c",
+          "text": "CALL 0x1285b21c"
+        },
+        {
+          "address": "12489f11",
+          "text": "LEA ECX,[EBP + -0x2c]"
+        },
+        {
+          "address": "12489f14",
+          "text": "PUSH 0x1"
+        },
+        {
+          "address": "12489f16",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489f17",
+          "text": "LEA EDX,[EBP + 0x8]"
+        },
+        {
+          "address": "12489f1a",
+          "text": "PUSH 0x129e10e0"
+        },
+        {
+          "address": "12489f1f",
+          "text": "PUSH EDX"
+        },
+        {
+          "address": "12489f20",
+          "text": "PUSH EBX"
+        },
+        {
+          "address": "12489f21",
+          "text": "MOV ECX,EDI"
+        },
+        {
+          "address": "12489f23",
+          "text": "MOV byte ptr [EBP + -0x4],0x12"
+        },
+        {
+          "address": "12489f27",
+          "text": "CALL 0x125f4d40"
+        },
+        {
+          "address": "12489f2c",
+          "text": "LEA ECX,[EBP + -0x2c]"
+        },
+        {
+          "address": "12489f2f",
+          "text": "MOV byte ptr [EBP + -0xd],AL"
+        },
+        {
+          "address": "12489f32",
+          "text": "MOV byte ptr [EBP + -0x4],0x11"
+        },
+        {
+          "address": "12489f36",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "12489f3b",
+          "text": "MOV EAX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "12489f3e",
+          "text": "PUSH 0x12b127ac"
+        },
+        {
+          "address": "12489f43",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489f44",
+          "text": "CALL dword ptr [0x12b24048]"
+        },
+        {
+          "address": "12489f4a",
+          "text": "ADD ESP,0x8"
+        },
+        {
+          "address": "12489f4d",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "12489f4f",
+          "text": "JZ 0x12489ffb"
+        },
+        {
+          "address": "12489f55",
+          "text": "MOV EAX,dword ptr [EBP + 0x8]"
+        },
+        {
+          "address": "12489f58",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "12489f5a",
+          "text": "MOV EDI,EAX"
+        },
+        {
+          "address": "12489f5c",
+          "text": "JZ 0x12489f81"
+        },
+        {
+          "address": "12489f5e",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489f5f",
+          "text": "CALL dword ptr [0x12b22ad4]"
+        },
+        {
+          "address": "12489f65",
+          "text": "MOV ESI,EAX"
+        },
+        {
+          "address": "12489f67",
+          "text": "INC ESI"
+        },
+        {
+          "address": "12489f68",
+          "text": "LEA EAX,[ESI + ESI*0x1]"
+        },
+        {
+          "address": "12489f6b",
+          "text": "ADD EAX,0x3"
+        },
+        {
+          "address": "12489f6e",
+          "text": "AND AL,0xfc"
+        },
+        {
+          "address": "12489f70",
+          "text": "CALL 0x1285c960"
+        },
+        {
+          "address": "12489f75",
+          "text": "MOV EAX,ESP"
+        },
+        {
+          "address": "12489f77",
+          "text": "PUSH ESI"
+        },
+        {
+          "address": "12489f78",
+          "text": "PUSH EDI"
+        },
+        {
+          "address": "12489f79",
+          "text": "PUSH EAX"
+        },
+        {
+          "address": "12489f7a",
+          "text": "CALL 0x1285b29a"
+        },
+        {
+          "address": "12489f7f",
+          "text": "MOV EDI,EAX"
+        },
+        {
+          "address": "12489f81",
+          "text": "PUSH ECX"
+        },
+        {
+          "address": "12489f82",
+          "text": "MOV dword ptr [EBP + -0x38],ESP"
+        },
+        {
+          "address": "12489f85",
+          "text": "MOV EBX,ESP"
+        },
+        {
+          "address": "12489f87",
+          "text": "PUSH 0xc"
+        },
+        {
+          "address": "12489f89",
+          "text": "CALL 0x1285af94"
+        },
+        {
+          "address": "12489f8e",
+          "text": "MOV ESI,EAX"
+        },
+        {
+          "address": "12489f90",
+          "text": "ADD ESP,0x4"
+        },
+        {
+          "address": "12489f93",
+          "text": "MOV dword ptr [EBP + -0x34],ESI"
+        },
+        {
+          "address": "12489f96",
+          "text": "TEST ESI,ESI"
+        },
+        {
+          "address": "12489f98",
+          "text": "MOV byte ptr [EBP + -0x4],0x13"
+        },
+        {
+          "address": "12489f9c",
+          "text": "JZ 0x12489fc9"
+        },
+        {
+          "address": "12489f9e",
+          "text": "PUSH EDI"
+        },
+        {
+          "address": "12489f9f",
+          "text": "MOV dword ptr [ESI + 0x4],0x0"
+        },
+        {
+          "address": "12489fa6",
+          "text": "MOV dword ptr [ESI + 0x8],0x1"
+        },
+        {
+          "address": "12489fad",
+          "text": "CALL dword ptr [0x12b241d0]"
+        },
+        {
+          "address": "12489fb3",
+          "text": "TEST EAX,EAX"
+        },
+        {
+          "address": "12489fb5",
+          "text": "MOV dword ptr [ESI],EAX"
+        },
+        {
+          "address": "12489fb7",
+          "text": "JNZ 0x12489fcb"
+        },
+        {
+          "address": "12489fb9",
+          "text": "TEST EDI,EDI"
+        },
+        {
+          "address": "12489fbb",
+          "text": "JZ 0x12489fcb"
+        },
+        {
+          "address": "12489fbd",
+          "text": "PUSH 0x8007000e"
+        },
+        {
+          "address": "12489fc2",
+          "text": "CALL 0x12893020"
+        },
+        {
+          "address": "12489fc7",
+          "text": "JMP 0x12489fcb"
+        },
+        {
+          "address": "12489fc9",
+          "text": "XOR ESI,ESI"
+        },
+        {
+          "address": "12489fcb",
+          "text": "TEST ESI,ESI"
+        },
+        {
+          "address": "12489fcd",
+          "text": "MOV byte ptr [EBP + -0x4],0x11"
+        },
+        {
+          "address": "12489fd1",
+          "text": "MOV dword ptr [EBX],ESI"
+        },
+        {
+          "address": "12489fd3",
+          "text": "JNZ 0x12489fdf"
+        },
+        {
+          "address": "12489fd5",
+          "text": "PUSH 0x8007000e"
+        },
+        {
+          "address": "12489fda",
+          "text": "CALL 0x12893020"
+        },
+        {
+          "address": "12489fdf",
+          "text": "MOV ECX,dword ptr [EBP + -0x18]"
+        },
+        {
+          "address": "12489fe2",
+          "text": "MOV byte ptr [EBP + -0x4],0x11"
+        },
+        {
+          "address": "12489fe6",
+          "text": "ADD ECX,0xdc"
+        },
+        {
+          "address": "12489fec",
+          "text": "CALL 0x12823de0"
+        },
+        {
+          "address": "12489ff1",
+          "text": "MOV ECX,EAX"
+        },
+        {
+          "address": "12489ff3",
+          "text": "CALL 0x1248a040"
+        },
+        {
+          "address": "12489ff8",
+          "text": "MOV EDI,dword ptr [EBP + -0x18]"
+        },
+        {
+          "address": "12489ffb",
+          "text": "LEA ECX,[EBP + 0x8]"
+        },
+        {
+          "address": "12489ffe",
+          "text": "MOV dword ptr [EBP + -0x4],0xffffffff"
+        },
+        {
+          "address": "1248a005",
+          "text": "CALL 0x1285af46"
+        },
+        {
+          "address": "1248a00a",
+          "text": "MOV AL,byte ptr [EBP + -0xd]"
+        },
+        {
+          "address": "1248a00d",
+          "text": "MOV byte ptr [EDI + 0xec],0x0"
+        },
+        {
+          "address": "1248a014",
+          "text": "JMP 0x1248a01f"
+        },
+        {
+          "address": "1248a016",
+          "text": "MOV byte ptr [EDI + 0xec],0x0"
+        },
+        {
+          "address": "1248a01d",
+          "text": "MOV AL,BL"
+        },
+        {
+          "address": "1248a01f",
+          "text": "MOV ECX,dword ptr [EBP + -0xc]"
+        },
+        {
+          "address": "1248a022",
+          "text": "LEA ESP,[EBP + -0x64]"
+        },
+        {
+          "address": "1248a025",
+          "text": "MOV dword ptr FS:[0x0],ECX"
+        },
+        {
+          "address": "1248a02c",
+          "text": "POP EDI"
+        },
+        {
+          "address": "1248a02d",
+          "text": "POP ESI"
+        },
+        {
+          "address": "1248a02e",
+          "text": "POP EBX"
+        },
+        {
+          "address": "1248a02f",
+          "text": "MOV ESP,EBP"
+        },
+        {
+          "address": "1248a031",
+          "text": "POP EBP"
+        },
+        {
+          "address": "1248a032",
+          "text": "RET 0x4"
+        }
+      ],
+      "calls": [
+        {
+          "site": "12489b78",
+          "target": "125f47f0"
+        },
+        {
+          "site": "12489b94",
+          "target": "125f3270"
+        },
+        {
+          "site": "12489ba3",
+          "target": "12489b20"
+        },
+        {
+          "site": "12489bcf",
+          "target": "12893020"
+        },
+        {
+          "site": "12489bee",
+          "target": "1289302e"
+        },
+        {
+          "site": "12489c01",
+          "target": "125f5420"
+        },
+        {
+          "site": "12489c54",
+          "target": "1248e200"
+        },
+        {
+          "site": "12489c64",
+          "target": "1285af3a"
+        },
+        {
+          "site": "12489c74",
+          "target": "1240f570"
+        },
+        {
+          "site": "12489c7f",
+          "target": "12426530"
+        },
+        {
+          "site": "12489cac",
+          "target": "1285c960"
+        },
+        {
+          "site": "12489cb6",
+          "target": "1285b29a"
+        },
+        {
+          "site": "12489ce7",
+          "target": "1285c960"
+        },
+        {
+          "site": "12489cf4",
+          "target": "1285b29a"
+        },
+        {
+          "site": "12489d19",
+          "target": "1285c960"
+        },
+        {
+          "site": "12489d26",
+          "target": "1285b29a"
+        },
+        {
+          "site": "12489d4b",
+          "target": "1285c960"
+        },
+        {
+          "site": "12489d58",
+          "target": "1285b29a"
+        },
+        {
+          "site": "12489d7c",
+          "target": "1285c960"
+        },
+        {
+          "site": "12489d89",
+          "target": "1285b29a"
+        },
+        {
+          "site": "12489d9e",
+          "target": "12425ed0"
+        },
+        {
+          "site": "12489dbb",
+          "target": "12425ed0"
+        },
+        {
+          "site": "12489dce",
+          "target": "12425ed0"
+        },
+        {
+          "site": "12489de1",
+          "target": "12425ed0"
+        },
+        {
+          "site": "12489df4",
+          "target": "12425ed0"
+        },
+        {
+          "site": "12489e08",
+          "target": "12425ed0"
+        },
+        {
+          "site": "12489e1e",
+          "target": "12823de0"
+        },
+        {
+          "site": "12489e25",
+          "target": "1248a0e0"
+        },
+        {
+          "site": "12489e38",
+          "target": "1285af46"
+        },
+        {
+          "site": "12489e57",
+          "target": "1285af46"
+        },
+        {
+          "site": "12489e63",
+          "target": "1285af46"
+        },
+        {
+          "site": "12489e6f",
+          "target": "1285af46"
+        },
+        {
+          "site": "12489e7b",
+          "target": "1285af46"
+        },
+        {
+          "site": "12489e87",
+          "target": "1240ddb0"
+        },
+        {
+          "site": "12489e93",
+          "target": "1285af46"
+        },
+        {
+          "site": "12489e9e",
+          "target": "125f3280"
+        },
+        {
+          "site": "12489ea4",
+          "target": "1285af58"
+        },
+        {
+          "site": "12489eb3",
+          "target": "1285af76"
+        },
+        {
+          "site": "12489ed6",
+          "target": "1285af8e"
+        },
+        {
+          "site": "12489ee5",
+          "target": "125f3280"
+        },
+        {
+          "site": "12489ef8",
+          "target": "1285af3a"
+        },
+        {
+          "site": "12489f0c",
+          "target": "1285b21c"
+        },
+        {
+          "site": "12489f27",
+          "target": "125f4d40"
+        },
+        {
+          "site": "12489f36",
+          "target": "1285af46"
+        },
+        {
+          "site": "12489f70",
+          "target": "1285c960"
+        },
+        {
+          "site": "12489f7a",
+          "target": "1285b29a"
+        },
+        {
+          "site": "12489f89",
+          "target": "1285af94"
+        },
+        {
+          "site": "12489fc2",
+          "target": "12893020"
+        },
+        {
+          "site": "12489fda",
+          "target": "12893020"
+        },
+        {
+          "site": "12489fec",
+          "target": "12823de0"
+        },
+        {
+          "site": "12489ff3",
+          "target": "1248a040"
+        },
+        {
+          "site": "1248a005",
+          "target": "1285af46"
+        }
+      ],
+      "decompileCompleted": true,
+      "pseudocode": "\r\nchar __thiscall FUN_12489b40(int param_1,int *param_2)\r\n\r\n{\r\n  char cVar1;\r\n  int iVar2;\r\n  int *piVar3;\r\n  int *piVar4;\r\n  int *extraout_ECX;\r\n  int *extraout_ECX_00;\r\n  int *extraout_ECX_01;\r\n  int *extraout_ECX_02;\r\n  int *extraout_ECX_03;\r\n  int *extraout_ECX_04;\r\n  undefined4 uVar5;\r\n  undefined4 *unaff_FS_OFFSET;\r\n  undefined1 auStack_e0 [4];\r\n  int iStack_dc;\r\n  int *piStack_d8;\r\n  undefined4 uStack_d4;\r\n  undefined1 *puStack_d0;\r\n  undefined4 uStack_cc;\r\n  undefined4 uStack_c8;\r\n  undefined4 uStack_c4;\r\n  undefined4 uStack_c0;\r\n  int iStack_bc;\r\n  int iStack_b8;\r\n  undefined4 uStack_b4;\r\n  undefined1 *puStack_b0;\r\n  int *piStack_ac;\r\n  int *piStack_a8;\r\n  int *piStack_a4;\r\n  int *piStack_a0;\r\n  int *piStack_9c;\r\n  int *piStack_98;\r\n  undefined **ppuStack_94;\r\n  undefined1 **ppuStack_90;\r\n  undefined4 uStack_8c;\r\n  int *piStack_88;\r\n  int *piStack_84;\r\n  int *piStack_80;\r\n  undefined4 uStack_7c;\r\n  undefined4 uStack_78;\r\n  undefined4 uStack_74;\r\n  undefined4 uStack_70;\r\n  undefined4 uStack_6c;\r\n  undefined *apuStack_5c [2];\r\n  undefined *puStack_54;\r\n  undefined4 *puStack_50;\r\n  int iStack_4c;\r\n  int iStack_40;\r\n  int *piStack_3c;\r\n  int *piStack_38;\r\n  int iStack_34;\r\n  undefined1 *puStack_30;\r\n  undefined1 *puStack_2c;\r\n  undefined1 *puStack_28;\r\n  undefined1 *puStack_24;\r\n  int *piStack_20;\r\n  int iStack_1c;\r\n  int *piStack_18;\r\n  char cStack_11;\r\n  undefined4 uStack_10;\r\n  undefined *puStack_c;\r\n  undefined4 uStack_8;\r\n  \r\n  piVar4 \u003d param_2;\r\n  uStack_8 \u003d 0xffffffff;\r\n  puStack_c \u003d \u0026UNK_128a1fcd;\r\n  uStack_10 \u003d *unaff_FS_OFFSET;\r\n  *unaff_FS_OFFSET \u003d \u0026uStack_10;\r\n  uStack_6c \u003d 1;\r\n  uStack_70 \u003d 0;\r\n  uStack_74 \u003d 0;\r\n  uStack_78 \u003d 0;\r\n  piStack_80 \u003d \u0026iStack_34;\r\n  uStack_7c \u003d 0x129e10d4;\r\n  piStack_84 \u003d param_2;\r\n  piStack_88 \u003d (int *)0x12489b7d;\r\n  iStack_1c \u003d param_1;\r\n  func_0x125f47f0();\r\n  *(undefined1 *)(param_1 + 0xec) \u003d 1;\r\n  if (iStack_34 !\u003d 0) {\r\n    piStack_88 \u003d (int *)0x12489b99;\r\n    func_0x125f3270();\r\n    uStack_8 \u003d 0;\r\n    piStack_88 \u003d (int *)0x12489ba8;\r\n    func_0x12489b20();\r\n    apuStack_5c[0] \u003d \u0026UNK_12908e90;\r\n    puStack_54 \u003d \u0026UNK_12908e7c;\r\n    iStack_40 \u003d iStack_34;\r\n    uStack_8 \u003d 1;\r\n    if (*(int *)(param_1 + 0xdc) \u003d\u003d 0) {\r\n      piStack_88 \u003d (int *)0x80004003;\r\n      uStack_8c \u003d 0x12489bd4;\r\n      func_0x12893020();\r\n    }\r\n    piVar3 \u003d *(int **)(param_1 + 0xdc);\r\n    uStack_8c \u003d 0x12489be3;\r\n    piStack_88 \u003d piVar3;\r\n    ppuStack_94 \u003d (undefined **)(**(code **)(*piVar3 + 0x10c))();\r\n    if ((int)ppuStack_94 \u003c 0) {\r\n      uStack_8c \u003d 0x129cae40;\r\n      piStack_98 \u003d (int *)0x12489bf3;\r\n      ppuStack_90 \u003d (undefined1 **)piVar3;\r\n      func_0x1289302e();\r\n    }\r\n    uStack_8c \u003d 0;\r\n    ppuStack_94 \u003d apuStack_5c;\r\n    ppuStack_90 \u003d (undefined1 **)0x129e10ec;\r\n    piStack_98 \u003d piVar4;\r\n    piStack_9c \u003d (int *)0x12489c06;\r\n    cVar1 \u003d func_0x125f5420();\r\n    cStack_11 \u003d cVar1;\r\n    if (cVar1 !\u003d \u0027\\0\u0027) {\r\n      while (iStack_4c !\u003d 0) {\r\n        piVar4 \u003d (int *)*puStack_50;\r\n        if ((piVar4[2] \u003d\u003d 3) || (piVar4[2] \u003d\u003d 4)) {\r\n          if (piVar4[2] \u003d\u003d 3) {\r\n            piVar4[2] \u003d 4;\r\n          }\r\n          else if (piVar4[2] \u003d\u003d 4) {\r\n            piVar4[2] \u003d 3;\r\n          }\r\n        }\r\n        piStack_9c \u003d piVar4 + 3;\r\n        piStack_a0 \u003d (int *)0x12489c59;\r\n        iVar2 \u003d func_0x1248e200();\r\n        if (iVar2 \u003d\u003d 0) {\r\n          piStack_a0 \u003d (int *)0x12489c69;\r\n          func_0x1285af3a();\r\n          piStack_a0 \u003d (int *)\u0026piStack_20;\r\n          uStack_8._0_1_ \u003d 2;\r\n          piStack_a4 \u003d (int *)0x12489c79;\r\n          func_0x1240f570();\r\n          piStack_a4 \u003d (int *)0xffffffff;\r\n          piStack_a8 \u003d piStack_20;\r\n          piStack_ac \u003d (int *)0x12489c84;\r\n          piStack_38 \u003d (int *)func_0x12426530();\r\n          piVar3 \u003d (int *)piVar4[0xf];\r\n          uStack_8 \u003d CONCAT31(uStack_8._1_3_,3);\r\n          if (piVar3 \u003d\u003d (int *)0x0) {\r\n            puStack_24 \u003d (undefined1 *)0x0;\r\n            piStack_a8 \u003d extraout_ECX;\r\n          }\r\n          else {\r\n            piStack_a8 \u003d (int *)0x12489ca1;\r\n            piStack_a4 \u003d piVar3;\r\n            iVar2 \u003d lstrlenA();\r\n            piStack_a8 \u003d (int *)0x12489cb1;\r\n            func_0x1285c960();\r\n            uStack_b4 \u003d 0x12489cbb;\r\n            puStack_b0 \u003d (undefined1 *)\u0026piStack_a4;\r\n            piStack_ac \u003d piVar3;\r\n            piStack_a8 \u003d (int *)(iVar2 + 1);\r\n            puStack_24 \u003d (undefined1 *)func_0x1285b29a();\r\n            piStack_a8 \u003d extraout_ECX_00;\r\n          }\r\n          piStack_a4 \u003d (int *)piVar4[0xc];\r\n          if (piStack_a4 \u003d\u003d (int *)0x0) {\r\n            puStack_28 \u003d (undefined1 *)0x0;\r\n          }\r\n          else {\r\n            piStack_a8 \u003d (int *)0x12489cdc;\r\n            piStack_18 \u003d piStack_a4;\r\n            iVar2 \u003d lstrlenA();\r\n            piStack_a8 \u003d (int *)0x12489cec;\r\n            func_0x1285c960();\r\n            piStack_ac \u003d piStack_18;\r\n            uStack_b4 \u003d 0x12489cf9;\r\n            puStack_b0 \u003d (undefined1 *)\u0026piStack_a4;\r\n            piStack_a8 \u003d (int *)(iVar2 + 1);\r\n            puStack_28 \u003d (undefined1 *)func_0x1285b29a();\r\n            piStack_a8 \u003d extraout_ECX_01;\r\n          }\r\n          piStack_a4 \u003d (int *)piVar4[0xb];\r\n          if (piStack_a4 \u003d\u003d (int *)0x0) {\r\n            puStack_2c \u003d (undefined1 *)0x0;\r\n          }\r\n          else {\r\n            piStack_a8 \u003d (int *)0x12489d0e;\r\n            piStack_18 \u003d piStack_a4;\r\n            iVar2 \u003d lstrlenA();\r\n            piStack_a8 \u003d (int *)0x12489d1e;\r\n            func_0x1285c960();\r\n            piStack_ac \u003d piStack_18;\r\n            uStack_b4 \u003d 0x12489d2b;\r\n            puStack_b0 \u003d (undefined1 *)\u0026piStack_a4;\r\n            piStack_a8 \u003d (int *)(iVar2 + 1);\r\n            puStack_2c \u003d (undefined1 *)func_0x1285b29a();\r\n            piStack_a8 \u003d extraout_ECX_02;\r\n          }\r\n          piStack_a4 \u003d (int *)piVar4[10];\r\n          if (piStack_a4 \u003d\u003d (int *)0x0) {\r\n            puStack_30 \u003d (undefined1 *)0x0;\r\n          }\r\n          else {\r\n            piStack_a8 \u003d (int *)0x12489d40;\r\n            piStack_18 \u003d piStack_a4;\r\n            iVar2 \u003d lstrlenA();\r\n            piStack_a8 \u003d (int *)0x12489d50;\r\n            func_0x1285c960();\r\n            piStack_ac \u003d piStack_18;\r\n            uStack_b4 \u003d 0x12489d5d;\r\n            puStack_b0 \u003d (undefined1 *)\u0026piStack_a4;\r\n            piStack_a8 \u003d (int *)(iVar2 + 1);\r\n            puStack_30 \u003d (undefined1 *)func_0x1285b29a();\r\n            piStack_a8 \u003d extraout_ECX_03;\r\n          }\r\n          piStack_a4 \u003d (int *)piVar4[3];\r\n          if (piStack_a4 \u003d\u003d (int *)0x0) {\r\n            uVar5 \u003d 0;\r\n          }\r\n          else {\r\n            piStack_a8 \u003d (int *)0x12489d71;\r\n            piStack_18 \u003d piStack_a4;\r\n            iVar2 \u003d lstrlenA();\r\n            piStack_a8 \u003d (int *)0x12489d81;\r\n            func_0x1285c960();\r\n            piStack_ac \u003d piStack_18;\r\n            uStack_b4 \u003d 0x12489d8e;\r\n            puStack_b0 \u003d (undefined1 *)\u0026piStack_a4;\r\n            piStack_a8 \u003d (int *)(iVar2 + 1);\r\n            uVar5 \u003d func_0x1285b29a();\r\n            piStack_a8 \u003d extraout_ECX_04;\r\n          }\r\n          piStack_a4 \u003d (int *)piVar4[0x10];\r\n          piStack_18 \u003d (int *)\u0026piStack_a8;\r\n          piStack_ac \u003d (int *)puStack_24;\r\n          puStack_b0 \u003d (undefined1 *)0x12489da3;\r\n          func_0x12425ed0();\r\n          puStack_b0 \u003d (undefined1 *)piVar4[0xe];\r\n          iStack_bc \u003d piVar4[0xd];\r\n          uStack_b4 \u003d 0;\r\n          puStack_24 \u003d (undefined1 *)\u0026iStack_bc;\r\n          uStack_8._0_1_ \u003d 4;\r\n          uStack_c0 \u003d puStack_28;\r\n          uStack_c4 \u003d 0x12489dc0;\r\n          iStack_b8 \u003d iStack_bc;\r\n          func_0x12425ed0();\r\n          puStack_28 \u003d (undefined1 *)\u0026uStack_c4;\r\n          uStack_c8 \u003d puStack_2c;\r\n          uStack_8._0_1_ \u003d 5;\r\n          uStack_cc \u003d 0x12489dd3;\r\n          func_0x12425ed0();\r\n          puStack_2c \u003d (undefined1 *)\u0026uStack_cc;\r\n          puStack_d0 \u003d puStack_30;\r\n          uStack_8._0_1_ \u003d 6;\r\n          uStack_d4 \u003d 0x12489de6;\r\n          func_0x12425ed0();\r\n          piVar3 \u003d piStack_38;\r\n          puStack_30 \u003d (undefined1 *)\u0026uStack_d4;\r\n          piStack_d8 \u003d piStack_38;\r\n          uStack_8._0_1_ \u003d 7;\r\n          iStack_dc \u003d 0x12489df9;\r\n          func_0x12425ed0();\r\n          iStack_dc \u003d piVar4[4];\r\n          uStack_8._0_1_ \u003d 8;\r\n          piStack_3c \u003d (int *)auStack_e0;\r\n          func_0x12425ed0(uVar5);\r\n          uStack_8._0_1_ \u003d 3;\r\n          func_0x12823de0(piVar4[2]);\r\n          func_0x1248a0e0();\r\n          SysFreeString(piVar3);\r\n          uStack_8 \u003d CONCAT31(uStack_8._1_3_,1);\r\n          func_0x1285af46();\r\n          param_1 \u003d iStack_1c;\r\n          cVar1 \u003d cStack_11;\r\n        }\r\n        piStack_3c \u003d piVar4;\r\n        if (piVar4 !\u003d (int *)0x0) {\r\n          *piVar4 \u003d (int)\u0026UNK_12908e74;\r\n          uStack_8._0_1_ \u003d 0xf;\r\n          piStack_a0 \u003d (int *)0x12489e5c;\r\n          func_0x1285af46();\r\n          uStack_8._0_1_ \u003d 0xe;\r\n          piStack_a0 \u003d (int *)0x12489e68;\r\n          func_0x1285af46();\r\n          uStack_8._0_1_ \u003d 0xd;\r\n          piStack_a0 \u003d (int *)0x12489e74;\r\n          func_0x1285af46();\r\n          uStack_8._0_1_ \u003d 0xc;\r\n          piStack_a0 \u003d (int *)0x12489e80;\r\n          func_0x1285af46();\r\n          uStack_8._0_1_ \u003d 0xb;\r\n          piStack_a0 \u003d (int *)0x12489e8c;\r\n          func_0x1240ddb0();\r\n          uStack_8._0_1_ \u003d 10;\r\n          piStack_a0 \u003d (int *)0x12489e98;\r\n          func_0x1285af46();\r\n          uStack_8 \u003d CONCAT31(uStack_8._1_3_,1);\r\n          piStack_a0 \u003d (int *)0x12489ea3;\r\n          func_0x125f3280();\r\n          piStack_a4 \u003d (int *)0x12489ea9;\r\n          piStack_a0 \u003d piVar4;\r\n          func_0x1285af58();\r\n        }\r\n        piStack_a0 \u003d (int *)0x1;\r\n        piStack_a4 \u003d (int *)0x0;\r\n        piStack_a8 \u003d (int *)0x12489eb8;\r\n        func_0x1285af76();\r\n      }\r\n    }\r\n    uStack_8 \u003d 0x10;\r\n    piStack_9c \u003d (int *)0x12489edb;\r\n    func_0x1285af8e();\r\n    uStack_8 \u003d 0xffffffff;\r\n    piStack_9c \u003d (int *)0x12489eea;\r\n    func_0x125f3280();\r\n    piVar4 \u003d param_2;\r\n    if (cVar1 \u003d\u003d \u0027\\0\u0027) {\r\n      *(undefined1 *)(param_1 + 0xec) \u003d 0;\r\n      cStack_11 \u003d 0;\r\n      goto LAB_1248a01f;\r\n    }\r\n  }\r\n  piStack_88 \u003d (int *)0x12489efd;\r\n  func_0x1285af3a();\r\n  piStack_88 \u003d (int *)0x12b127ac;\r\n  uStack_8 \u003d 0x11;\r\n  uStack_8c \u003d 0x12489f11;\r\n  func_0x1285b21c();\r\n  ppuStack_90 \u003d \u0026puStack_30;\r\n  uStack_8c \u003d 1;\r\n  piStack_98 \u003d (int *)\u0026param_2;\r\n  ppuStack_94 \u003d (undefined **)0x129e10e0;\r\n  uStack_8._0_1_ \u003d 0x12;\r\n  piStack_a0 \u003d (int *)0x12489f2c;\r\n  piStack_9c \u003d piVar4;\r\n  cStack_11 \u003d func_0x125f4d40();\r\n  uStack_8 \u003d CONCAT31(uStack_8._1_3_,0x11);\r\n  piStack_a0 \u003d (int *)0x12489f3b;\r\n  func_0x1285af46();\r\n  piStack_a0 \u003d (int *)0x12b127ac;\r\n  piStack_a4 \u003d param_2;\r\n  piStack_a8 \u003d (int *)0x12489f4a;\r\n  iVar2 \u003d _mbscmp();\r\n  piVar4 \u003d param_2;\r\n  if (iVar2 !\u003d 0) {\r\n    piVar3 \u003d (int *)0x0;\r\n    if (param_2 !\u003d (int *)0x0) {\r\n      piStack_a0 \u003d param_2;\r\n      piStack_a4 \u003d (int *)0x12489f65;\r\n      iVar2 \u003d lstrlenA();\r\n      piStack_a4 \u003d (int *)0x12489f75;\r\n      func_0x1285c960();\r\n      piStack_a8 \u003d piVar4;\r\n      puStack_b0 \u003d (undefined1 *)0x12489f7f;\r\n      piStack_ac \u003d (int *)\u0026piStack_a0;\r\n      piStack_a4 \u003d (int *)(iVar2 + 1);\r\n      piVar3 \u003d (int *)func_0x1285b29a();\r\n    }\r\n    piStack_3c \u003d (int *)\u0026piStack_a0;\r\n    piStack_a4 \u003d (int *)0xc;\r\n    piStack_a8 \u003d (int *)0x12489f8e;\r\n    piVar4 \u003d (int *)func_0x1285af94();\r\n    uStack_8._0_1_ \u003d 0x13;\r\n    piStack_38 \u003d piVar4;\r\n    if (piVar4 \u003d\u003d (int *)0x0) {\r\n      piStack_a0 \u003d (int *)0x0;\r\n    }\r\n    else {\r\n      piVar4[1] \u003d 0;\r\n      piVar4[2] \u003d 1;\r\n      piStack_a8 \u003d (int *)0x12489fb3;\r\n      piStack_a4 \u003d piVar3;\r\n      iVar2 \u003d SysAllocString();\r\n      *piVar4 \u003d iVar2;\r\n      piStack_a0 \u003d piVar4;\r\n      if ((iVar2 \u003d\u003d 0) \u0026\u0026 (piVar3 !\u003d (int *)0x0)) {\r\n        piStack_a4 \u003d (int *)0x8007000e;\r\n        piStack_a8 \u003d (int *)0x12489fc7;\r\n        func_0x12893020();\r\n      }\r\n    }\r\n    uStack_8._0_1_ \u003d 0x11;\r\n    if (piStack_a0 \u003d\u003d (int *)0x0) {\r\n      piStack_a4 \u003d (int *)0x8007000e;\r\n      piStack_a8 \u003d (int *)0x12489fdf;\r\n      func_0x12893020();\r\n    }\r\n    uStack_8 \u003d CONCAT31(uStack_8._1_3_,0x11);\r\n    piStack_a4 \u003d (int *)0x12489ff1;\r\n    func_0x12823de0();\r\n    piStack_a4 \u003d (int *)0x12489ff8;\r\n    func_0x1248a040();\r\n    param_1 \u003d iStack_1c;\r\n  }\r\n  uStack_8 \u003d 0xffffffff;\r\n  piStack_a0 \u003d (int *)0x1248a00a;\r\n  func_0x1285af46();\r\n  *(undefined1 *)(param_1 + 0xec) \u003d 0;\r\nLAB_1248a01f:\r\n  *unaff_FS_OFFSET \u003d uStack_10;\r\n  return cStack_11;\r\n}\r\n\r\n"
+    }
+  ]
+}

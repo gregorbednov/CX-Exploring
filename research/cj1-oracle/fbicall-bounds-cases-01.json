@@ -1,0 +1,178 @@
+[
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&1023",
+      "&1024"
+    ],
+    "id": "fb-bound-0"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&0",
+      "&1023"
+    ],
+    "id": "fb-bound-1"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&1024",
+      "&1024"
+    ],
+    "id": "fb-bound-2"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&0",
+      "&1024"
+    ],
+    "id": "fb-bound-3"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&2047",
+      "&1024"
+    ],
+    "id": "fb-bound-4"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&0",
+      "&2047"
+    ],
+    "id": "fb-bound-5"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&2048",
+      "&1024"
+    ],
+    "id": "fb-bound-6"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&0",
+      "&2048"
+    ],
+    "id": "fb-bound-7"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&4095",
+      "&1024"
+    ],
+    "id": "fb-bound-8"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&0",
+      "&4095"
+    ],
+    "id": "fb-bound-9"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&4096",
+      "&1024"
+    ],
+    "id": "fb-bound-10"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&0",
+      "&4096"
+    ],
+    "id": "fb-bound-11"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&8191",
+      "&1024"
+    ],
+    "id": "fb-bound-12"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&0",
+      "&8191"
+    ],
+    "id": "fb-bound-13"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&8192",
+      "&1024"
+    ],
+    "id": "fb-bound-14"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&0",
+      "&8192"
+    ],
+    "id": "fb-bound-15"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&16383",
+      "&1024"
+    ],
+    "id": "fb-bound-16"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&0",
+      "&16383"
+    ],
+    "id": "fb-bound-17"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&16384",
+      "&1024"
+    ],
+    "id": "fb-bound-18"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&0",
+      "&16384"
+    ],
+    "id": "fb-bound-19"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&32767",
+      "&1024"
+    ],
+    "id": "fb-bound-20"
+  },
+  {
+    "mnemonic": "FBICALL",
+    "operands": [
+      "&0",
+      "&32767"
+    ],
+    "id": "fb-bound-21"
+  }
+]
